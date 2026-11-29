@@ -10,7 +10,7 @@ Minor et al. list AE0000100A9532 as a preschool air sample collected from Februa
 
 The SRA library names identify three no-template controls. The 23 air runs represent 22 BioSamples because SRR24010786 and SRR24010787 share SAMN33976212. EsViritu reported a HuCSFDV1 match in 18 air runs representing 17 BioSamples. It also reported eight reads in control NTC_28210 (SRR24010794), so background or carryover remains a possible explanation for some detections. Counts are across the published runs under this BioProject and do not estimate prevalence.
 
-The run table uses NA when EsViritu returned no target row. It reports read count, covered bases and consensus-to-reference identity for NC_076998.1. Reference breadth is covered bases divided by 4,678. Identity is EsViritu's reported consensus-reference statistic, not a pairwise comparison with the school datasets. SRR24010792 is the air run with the highest reported read count and breadth. Window means describe depth, while the reported covered-base count describes breadth. A positive mean in a window does not imply that every base in that window is covered. The IGV.js panel uses a coordinate-only scaffold to display those same window means.
+The run table uses NA when EsViritu returned no target row. It reports read count, covered bases and consensus-to-reference identity for NC_076998.1. Reference breadth is covered bases divided by 4,678. Identity is EsViritu's reported consensus-reference statistic, not a pairwise comparison with the school datasets. SRR24010792 is the air run with the highest reported read count and breadth. Window means describe depth, while the reported covered-base count describes breadth. A positive mean in a window does not imply that every base in that window is covered. The IGV.js panel displays those window means alongside the HuCSFDV1 reference sequence and original target BAM alignments.
 
 ## Reproduce the table, plot and tracks
 
@@ -51,6 +51,12 @@ EsViritu -r INPUT -s SRR24010792 -o OUTPUT -p unpaired -t 14 -q True --db DATABA
 ```
 
 The [per-run provenance files](../../../docs/07-minor-air/data) preserve the exact recorded arguments, user options, resolved defaults, runtime identity, source FASTQ and database checksums and sizes, output identities, exit status, wall time and captured stderr. The imported lead FASTQ SHA256 is 9a947bc53bce28d027d78cb3940c1728b4a35f467d0344205776431f6140bcfc (2,161,543,266 bytes). The recorded database reference digest is ccc31cec498768ad08a68167627236d6997a41dd9fa154c8b670b03850abbd84. This is the digest recorded for the database reference artifact, and does not establish a checksum for every installed database file.
+
+The captured lead log identifies minimap2 2.31-r1302 and records the mapping invocation below, using the short-read preset on the imported Nanopore reads. INPUT_TRIMMED and SECOND_CLUSTERED_REFERENCES denote the EsViritu intermediate trimmed reads and second-clustered reference FASTA.
+
+```sh
+minimap2 -t 14 -a -x sr --secondary=yes --secondary-seq --sam-hit-only --MD -f 10000 -N 100 -p 0.90 -K 50M SECOND_CLUSTERED_REFERENCES INPUT_TRIMMED
+```
 
 The captured lead log records fastp filtering from 5,290,110 imported reads to 4,533,621 passing reads and subsequent minimap2 mapping stages. The original publication reports 8,252,402 reads for this sample. The imported FASTQ count differs, so reproducing this analysis exactly requires the recorded imported FASTQ checksum. The preserved stderr is truncated in places, and the provenance leaves some internal defaults unresolved. It therefore documents the executed wrapper configuration without claiming a complete record of every internal mapper setting.
 
