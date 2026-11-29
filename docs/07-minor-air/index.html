@@ -30,12 +30,25 @@
     <a href="https://doi.org/10.1038/s41598-023-48352-6">Original study</a> ·
     <a href="data/runs.tsv">Run table (TSV)</a> ·
     <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/01-air-samples/minor-2023">Reproducibility</a></p>
+  <h2>Lead preschool sample</h2>
+  <p>Minor et al. collected sample AE0000100A9532 from preschool air between February 23 and March 1, 2022.
+    The Oxford Nanopore PromethION run yielded 8,252,402 reads. The original study reported human coronavirus NL63
+    and influenza C virus in the same sample.
+    <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10696062/#Tab1">Minor et al., Table 1</a> ·
+    <a href="https://www.ncbi.nlm.nih.gov/biosample/SAMN33976229">BioSample SAMN33976229</a> ·
+    <a href="https://www.ncbi.nlm.nih.gov/sra/SRR24010792">SRA run SRR24010792</a></p>
   <figure>
     <a href="coverage.svg"><img src="coverage.svg" alt="Mean read depth across the HuCSFDV1 reference for SRR24010792"></a>
     <figcaption>SRR24010792 covered 4,641 of 4,678 reference bases with 15,006 reported reads. The plot shows mean depth within EsViritu windows. Uncovered bases can occur within windows with positive mean depth.</figcaption>
   </figure>
   <h2>Explore coverage</h2>
   <p>Pan or zoom across the reference coordinates. Each track shows mean read depth in EsViritu windows and uses its own vertical scale. The blue tracks are air runs and the amber track is a no-template control.</p>
+  <p>Choose a run to inspect its mapped reads. The BAM tracks display the original target alignments. Original read bases, CIGAR strings and alignment annotations are retained.</p>
+  <label for="alignment-run">Alignment spans</label>
+  <select id="alignment-run" disabled></select>
+  <a id="alignment-bam" href="data/bam/SRR24010792.bam">BAM</a> ·
+  <a id="alignment-index" href="data/bam/SRR24010792.bam.bai">Index</a>
+  <p id="alignment-status" role="status" hidden></p>
   <p id="viewer-status" role="status">Loading coverage tracks…</p>
   <div id="igv"></div>
   <h2>All 26 runs</h2>
@@ -51,17 +64,32 @@
     return response;
   }
 
+  function alignmentConfig(sample) {
+    const url = 'data/bam/' + sample.run + '.bam';
+    return {
+      name: sample.run + ' · mapped reads',
+      url,
+      indexURL: url + '.bai',
+      type: 'alignment',
+      format: 'bam',
+      height: 175,
+      showCoverage: true,
+      colorBy: 'strand',
+      order: 0
+    };
+  }
+
   async function loadBrowser() {
     const samples = await (await getData('data/tracks.json')).json();
-    await igv.createBrowser(document.getElementById('igv'), {
+    const browser = await igv.createBrowser(document.getElementById('igv'), {
       reference: {
         id: 'NC_076998.1',
         name: 'HuCSFDV1 reference coordinates',
-        fastaURL: 'data/coordinates.fa',
+        fastaURL: 'data/reference.fasta',
         indexed: false
       },
       locus: 'NC_076998.1:1-4678',
-      showSequence: false,
+      showSequence: true,
       showIdeogram: false,
       tracks: samples.map(sample => ({
         name: sample.run + ' · ' + sample.type + ' · ' + sample.reads.toLocaleString('en-US') + ' reads',
@@ -71,9 +99,40 @@
         indexed: false,
         autoscale: true,
         height: 65,
+        order: 1,
         color: sample.type === 'air' ? '#276787' : '#956310'
       }))
     });
+    const selector = document.getElementById('alignment-run');
+    const status = document.getElementById('alignment-status');
+    const bam = document.getElementById('alignment-bam');
+    const index = document.getElementById('alignment-index');
+    for (const sample of samples) {
+      selector.add(new Option(sample.run + ' · ' + sample.type, sample.run));
+    }
+    let alignmentTrack;
+    async function selectAlignment() {
+      const sample = samples.find(sample => sample.run === selector.value);
+      const config = alignmentConfig(sample);
+      selector.disabled = true;
+      status.hidden = false;
+      status.textContent = 'Loading mapped reads…';
+      bam.href = config.url;
+      index.href = config.indexURL;
+      try {
+        const nextTrack = await browser.loadTrack(config);
+        if (alignmentTrack) browser.removeTrack(alignmentTrack);
+        alignmentTrack = nextTrack;
+        status.hidden = true;
+      } catch (error) {
+        status.textContent = 'The selected BAM track could not load.';
+        console.error(error);
+      } finally {
+        selector.disabled = false;
+      }
+    }
+    selector.addEventListener('change', selectAlignment);
+    await selectAlignment();
   }
 
   async function loadTable() {
