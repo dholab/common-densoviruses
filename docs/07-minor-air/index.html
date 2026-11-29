@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minor et al. air metagenomes · HuCSFDV1 coverage</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/igv@2.15.11/dist/css/igv.css">
+  <style>
+    body { margin: 0; color: #243542; background: #fff; font: 15px/1.5 system-ui, sans-serif; }
+    main { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    a { color: #17567d; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin: .5em 0; }
+    figure { max-width: 900px; margin: 24px 0 36px; }
+    figure img { display: block; width: 100%; }
+    figcaption { color: #465761; max-width: 75ch; }
+    #igv { border: 1px solid #bac8ce; margin: 8px 0 16px; }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+    th, td { padding: 8px; border-bottom: 1px solid #dce3e7; text-align: left; white-space: nowrap; }
+    thead, tr.control { background: #eef3f6; }
+    .error { color: #98291f; }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../">Manuscript</a>
+  <h1>HuCSFDV1-like signals in Minor et al. air metagenomes</h1>
+  <p>Retrospective EsViritu analysis of <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950127">PRJNA950127</a>.
+    <a href="https://doi.org/10.1038/s41598-023-48352-6">Original study</a> ·
+    <a href="data/runs.tsv">Run table (TSV)</a> ·
+    <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/01-air-samples/minor-2023">Reproducibility</a></p>
+  <figure>
+    <a href="coverage.svg"><img src="coverage.svg" alt="Mean read depth across the HuCSFDV1 reference for SRR24010792"></a>
+    <figcaption>SRR24010792 covered 4,641 of 4,678 reference bases with 15,006 reported reads. The plot shows mean depth within EsViritu windows. Uncovered bases can occur within windows with positive mean depth.</figcaption>
+  </figure>
+  <h2>Explore coverage</h2>
+  <p>Pan or zoom across the reference coordinates. Each track shows mean read depth in EsViritu windows and uses its own vertical scale. The blue tracks are air runs and the amber track is a no-template control.</p>
+  <p id="viewer-status" role="status">Loading coverage tracks…</p>
+  <div id="igv"></div>
+  <h2>All 26 runs</h2>
+  <p>Two air runs share BioSample SAMN33976212. A dash indicates that EsViritu returned no target row for the run.</p>
+  <p id="table-status" role="status">Loading run table…</p>
+  <div class="table-scroll"><table id="runs" aria-label="EsViritu run results"></table></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/igv@2.15.11/dist/igv.min.js"></script>
+<script>
+  async function getData(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(path + ' returned ' + response.status);
+    return response;
+  }
+
+  async function loadBrowser() {
+    const samples = await (await getData('data/tracks.json')).json();
+    await igv.createBrowser(document.getElementById('igv'), {
+      reference: {
+        id: 'NC_076998.1',
+        name: 'HuCSFDV1 reference coordinates',
+        fastaURL: 'data/coordinates.fa',
+        indexed: false
+      },
+      locus: 'NC_076998.1:1-4678',
+      showSequence: false,
+      showIdeogram: false,
+      tracks: samples.map(sample => ({
+        name: sample.run + ' · ' + sample.type + ' · ' + sample.reads.toLocaleString('en-US') + ' reads',
+        url: 'data/' + sample.run + '.bedgraph',
+        type: 'wig',
+        format: 'bedgraph',
+        indexed: false,
+        autoscale: true,
+        height: 65,
+        color: sample.type === 'air' ? '#276787' : '#956310'
+      }))
+    });
+  }
+
+  async function loadTable() {
+    const tsv = await (await getData('data/runs.tsv')).text();
+    const [header, ...rows] = tsv.trimEnd().split('\n').map(line => line.split('\t'));
+    const columns = {
+      run: 'Run', biosample: 'BioSample', library: 'Library', instrument: 'Instrument',
+      sample_type: 'Sample type', result: 'EsViritu result', reported_reads: 'Reported reads',
+      covered_bases: 'Covered bases', reference_covered_pct: 'Reference covered (%)',
+      consensus_reference_identity_pct: 'Consensus identity (%)'
+    };
+    const table = document.getElementById('runs');
+    const heading = table.createTHead().insertRow();
+    for (const label of Object.values(columns)) {
+      const cell = document.createElement('th');
+      cell.scope = 'col';
+      cell.textContent = label;
+      heading.append(cell);
+    }
+    const body = table.createTBody();
+    for (const fields of rows) {
+      const row = body.insertRow();
+      if (fields[header.indexOf('sample_type')] === 'no-template control') row.className = 'control';
+      for (const key of Object.keys(columns)) {
+        const value = fields[header.indexOf(key)];
+        const cell = row.insertCell();
+        if (key === 'run') {
+          const link = document.createElement('a');
+          link.href = 'https://www.ncbi.nlm.nih.gov/sra/' + encodeURIComponent(value);
+          link.textContent = value;
+          cell.append(link);
+        } else {
+          cell.textContent = value === 'NA' ? '—' : value;
+        }
+      }
+    }
+  }
+
+  for (const [task, id, failure] of [
+    [loadBrowser, 'viewer-status', 'The interactive viewer could not load. The coverage plot and track data are still available.'],
+    [loadTable, 'table-status', 'The table could not load. Download the TSV using the link above.']
+  ]) {
+    const status = document.getElementById(id);
+    task().then(() => { status.hidden = true; }).catch(error => {
+      status.className = 'error';
+      status.textContent = failure;
+      console.error(error);
+    });
+  }
+</script>
+</body>
+</html>

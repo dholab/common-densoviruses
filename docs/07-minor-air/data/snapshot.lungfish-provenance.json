@@ -1,0 +1,454 @@
+{
+  "workflowName": "Minor air evidence snapshot",
+  "workflowVersion": "1.0",
+  "toolName": "Python",
+  "toolVersion": "3.14.6",
+  "argv": [
+    "python3",
+    "analysis/01-air-samples/minor-2023/report.py",
+    "snapshot",
+    "--batch",
+    "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54",
+    "--data",
+    "docs/07-minor-air/data"
+  ],
+  "reproducibleCommand": "python3 analysis/01-air-samples/minor-2023/report.py snapshot --batch /Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54 --data docs/07-minor-air/data",
+  "options": {
+    "reference": "NC_076998.1",
+    "referenceLength": 4678,
+    "leadRun": "SRR24010792",
+    "sraRunInfo": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA950127"
+  },
+  "runtimeIdentity": {
+    "python": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O"
+  },
+  "startedAt": "2026-11-29T20:16:46.287902+00:00",
+  "wallTimeSeconds": 0.1748146249447018,
+  "exitStatus": 0,
+  "stderr": "",
+  "inputs": [
+    {
+      "path": "analysis/01-air-samples/minor-2023/report.py",
+      "sizeBytes": 9581,
+      "sha256": "8d9248f3ce12800b07310c6711c46e077316738e0ba69d88d8ad1900e4d7640a"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/esviritu-batch-summary.tsv",
+      "sizeBytes": 682,
+      "sha256": "a6f70a6aeaffcb2a753c12ee9a73080448769aa14c60486224937bb4d5294bea"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/.lungfish-provenance.json",
+      "sizeBytes": 2673947,
+      "sha256": "8b8f0ee2ac5bde0f57504b890bbf66259207c96d8137cc098c6db2832fff0b59"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/SRR24010780.detected_virus.info.tsv",
+      "sizeBytes": 6150,
+      "sha256": "bc2d455d4e5808cf7a933345dc2474fa37c7e5eb80c7128f884f72dbddcec68e"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/SRR24010780.virus_coverage_windows.tsv",
+      "sizeBytes": 71063,
+      "sha256": "13977185ec8377e1be4ba1039d4a92baab0483d9bc29b50f153631d212191355"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/.lungfish-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "18e14cd36b4bc02473800d1e87e7c1beebc46cb6f77cb691561f229242cfe147"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/SRR24010781.detected_virus.info.tsv",
+      "sizeBytes": 7935,
+      "sha256": "76e3f8f41164dd188591a7498ac690776f68a76df195cb2f645bd206cca5f617"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/SRR24010781.virus_coverage_windows.tsv",
+      "sizeBytes": 164803,
+      "sha256": "c75b7853950a5c9ce343faf4afc08dc66e8e9d24be81ac1314e66a5d557600c1"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/.lungfish-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "2c600390be3a5671b6e8c4b6b032175aa158d23a312f12c0f213e0a3e571d002"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/SRR24010782.detected_virus.info.tsv",
+      "sizeBytes": 10821,
+      "sha256": "fe07fbcac3914322cac73be6fc4e0c4764657e5a188b0b2567b848c89b75487f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/SRR24010782.virus_coverage_windows.tsv",
+      "sizeBytes": 338643,
+      "sha256": "00fdc35bc20d745848f21944fc8e0b9b5915401d66bc76e47afeb85fa9bd6c1c"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/.lungfish-provenance.json",
+      "sizeBytes": 23919,
+      "sha256": "51e28d9bbbb95f08a143ccc75816250b54710f485b7c5a4935550c20e93f2847"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/SRR24010783.detected_virus.info.tsv",
+      "sizeBytes": 9837,
+      "sha256": "2ebe4e65814bbf2b9e730e30bbf8221403b5478091417b3b0081dcd7d3028664"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/SRR24010783.virus_coverage_windows.tsv",
+      "sizeBytes": 131115,
+      "sha256": "cc154433f236f086c71003a9abe64350d16f0b2426e45e5154cee14c12559cbe"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/.lungfish-provenance.json",
+      "sizeBytes": 23909,
+      "sha256": "c1afd98f7b3221f3b6aac29b3a5a0e52bd022aaa220bf604714024e63886a179"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010784/SRR24010784.detected_virus.info.tsv",
+      "sizeBytes": 6321,
+      "sha256": "cca46b167b9b5c8bea388817dfc6c9e86e609e3c0d35cb8ada2e4c88d7812c9d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010784/SRR24010784.virus_coverage_windows.tsv",
+      "sizeBytes": 92414,
+      "sha256": "267a6ec1c6e0625d809861d05b6f318d9af0e002bb7d85aa4c36e62909905f95"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010784/.lungfish-provenance.json",
+      "sizeBytes": 23984,
+      "sha256": "966d0aecdb9eb7b8c97c242739122903faeebcd11b9c2c2061eeb6d1277fb992"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/SRR24010785.detected_virus.info.tsv",
+      "sizeBytes": 40050,
+      "sha256": "e588a1bf9155c517698a03ccedfb9168ba4042802d56757ee8f1d6100a2dc7a9"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/SRR24010785.virus_coverage_windows.tsv",
+      "sizeBytes": 701665,
+      "sha256": "a4871781fa5ca1c851ebc2ce4e803522986696392546c8013e50c375032f05aa"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/.lungfish-provenance.json",
+      "sizeBytes": 23889,
+      "sha256": "a9d72545ad39930efa7dca76f1313640fe60d4f1add4e2b48b4b7f5b5ddc94ee"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/SRR24010786.detected_virus.info.tsv",
+      "sizeBytes": 18275,
+      "sha256": "eb7b08f6894adcb9d928f7077398ea7bd819777d0839d24c055d566ebab21a31"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/SRR24010786.virus_coverage_windows.tsv",
+      "sizeBytes": 225280,
+      "sha256": "43d516777ce1c360e98dca8c566d8bb9de933da95de48365770c40ef7a7b2bee"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/.lungfish-provenance.json",
+      "sizeBytes": 23898,
+      "sha256": "7039d03e48758d0b6e95b7069fa1e04dd8c943ed8b95632d0d52df8138ffde7d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/SRR24010787.detected_virus.info.tsv",
+      "sizeBytes": 20053,
+      "sha256": "d20ea67e8848baa8dda02d3b4f786ebec2daab6dfbd68eeac3b5ab0a77c0f8d6"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/SRR24010787.virus_coverage_windows.tsv",
+      "sizeBytes": 260157,
+      "sha256": "d56f9e5939f81f85c121ddce46e44ace28d17583d0d4529ce0fd72cdc33c31e3"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/.lungfish-provenance.json",
+      "sizeBytes": 23906,
+      "sha256": "96f59a0b8a2f474280a2a9040b1f68a833cd42d7b9a52f28f8f2274a6fa3ae43"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/SRR24010788.detected_virus.info.tsv",
+      "sizeBytes": 13232,
+      "sha256": "8cb77303d28e39fa1c182ce56b29a998e3343d1dbf9062a62f98cb045a03c4c9"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/SRR24010788.virus_coverage_windows.tsv",
+      "sizeBytes": 143207,
+      "sha256": "470121ad8217073234a7e30844c8d818cee85a573c5f56d53bcb2dbb872b796f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/.lungfish-provenance.json",
+      "sizeBytes": 23870,
+      "sha256": "f45c646663eeb906a864da95b3a13b78cda4391821a6006aa5dbd8f2e8eab837"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/SRR24010789.detected_virus.info.tsv",
+      "sizeBytes": 15489,
+      "sha256": "dd7ee3d00a1ef524ea30bb7d1e7c17d07b6a8e04e710d8488becb08590881b60"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/SRR24010789.virus_coverage_windows.tsv",
+      "sizeBytes": 247523,
+      "sha256": "af568544702dbadf695f66e6a37ac83078def126f042e35ee365146183b3f843"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/.lungfish-provenance.json",
+      "sizeBytes": 23910,
+      "sha256": "303bef7142c7812235ca29410c188dc4f2c0e70fcebd3fc12e189a77a3b13f2f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010790/SRR24010790.detected_virus.info.tsv",
+      "sizeBytes": 4590,
+      "sha256": "475177a96b7222f8c34da03b8277943855048e7cd567f01b1908660fc0bc6101"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010790/SRR24010790.virus_coverage_windows.tsv",
+      "sizeBytes": 97206,
+      "sha256": "1f0750b3790767e86be795b1202fcc3536c30392c31341c16cf6301f11c69b1f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010790/.lungfish-provenance.json",
+      "sizeBytes": 23985,
+      "sha256": "a6677c3c3cbfd52767dc4b93977910af6acb2e73274e757952bfb04fc87670d2"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/SRR24010791.detected_virus.info.tsv",
+      "sizeBytes": 6105,
+      "sha256": "80247b38463c094a420d309488a8bcfc30073a5f053de8b47945b24aeb9bed78"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/SRR24010791.virus_coverage_windows.tsv",
+      "sizeBytes": 45599,
+      "sha256": "bece7c5ea83a9231a2a2c56ff9a730220fe09c4c2756263d8dfd6829ca480ec5"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/.lungfish-provenance.json",
+      "sizeBytes": 23959,
+      "sha256": "c78bf0b70d1facc3e1f53023321a49e773d4b339c4cce009e2c0b2a3e72d852b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+      "sizeBytes": 9697,
+      "sha256": "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+      "sizeBytes": 181899,
+      "sha256": "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/.lungfish-provenance.json",
+      "sizeBytes": 23983,
+      "sha256": "210813d599da5b9ffa91c4834443168fea8cb099a527533c2b233d5cc2d24209"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/SRR24010793.detected_virus.info.tsv",
+      "sizeBytes": 17551,
+      "sha256": "d4e9114570ce17a4506fcf5fc65ad3a6f503764196b952c997ba9e74e41b43a7"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/SRR24010793.virus_coverage_windows.tsv",
+      "sizeBytes": 213389,
+      "sha256": "fd1145f2769f58f97c57d85abfc4e3cf7a42f8ffa25ad887adc493c393a546b3"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/.lungfish-provenance.json",
+      "sizeBytes": 23882,
+      "sha256": "8fafd24c5c27d3a2425bee7e23c731c11541d4c8630997b26ed26d3bdfc42ab2"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/SRR24010794.detected_virus.info.tsv",
+      "sizeBytes": 4944,
+      "sha256": "adde643155897c59032fc784a704adfe8d6f3f9a912554acb4eeb43ff6e9235b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/SRR24010794.virus_coverage_windows.tsv",
+      "sizeBytes": 37845,
+      "sha256": "1b00b841d3b9f467e26b78ab987b44aa311d4ec96beb2904f15d48fd4467681d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/.lungfish-provenance.json",
+      "sizeBytes": 23700,
+      "sha256": "470c1893fe64b86a9ff2eafd8948050cd9f34c3489d032665818ceda584741ef"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/SRR24010795.detected_virus.info.tsv",
+      "sizeBytes": 10725,
+      "sha256": "72ed972bc571c969bcd1c79b46c18836a330264f493fec676b0316047ca29def"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/SRR24010795.virus_coverage_windows.tsv",
+      "sizeBytes": 159476,
+      "sha256": "37565c6bfcb70432b628df10171a0c77e416e40cc303d76ac98955d12a3533d8"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/.lungfish-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "c8da6b059e96b91bdb243107efbc6bb05a8856d0003dc290d7db1d18a2c9a153"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010796/SRR24010796.detected_virus.info.tsv",
+      "sizeBytes": 11360,
+      "sha256": "c5eecd52703b9cfc2e0bfd4d345cddda8a4429d1ce03c432db9ad6ed1764695c"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010796/SRR24010796.virus_coverage_windows.tsv",
+      "sizeBytes": 106827,
+      "sha256": "e12df8e172ca2074e91a906bf1f343f4cdfe20057a6a0b661807869bee9a1e47"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010796/.lungfish-provenance.json",
+      "sizeBytes": 23916,
+      "sha256": "56632afdcbf1476a713f8ea10870067577473d74b881da2019407f736695e8cf"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/SRR24010797.detected_virus.info.tsv",
+      "sizeBytes": 13058,
+      "sha256": "9d56ec9415a3dde1e8f60219f6f407b0226fe216ae196561ee18317e91e9a10b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/SRR24010797.virus_coverage_windows.tsv",
+      "sizeBytes": 153536,
+      "sha256": "3548d975439504fbd4cfb0a601a5be6f9551c6c3ae30b8e7684c881535a9ffa6"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/.lungfish-provenance.json",
+      "sizeBytes": 23839,
+      "sha256": "b4763306f638d26790d7a9905409d51eceab5d1b5864ce5bb764762060352d90"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010798/SRR24010798.detected_virus.info.tsv",
+      "sizeBytes": 999,
+      "sha256": "5a5736e6ce21dbc805f3ce0146e3db3d2284dbc709733962d65c5e065e80862b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010798/SRR24010798.virus_coverage_windows.tsv",
+      "sizeBytes": 5836,
+      "sha256": "ca02048e1e2bf6234b5ab8377c7433670df6dae43b0a706cbd1f8a7da3aacc89"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010798/.lungfish-provenance.json",
+      "sizeBytes": 24071,
+      "sha256": "69d5c6f423db5f8e28a81536d11fff678fed6e4c9dbf5a19213d0eb0f3e48e7e"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010799/SRR24010799.detected_virus.info.tsv",
+      "sizeBytes": 1341,
+      "sha256": "7ab6e60f12e7c36ca936b93e8e3e7a2a99a29a143a4bfae08a63250f1efc8805"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010799/SRR24010799.virus_coverage_windows.tsv",
+      "sizeBytes": 8738,
+      "sha256": "c7528a8ec1155601fe47702740b443f1418779e96769b1a35b85f54978f4f374"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010799/.lungfish-provenance.json",
+      "sizeBytes": 24154,
+      "sha256": "9d89fccc7178690bb10bf6c4c75cfcec4f9b24a454fac28b3ac4de75a392b8f5"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010800/SRR24010800.detected_virus.info.tsv",
+      "sizeBytes": 3940,
+      "sha256": "6021e61efebf3a6b755bf414df0771cebf498bac228c8c9a436340fc50ebbcbd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010800/SRR24010800.virus_coverage_windows.tsv",
+      "sizeBytes": 31608,
+      "sha256": "5d44f7cff5338a4b3e64acff0888b54855f1171962d88f8ed6b1174c8558b036"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010800/.lungfish-provenance.json",
+      "sizeBytes": 23864,
+      "sha256": "0a39664624dfb7c30cfbd5378603501db3cf500d3c8175ae0d813dd07595f96c"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/SRR24010801.detected_virus.info.tsv",
+      "sizeBytes": 8557,
+      "sha256": "dd375931f5f0464dd507d54d13c467146633bc0885f5923cef0ce358ac16953e"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/SRR24010801.virus_coverage_windows.tsv",
+      "sizeBytes": 118856,
+      "sha256": "a166fa9809d43295b230ea74ae7716b1fdfc576f2cee3e2f2e3d0298d0ce6175"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/.lungfish-provenance.json",
+      "sizeBytes": 23900,
+      "sha256": "0709110e4e3e89de2ea3997d5d9d67c1782fb562be515bd4c5ca9bf7944ed86d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/SRR24010802.detected_virus.info.tsv",
+      "sizeBytes": 10858,
+      "sha256": "035377a5f1390e04abc6540277305b278046f1992d5c0339712c14cdf8652c24"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/SRR24010802.virus_coverage_windows.tsv",
+      "sizeBytes": 128927,
+      "sha256": "925d38f3d2532dfb64b7c822babd92476d8da8d69be5ac5b53a5bde743637d92"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/.lungfish-provenance.json",
+      "sizeBytes": 23859,
+      "sha256": "ea5127f86efa13098d904e262a963b82222411d804883df132840a0215e02189"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/SRR24010803.detected_virus.info.tsv",
+      "sizeBytes": 11087,
+      "sha256": "f8a6c2eee36c4ee097859af85cc0b0f05ecef1997917b666e1ca2189cf4e5a4b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/SRR24010803.virus_coverage_windows.tsv",
+      "sizeBytes": 140774,
+      "sha256": "1468235dd8f16b1d00b6631fc8b1972bed6932df7ede9c1648c1338e43f3addd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/.lungfish-provenance.json",
+      "sizeBytes": 23857,
+      "sha256": "1281b891c02177e2b771868556dcb01ad09dd6eae84a275e2d954978a4049053"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/SRR24010804.detected_virus.info.tsv",
+      "sizeBytes": 7822,
+      "sha256": "c060c40ad20b0e4fff5fc65df77284ac8ceab8d58e649ff0606839db98341203"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/SRR24010804.virus_coverage_windows.tsv",
+      "sizeBytes": 66142,
+      "sha256": "673275ccbf61e55c885caea54111dcf81fb31220e0f9cda3c6e408415b8b7bc0"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/.lungfish-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "0d478a41fa5090815425451c87efc36cc780b4e1fc61635cea9e8297b01146dd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010805/SRR24010805.detected_virus.info.tsv",
+      "sizeBytes": 3585,
+      "sha256": "b8231b535b61b6ba6699548eb72e4cee3ff08acf9c73ea2441ba69586c862067"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010805/SRR24010805.virus_coverage_windows.tsv",
+      "sizeBytes": 53936,
+      "sha256": "a2cb981a8238a142be06186f9046b14265eb26a22dd7abf1235af3d4039138a9"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010805/.lungfish-provenance.json",
+      "sizeBytes": 23863,
+      "sha256": "9aa864faead72a0c62cf70c3705afd8aff7dbf8c7945bf36ba191e9e195b195b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/07-minor-air/data/esviritu-summary.tsv",
+      "sizeBytes": 1038,
+      "sha256": "0ced35e21b01a9e8f059a715648f68af3077fd54a4198bfa07a5f56b8df35c12"
+    },
+    {
+      "path": "docs/07-minor-air/data/esviritu-windows.tsv",
+      "sizeBytes": 63027,
+      "sha256": "5f58799a210a9aacfc56804da6be1f251b2dd5373350ba868112ff0777563392"
+    },
+    {
+      "path": "docs/07-minor-air/data/esviritu-run-metadata.json",
+      "sizeBytes": 15605,
+      "sha256": "fee842fccebe50e54bd9177b5205012d341b8363932b00502c93e0a6ae012575"
+    }
+  ]
+}

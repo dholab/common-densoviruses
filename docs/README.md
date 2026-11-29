@@ -41,7 +41,8 @@ Open <http://localhost:8000>. No path rewriting is needed for local testing.
 
 The interactive IGV viewers remain published at their existing routes:
 `01-air-samples-tgs/`, `01-air-samples-vsp/`, `02-sra-mining/`,
-`04-skin-microbiome/`, `05-cameroonian-plasma/`, and `06-belgian-air/`.
+`04-skin-microbiome/`, `05-cameroonian-plasma/`, `06-belgian-air/`, and
+`07-minor-air/`.
 Keep these directories and their `index.html` files intact when maintaining
 the manuscript landing page.
 
