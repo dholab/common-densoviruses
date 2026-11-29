@@ -61,3 +61,21 @@ minimap2 -t 14 -a -x sr --secondary=yes --secondary-seq --sam-hit-only --MD -f 1
 The captured lead log records fastp filtering from 5,290,110 imported reads to 4,533,621 passing reads and subsequent minimap2 mapping stages. The original publication reports 8,252,402 reads for this sample. The imported FASTQ count differs, so reproducing this analysis exactly requires the recorded imported FASTQ checksum. The preserved stderr is truncated in places, and the provenance leaves some internal defaults unresolved. It therefore documents the executed wrapper configuration without claiming a complete record of every internal mapper setting.
 
 [Coverage plot](../../../docs/07-minor-air/coverage.svg) · [Run table](../../../docs/07-minor-air/data/runs.tsv) · [Interactive viewer](https://dholab.github.io/common-densoviruses/07-minor-air/)
+
+## High-coverage comparison and static BAM view
+
+The [high-coverage summary](../../../docs/07-minor-air/data/sequences/high-coverage-comparisons.md) selects six distinct Minor samples using the exact fraction of reference bases covered (at least 90%). It compares those with all seven September 2025 school consensuses, using the existing reference projections. The matrix and long table include all 78 unique pairs and retain callable denominators in the long table. Reproduce the tables from the committed inputs with:
+
+```sh
+python3 analysis/01-air-samples/minor-2023/compare_high_coverage.py
+```
+
+The [static BAM view](../../../docs/07-minor-air/lead-bam.svg) was exported using IGV.js 2.15.11 from the original lead BAM and reference. It shows the complete reference interval at 1,400 pixels wide, coverage and strand-colored reads, with a display sampling depth of 1,000 per 100-base window. The adjacent provenance records the exact viewer settings, rendering runtime and input/output hashes.
+
+To reproduce the SVG, serve docs on localhost port 8769 and open the supplement in a Chrome session started with a separate temporary user-data directory and remote debugging on port 9227. Then run:
+
+```sh
+node analysis/01-air-samples/minor-2023/export_bam_svg.mjs http://127.0.0.1:8769 http://127.0.0.1:9227
+```
+
+IGV read downsampling can vary the displayed read subset across renders. The BAM and coverage data remain the scientific inputs.

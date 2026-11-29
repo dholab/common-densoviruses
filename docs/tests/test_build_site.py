@@ -266,7 +266,7 @@ class FigureCollectionTests(unittest.TestCase):
 
     def test_rejects_duplicate_figure_sources(self):
         """One scientific SVG cannot silently represent two manuscript figures."""
-        markdown_text = "![Figure 1](figures/one.svg)\n![Figure 2](figures/one.svg)"
+        markdown_text = "![Figure 1](figures/one.svg)\n![Figure 2A](figures/one.svg)"
 
         with self.assertRaises(BuildError):
             collect_figures(markdown_text, self.fixture_root)
@@ -280,11 +280,11 @@ class RepositoryContractTests(unittest.TestCase):
         repository_root = Path(__file__).resolve().parents[2]
         docs = repository_root / "docs"
         expected_labels = [
-            "Figure 1", "Figure 2", "Figure 3", "Figure 4", "Figure 5A",
+            "Figure 1", "Figure 2A", "Figure 2B", "Figure 3", "Figure 4", "Figure 5A",
             "Figure 5B", "Figure 6", "Figure 7A", "Figure 7B",
         ]
         expected_assets = [
-            "figure-1.svg", "figure-2.svg", "figure-3.svg", "figure-4.svg",
+            "figure-1.svg", "figure-2a.svg", "figure-2b.svg", "figure-3.svg", "figure-4.svg",
             "figure-5a.svg", "figure-5b.svg", "figure-6.svg", "figure-7a.svg",
             "figure-7b.svg",
         ]
@@ -310,12 +310,12 @@ class RepositoryContractTests(unittest.TestCase):
             sorted(asset.name for asset in published_assets.glob("*.svg")), expected_assets
         )
         committed_page = (docs / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(committed_page.count('<figure class="display" id="figure-'), 9)
+        self.assertEqual(committed_page.count('<figure class="display" id="figure-'), 10)
 
         output = build(repository_root, docs)
         rebuilt_page = output.read_text(encoding="utf-8")
         self.assertEqual(output, docs / "index.html")
-        self.assertEqual(rebuilt_page.count('<figure class="display" id="figure-'), 9)
+        self.assertEqual(rebuilt_page.count('<figure class="display" id="figure-'), 10)
 
     def test_real_manuscript_publishes_all_viewer_urls_and_valid_citations(self):
         """Committed and rebuilt manuscripts must retain every viewer and both citations."""
@@ -371,7 +371,7 @@ class PageRenderingTests(unittest.TestCase):
 
     def write_complete_fixture(self, template: str) -> None:
         labels = [
-            "Figure 1", "Figure 2", "Figure 3", "Figure 4", "Figure 5A",
+            "Figure 1", "Figure 2A", "Figure 2B", "Figure 3", "Figure 4", "Figure 5A",
             "Figure 5B", "Figure 6", "Figure 7A", "Figure 7B",
         ]
         manuscript = [
@@ -431,7 +431,7 @@ class PageRenderingTests(unittest.TestCase):
             wrap_figures(body, {})
 
     def test_builds_complete_house_style_manuscript_page(self):
-        """A complete fixture must render the masthead and all nine linked figures."""
+        """A complete fixture must render the masthead and all ten linked figures."""
         self.write_complete_fixture(
             "<!doctype html><html><head><title>{{TITLE_TEXT}}</title>"
             '<meta name="description" content="{{DESCRIPTION}}">'
@@ -457,7 +457,7 @@ class PageRenderingTests(unittest.TestCase):
             page,
         )
         self.assertIn('rel="canonical" href="https://dholab.github.io/common-densoviruses/"', page)
-        self.assertEqual(page.count('<figure class="display" id="figure-'), 9)
+        self.assertEqual(page.count('<figure class="display" id="figure-'), 10)
         self.assertNotRegex(page, r"{{[^}]+}}")
         self.assertEqual((self.docs / "assets" / "og.png").read_bytes(), b"placeholder social preview")
 

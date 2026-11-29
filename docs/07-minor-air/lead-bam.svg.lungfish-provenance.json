@@ -1,0 +1,70 @@
+{
+  "workflowName": "IGV.js lead BAM SVG export",
+  "workflowVersion": "1.0",
+  "argv": [
+    "/opt/homebrew/Cellar/node/26.4.0/bin/node",
+    "/Users/dho/Documents/common-densoviruses/analysis/01-air-samples/minor-2023/export_bam_svg.mjs"
+  ],
+  "config": {
+    "reference": {
+      "id": "NC_076998.1",
+      "fastaURL": "http://127.0.0.1:8769/07-minor-air/data/reference.fasta",
+      "indexed": false
+    },
+    "locus": "NC_076998.1:1-4678",
+    "showIdeogram": false,
+    "tracks": [
+      {
+        "name": "SRR24010792 · preschool air · original mappings",
+        "type": "alignment",
+        "format": "bam",
+        "url": "http://127.0.0.1:8769/07-minor-air/data/bam/SRR24010792.bam",
+        "indexURL": "http://127.0.0.1:8769/07-minor-air/data/bam/SRR24010792.bam.bai",
+        "height": 320,
+        "showCoverage": true,
+        "colorBy": "strand",
+        "visibilityWindow": 10000,
+        "samplingWindowSize": 100,
+        "samplingDepth": 1000
+      }
+    ]
+  },
+  "toolName": "IGV.js",
+  "toolVersion": "2.15.11",
+  "runtimeIdentity": {
+    "node": "v26.4.0",
+    "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/149.0.0.0 Safari/537.36"
+  },
+  "inputs": [
+    {
+      "path": "/Users/dho/Documents/common-densoviruses/analysis/01-air-samples/minor-2023/export_bam_svg.mjs",
+      "sizeBytes": 3348,
+      "sha256": "e693894b9b791a86e18ac7d2ce1332792a898a1f7bd4a40504292d1069204089"
+    },
+    {
+      "path": "/Users/dho/Documents/common-densoviruses/docs/07-minor-air/data/reference.fasta",
+      "sizeBytes": 4750,
+      "sha256": "04a0c6c14201342b7b0f3485050a93f6866591a007fc4d1e30ffc820cb62ba34"
+    },
+    {
+      "path": "/Users/dho/Documents/common-densoviruses/docs/07-minor-air/data/bam/SRR24010792.bam",
+      "sizeBytes": 6938994,
+      "sha256": "c558369580d870aa1f85a4e4f213d1995d87b06a659703e21f46c041368053ca"
+    },
+    {
+      "path": "/Users/dho/Documents/common-densoviruses/docs/07-minor-air/data/bam/SRR24010792.bam.bai",
+      "sizeBytes": 592,
+      "sha256": "629f23c3a28df4756461b7f9a855814c63c32e952d5447ea578ee33efbecee61"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/Users/dho/Documents/common-densoviruses/docs/07-minor-air/lead-bam.svg",
+      "sizeBytes": 1575745,
+      "sha256": "cd7e1f90a12ecf7a530a4d27efd77803bb7f8c7fb9984be0635a32df2b1460b3"
+    }
+  ],
+  "exitStatus": 0,
+  "stderr": "",
+  "wallTimeSeconds": 2.962721
+}
