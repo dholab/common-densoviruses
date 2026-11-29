@@ -1,0 +1,423 @@
+{
+  "argv" : [
+    "EsViritu",
+    "-r",
+    "@/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz",
+    "-s",
+    "SRR24010792",
+    "-o",
+    "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792",
+    "-p",
+    "unpaired",
+    "-t",
+    "14",
+    "-q",
+    "True",
+    "--db",
+    "<storage-root>/databases/esviritu/esviritu-viral-db/v3.2.4",
+    "--keep",
+    "True"
+  ],
+  "createdAt" : "2026-11-26T00:20:47Z",
+  "exitStatus" : 0,
+  "files" : [
+    {
+      "checksumSHA256" : "9a947bc53bce28d027d78cb3940c1728b4a35f467d0344205776431f6140bcfc",
+      "fileSize" : 2161543266,
+      "format" : "fastq",
+      "path" : "@/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz",
+      "role" : "input"
+    },
+    {
+      "checksumSHA256" : "ccc31cec498768ad08a68167627236d6997a41dd9fa154c8b670b03850abbd84",
+      "fileSize" : 894643036,
+      "format" : "unknown",
+      "path" : "<storage-root>/databases/esviritu/esviritu-viral-db",
+      "role" : "reference"
+    },
+    {
+      "checksumSHA256" : "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa",
+      "fileSize" : 9697,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "a4463b6385b5779218e51d569ef6231cb9e3c29476572e89ee1e039bcf9495a5",
+      "fileSize" : 6559,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "cecd73e6510d144f8f7ecfc6a723a01f5594f1d17d7b7e544a8bb2cebd99e253",
+      "fileSize" : 5383,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f",
+      "fileSize" : 181899,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa",
+      "fileSize" : 9697,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "a4463b6385b5779218e51d569ef6231cb9e3c29476572e89ee1e039bcf9495a5",
+      "fileSize" : 6559,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "cecd73e6510d144f8f7ecfc6a723a01f5594f1d17d7b7e544a8bb2cebd99e253",
+      "fileSize" : 5383,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f",
+      "fileSize" : 181899,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "dd313b45764d291659ef260955b5aa156fee96c4d7d7bb8c71281943994b17b6",
+      "fileSize" : 1458,
+      "format" : "json",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json",
+      "role" : "output"
+    }
+  ],
+  "githubReleaseVersion" : "v1.3.3",
+  "id" : "7F71CABB-8D54-4F78-8445-72CF82C4EF2C",
+  "options" : {
+    "defaults" : {
+
+    },
+    "explicit" : {
+      "extraArgs" : {
+        "type" : "string",
+        "value" : ""
+      },
+      "inputMaterializationCommands" : {
+        "type" : "array",
+        "value" : [
+
+        ]
+      },
+      "originalInputs" : {
+        "type" : "array",
+        "value" : [
+          {
+            "type" : "file",
+            "value" : "@/Imports/SRR24010792.lungfishfastq"
+          }
+        ]
+      },
+      "qualityFilter" : {
+        "type" : "boolean",
+        "value" : true
+      },
+      "sample" : {
+        "type" : "string",
+        "value" : "SRR24010792"
+      },
+      "threads" : {
+        "type" : "integer",
+        "value" : 14
+      }
+    },
+    "resolvedDefaults" : {
+      "github_release_version" : {
+        "type" : "string",
+        "value" : "v1.3.3"
+      },
+      "inputReadLayout" : {
+        "type" : "string",
+        "value" : "single_end"
+      },
+      "inputReadLayoutMatePairs" : {
+        "type" : "integer",
+        "value" : 0
+      },
+      "inputReadLayoutReason" : {
+        "type" : "string",
+        "value" : "The bundle metadata records single-end reads, chosen at import."
+      },
+      "inputReadLayoutScannedRecords" : {
+        "type" : "integer",
+        "value" : 0
+      },
+      "inputReadLayoutScannedWholeFile" : {
+        "type" : "boolean",
+        "value" : false
+      },
+      "inputReadLayoutUnpairedRecords" : {
+        "type" : "integer",
+        "value" : 0
+      },
+      "pairedEnd" : {
+        "type" : "boolean",
+        "value" : false
+      },
+      "readFormat" : {
+        "type" : "string",
+        "value" : "unpaired"
+      }
+    }
+  },
+  "output" : {
+    "checksumSHA256" : "dd313b45764d291659ef260955b5aa156fee96c4d7d7bb8c71281943994b17b6",
+    "fileSize" : 1458,
+    "format" : "json",
+    "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json",
+    "role" : "output"
+  },
+  "outputs" : [
+    {
+      "checksumSHA256" : "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa",
+      "fileSize" : 9697,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "a4463b6385b5779218e51d569ef6231cb9e3c29476572e89ee1e039bcf9495a5",
+      "fileSize" : 6559,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "cecd73e6510d144f8f7ecfc6a723a01f5594f1d17d7b7e544a8bb2cebd99e253",
+      "fileSize" : 5383,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f",
+      "fileSize" : 181899,
+      "format" : "text",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+      "role" : "output"
+    },
+    {
+      "checksumSHA256" : "dd313b45764d291659ef260955b5aa156fee96c4d7d7bb8c71281943994b17b6",
+      "fileSize" : 1458,
+      "format" : "json",
+      "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json",
+      "role" : "output"
+    }
+  ],
+  "reproducibleCommand" : "EsViritu -r @/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz -s SRR24010792 -o @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792 -p unpaired -t 14 -q True --db <storage-root>/databases/esviritu/esviritu-viral-db/v3.2.4 --keep True",
+  "runtimeIdentity" : {
+    "appVersion" : "Lungfish 2026.11.17 (14707)",
+    "architecture" : "arm64",
+    "dependencySet" : "2026.2",
+    "executablePath" : "<external>/lungfish-cli",
+    "managedToolLockSHA256" : "0c7e42bccc2a4cc0492fa6dcbd728f286eb4c05b02959b596a81db4bc49c71dd",
+    "operatingSystemVersion" : "macOS 26.7.3 (arm64)"
+  },
+  "schemaVersion" : 2,
+  "signatures" : [
+
+  ],
+  "status" : "completed",
+  "steps" : [
+    {
+      "argv" : [
+        "EsViritu",
+        "-r",
+        "@/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz",
+        "-s",
+        "SRR24010792",
+        "-o",
+        "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792",
+        "-p",
+        "unpaired",
+        "-t",
+        "14",
+        "-q",
+        "True",
+        "--db",
+        "<storage-root>/databases/esviritu/esviritu-viral-db/v3.2.4",
+        "--keep",
+        "True"
+      ],
+      "completedAt" : "2026-11-26T00:23:51Z",
+      "dependsOn" : [
+
+      ],
+      "exitStatus" : 0,
+      "githubReleaseVersion" : "v1.3.3",
+      "id" : "31AC2B7E-F40E-4809-9E21-BB1E3E4CDB8C",
+      "inputs" : [
+        {
+          "checksumSHA256" : "9a947bc53bce28d027d78cb3940c1728b4a35f467d0344205776431f6140bcfc",
+          "fileSize" : 2161543266,
+          "format" : "fastq",
+          "path" : "@/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz",
+          "role" : "input"
+        },
+        {
+          "checksumSHA256" : "ccc31cec498768ad08a68167627236d6997a41dd9fa154c8b670b03850abbd84",
+          "fileSize" : 894643036,
+          "format" : "unknown",
+          "path" : "<storage-root>/databases/esviritu/esviritu-viral-db",
+          "role" : "reference"
+        }
+      ],
+      "observation" : {
+        "environment" : {
+          "base" : "hermetic",
+          "changed" : [
+            "ESVIRITU_DB",
+            "HOME",
+            "MAMBA_ROOT_PREFIX",
+            "PATH",
+            "TMPDIR"
+          ],
+          "pathPrefix" : [
+            "/usr/bin",
+            "/bin",
+            "/usr/sbin",
+            "/sbin"
+          ],
+          "values" : {
+            "MAMBA_ROOT_PREFIX" : "<tool-root>"
+          }
+        },
+        "outputComplete" : true,
+        "stage" : {
+          "count" : 1,
+          "index" : 0
+        },
+        "termination" : {
+          "code" : 0,
+          "kind" : "exited"
+        }
+      },
+      "outputs" : [
+        {
+          "checksumSHA256" : "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa",
+          "fileSize" : 9697,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "a4463b6385b5779218e51d569ef6231cb9e3c29476572e89ee1e039bcf9495a5",
+          "fileSize" : 6559,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "cecd73e6510d144f8f7ecfc6a723a01f5594f1d17d7b7e544a8bb2cebd99e253",
+          "fileSize" : 5383,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f",
+          "fileSize" : 181899,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+          "role" : "output"
+        }
+      ],
+      "reproducibleCommand" : "EsViritu -r @/Imports/SRR24010792.lungfishfastq/SRR24010792.fastq.gz -s SRR24010792 -o @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792 -p unpaired -t 14 -q True --db <storage-root>/databases/esviritu/esviritu-viral-db/v3.2.4 --keep True",
+      "resolvedOptions" : {
+
+      },
+      "startedAt" : "2026-11-26T00:23:51Z",
+      "stderr" : "\u001b[93m2026-11-25 18:20:49,390 - INFO - DB: <storage-root>/databases/esviritu/esviritu-viral-db/v3.2.4\u001b[0m\n\u001b[93m2026-11-25 18:20:49,390 - INFO - version 1.3.3\u001b[0m\n\u001b[93m2026-11-25 18:20:49,391 - INFO - Saved parameters to YAML: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_esviritu.params.yaml\u001b[0m\n\u001b[93m2026-11-25 18:20:49,391 - INFO - main read processing starting for SRR24010792\u001b[0m\n\u001b[93m2026-11-25 18:20:49,391 - INFO - Starting trim_filter...\u001b[0m\nDetecting adapter sequence for read1...\nNo adapter detected for read1\n\nRead1 before filtering:\ntotal reads: 5290110\ntotal bases: 3757768239\nQ20 bases: 2381791807(63.3831%)\nQ30 bases: 893069424(23.766%)\nQ40 bases: 0(0%)\n\nRead1 after filtering:\ntotal reads: 4533621\ntotal bases: 3215496780\nQ20 bases: 2175153936(67.646%)\nQ30 bases: 840855250(26.1501%)\nQ40 bases: 0(0%)\n\nFiltering result:\nreads passed filter: 4533621\nreads failed due to low quality: 756489\nreads failed due to too many N: 0\nreads failed due to too short: 0\nreads failed due to adapter dimer: 0\nreads with adapter trimmed: 0\nbases trimmed due to adapters: 0\n\nDuplication rate (may be overestimated since this is SE data): 0.00192813%\n\nJSON report: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792.fastp.json\nHTML report: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792.fastp.html\n... [truncated] ...\n[M::main] Real time: 12.208 sec; CPU: 73.734 sec; Peak RSS: 0.683 GB\n\u001b[93m2026-11-25 18:22:25,493 - INFO - Completed minimap2_f in 13.20 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:25,493 - INFO - Starting assembly_read_sharing_table...\u001b[0m\n\u001b[93m2026-11-25 18:22:25,975 - INFO - Completed assembly_read_sharing_table in 0.48 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:25,976 - INFO - Starting cluster_assemblies_by_read_sharing...\u001b[0m\n\u001b[93m2026-11-25 18:22:25,976 - INFO - Completed cluster_assemblies_by_read_sharing in 0.00 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:25,977 - INFO - Starting clust_record_getter...\u001b[0m\n[INFO]\u001b[0m 63 patterns loaded from file\n\u001b[93m2026-11-25 18:22:26,006 - INFO - Completed clust_record_getter in 0.03 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:26,006 - INFO - Starting minimap2_f...\u001b[0m\n[M::mm_idx_gen::0.003*2.23] collected minimizers\n[M::mm_idx_gen::0.005*4.27] sorted minimizers\n[M::main::0.005*4.25] loaded/built the index for 63 target sequence(s)\n[M::mm_mapopt_update::0.005*4.25] mid_occ = 10000\n[M::mm_idx_stat] kmer size: 21; skip: 11; is_hpc: 0; #seq: 63\n[M::mm_idx_stat::0.005*4.02] distinct minimizers: 35218 (98.74% are singletons); average occurrences: 1.013; average spacing: 6.028; total length: 215009\n[M::worker_pipeline::0.300*6.99] mapped 70779 sequences\n[M::worker_pipeline::0.557*6.98] mapped 70980 sequences\n[M::worker_pipeline::0.620*6.41] mapped 71814 sequences\n[M::worker_pipeline::0.813*6.73] mapped 70694 sequences\n[M::worker_pipeline::1.164*6.57] mapped 69583 sequences\n[M::worker_pipeline::1.374*6.38] mapped 72037 sequences\n[M::worker_pipeline::1.429*6.19] mapped 69823 sequences\n[M::worker_pipeline::1.685*6.44] mapped 71006 sequences\n[M::worker_pipeline::1.855*6.57] mapped 74500 sequences\n[M::worker_pipeline::2.088*6.29] mapped 69772 sequences\n[M::worker_pipeline::2.137*6.17] mapped 70823 sequences\n[M::worker_pipeline::2.300*6.27] mapped 70669 sequences\n[M::worker_pipeline::2.566*6.34] mapped 71951 sequences\n[M::worker_pipeline::2.659*6.22] mapped 71664 sequences\n[M::worker_pipeline::2.970*6.39] mapped 69516 sequences\n[M::worker_pipeline::3.226*6.16] mapped 71132 sequences\n[M::worker_pipeline::3.285*6.08] mapped 70455 sequences\n[M::worker_pipeline::3.509*6.24] mapped 77015 sequences\n[M::worker_pipeline::3.751*6.26] mapped 68406 sequences\n[M::worker_pipeline::3.795*6.21] mapped 66366 sequences\n[M::worker_pipeline::4.106*6.26] mapped 71134 sequences\n[M::worker_pipeline::4.146*6.21] mapped 67359 sequences\n[M::worker_pipeline::4.487*6.24] mapped 71740 sequences\n[M::worker_pipeline::4.705*6.20] mapped 69285 sequences\n[M::worker_pipeline::4.765*6.14] mapped 70563 sequences\n[M::worker_pipeline::5.063*6.20] mapped 64150 sequences\n[M::worker_pipeline::5.245*6.20] mapped 72442 sequences\n[M::worker_pipeline::5.366*6.16] mapped 68431 sequences\n[M::worker_pipeline::5.574*6.19] mapped 72117 sequences\n[M::worker_pipeline::5.624*6.15] mapped 74235 sequences\n[M::worker_pipeline::5.890*6.17] mapped 69532 sequences\n[M::worker_pipeline::5.949*6.13] mapped 70725 sequences\n[M::worker_pipeline::6.146*6.13] mapped 68086 sequences\n[M::worker_pipeline::6.486*6.12] mapped 72200 sequences\n[M::worker_pipeline::6.559*6.07] mapped 69807 sequences\n[M::worker_pipeline::6.702*6.07] mapped 71934 sequences\n[M::worker_pipeline::6.873*6.10] mapped 64492 sequences\n[M::worker_pipeline::7.162*6.19] mapped 72607 sequences\n[M::worker_pipeline::7.448*6.11] mapped 70450 sequences\n[M::worker_pipeline::7.652*6.09] mapped 73165 sequences\n[M::worker_pipeline::7.844*6.10] mapped 71360 sequences\n[M::worker_pipeline::7.910*6.06] mapped 70829 sequences\n[M::worker_pipeline::8.295*6.15] mapped 65302 sequences\n[M::worker_pipeline::8.364*6.13] mapped 71462 sequences\n[M::worker_pipeline::8.952*6.03] mapped 67478 sequences\n[M::worker_pipeline::9.046*6.00] mapped 73201 sequences\n[M::worker_pipeline::9.388*5.97] mapped 70748 sequences\n[M::worker_pipeline::9.576*5.97] mapped 70735 sequences\n[M::worker_pipeline::9.634*5.94] mapped 69402 sequences\n[M::worker_pipeline::9.974*6.02] mapped 76148 sequences\n[M::worker_pipeline::10.385*5.90] mapped 70969 sequences\n[M::worker_pipeline::10.445*5.88] mapped 70312 sequences\n[M::worker_pipeline::10.744*5.92] mapped 70747 sequences\n[M::worker_pipeline::10.829*5.89] mapped 70999 sequences\n[M::worker_pipeline::11.093*5.92] mapped 72327 sequences\n[M::worker_pipeline::11.151*5.90] mapped 61522 sequences\n[M::worker_pipeline::11.366*5.91] mapped 72376 sequences\n[M::worker_pipeline::11.395*5.90] mapped 61843 sequences\n[M::worker_pipeline::11.426*5.89] mapped 72020 sequences\n[M::worker_pipeline::11.628*5.92] mapped 72299 sequences\n[M::worker_pipeline::11.999*6.02] mapped 74261 sequences\n[M::worker_pipeline::12.301*6.04] mapped 71041 sequences\n[M::worker_pipeline::12.670*5.89] mapped 69886 sequences\n[M::worker_pipeline::12.787*5.84] mapped 71169 sequences\n[M::worker_pipeline::12.804*5.83] mapped 21746 sequences\n[M::main] Version: 2.31-r1302\n[M::main] CMD: minimap2 -t 14 -a -x sr --secondary=yes --secondary-seq --sam-hit-only --MD -f 10000 -N 100 -p 0.90 -K 50M @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792_second_clustered_refs.fasta @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792.trimmed.fastq\n[M::main] Real time: 12.805 sec; CPU: 74.629 sec; Peak RSS: 0.667 GB\n\u001b[93m2026-11-25 18:22:39,779 - INFO - Completed minimap2_f in 13.77 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:39,779 - INFO - Starting bam_to_consensus_fasta...\u001b[0m\n\u001b[93m2026-11-25 18:22:57,313 - INFO - Completed bam_to_consensus_fasta in 17.53 seconds\u001b[0m\n\u001b[93m2026-11-25 18:22:57,313 - INFO - Starting bam_to_coverm_table...\u001b[0m\n\u001b[93m2026-11-25 18:23:17,554 - INFO - Completed bam_to_coverm_table in 20.24 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:17,555 - INFO - Starting bam_coverage_windows...\u001b[0m\n\u001b[93m2026-11-25 18:23:44,389 - INFO - Completed bam_coverage_windows in 26.83 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:44,824 - INFO - Starting consensus_lca_taxonomy...\u001b[0m\n\u001b[93m2026-11-25 18:23:47,095 - INFO - consensus/reference assembly pair matches: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792.consensus_ref_assembly_matches.tsv\u001b[0m\n\u001b[93m2026-11-25 18:23:47,097 - INFO - consensus LCA taxonomy stats: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp/SRR24010792.consensus_lca_taxonomy.tsv\u001b[0m\n\u001b[93m2026-11-25 18:23:47,100 - INFO - Completed consensus_lca_taxonomy in 2.28 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:47,101 - INFO - Starting assembly_table_maker...\u001b[0m\n\u001b[93m2026-11-25 18:23:47,119 - INFO - Completed assembly_table_maker in 0.02 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:47,120 - INFO - summary table (per contig): @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv\u001b[0m\n\u001b[93m2026-11-25 18:23:47,120 - INFO - summary table (per assembly): @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv\u001b[0m\n\u001b[93m2026-11-25 18:23:47,120 - INFO - Starting tax_profile...\u001b[0m\n\u001b[93m2026-11-25 18:23:47,122 - INFO - Completed tax_profile in 0.00 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:47,122 - INFO - taxonomy table: @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv\u001b[0m\n\u001b[93m2026-11-25 18:23:47,909 - INFO - generating reactable report...\u001b[0m\nhtml file saved to ///Users/dho/Desktop/sandbox/32863/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_EsViritu_reactable.html\n\u001b[93m2026-11-25 18:23:49,273 - INFO - reactable report finished in 1.36 seconds\u001b[0m\n\u001b[93m2026-11-25 18:23:49,274 - INFO - keeping temp files in @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_temp\u001b[0m\n\u001b[93m2026-11-25 18:23:49,274 - INFO - EsViritu run for SRR24010792 finished in 00:02:59\u001b[0m\n",
+      "toolName" : "EsViritu",
+      "toolVersion" : "1.3.3",
+      "wallTimeSeconds" : 181.473936125
+    },
+    {
+      "argv" : [
+        "LungfishWorkflow",
+        "EsVirituResult.save",
+        "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json"
+      ],
+      "completedAt" : "2026-11-26T00:23:51Z",
+      "dependsOn" : [
+        "31AC2B7E-F40E-4809-9E21-BB1E3E4CDB8C"
+      ],
+      "exitStatus" : 0,
+      "id" : "00A465E3-5EAB-4BF4-87EA-DC7D9B56B3BA",
+      "inputs" : [
+        {
+          "checksumSHA256" : "0bcfb22e048dc9ded91bcf9f19036153c8b770f568ceb83cc4eabaff8de35aaa",
+          "fileSize" : 9697,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.info.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "a4463b6385b5779218e51d569ef6231cb9e3c29476572e89ee1e039bcf9495a5",
+          "fileSize" : 6559,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.detected_virus.assembly_summary.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "cecd73e6510d144f8f7ecfc6a723a01f5594f1d17d7b7e544a8bb2cebd99e253",
+          "fileSize" : 5383,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.tax_profile.tsv",
+          "role" : "output"
+        },
+        {
+          "checksumSHA256" : "9f22e4f3c9f3258322db0f15b0d130700e09d1758edf0af938185982ee98f47f",
+          "fileSize" : 181899,
+          "format" : "text",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792.virus_coverage_windows.tsv",
+          "role" : "output"
+        }
+      ],
+      "outputs" : [
+        {
+          "checksumSHA256" : "dd313b45764d291659ef260955b5aa156fee96c4d7d7bb8c71281943994b17b6",
+          "fileSize" : 1458,
+          "format" : "json",
+          "path" : "@/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json",
+          "role" : "output"
+        }
+      ],
+      "reproducibleCommand" : "LungfishWorkflow EsVirituResult.save @/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/esviritu-result.json",
+      "resolvedOptions" : {
+
+      },
+      "startedAt" : "2026-11-26T00:23:51Z",
+      "toolName" : "Lungfish EsViritu Result Sidecar",
+      "toolVersion" : "Lungfish 2026.11.17 (14707)",
+      "wallTimeSeconds" : 0.00035112500000000004
+    }
+  ],
+  "tool" : {
+    "kind" : "cli",
+    "name" : "EsViritu",
+    "version" : "1.3.3"
+  },
+  "toolName" : "EsViritu",
+  "toolVersion" : "1.3.3",
+  "wallTimeSeconds" : 183.29017305374146,
+  "workflowName" : "Viral Metagenomics Detection",
+  "workflowVersion" : "Lungfish 2026.11.17 (14707)"
+}

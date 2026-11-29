@@ -1,0 +1,1756 @@
+comparison	sample_a	sample_b	comparable_positions	identical_positions	differences	identity_pct
+nucleotide	HuCSFDV1_reference	SRR24010780	2630	2599	31	98.8213
+nucleotide	HuCSFDV1_reference	SRR24010781	3885	3856	29	99.2535
+nucleotide	HuCSFDV1_reference	SRR24010782	4312	4257	55	98.7245
+nucleotide	HuCSFDV1_reference	SRR24010783	3873	3790	83	97.8570
+nucleotide	HuCSFDV1_reference	SRR24010785	1872	1838	34	98.1838
+nucleotide	HuCSFDV1_reference	SRR24010786	4177	4138	39	99.0663
+nucleotide	HuCSFDV1_reference	SRR24010787	4372	4328	44	98.9936
+nucleotide	HuCSFDV1_reference	SRR24010788	4638	4599	39	99.1591
+nucleotide	HuCSFDV1_reference	SRR24010789	4501	4462	39	99.1335
+nucleotide	HuCSFDV1_reference	SRR24010791	1809	1786	23	98.7286
+nucleotide	HuCSFDV1_reference	SRR24010792	4640	4593	47	98.9871
+nucleotide	HuCSFDV1_reference	SRR24010793	4506	4459	47	98.9569
+nucleotide	HuCSFDV1_reference	SRR24010794	3418	3362	56	98.3616
+nucleotide	HuCSFDV1_reference	SRR24010795	2046	1997	49	97.6051
+nucleotide	HuCSFDV1_reference	SRR24010797	3476	3434	42	98.7917
+nucleotide	HuCSFDV1_reference	SRR24010801	3536	3469	67	98.1052
+nucleotide	HuCSFDV1_reference	SRR24010802	3390	3367	23	99.3215
+nucleotide	HuCSFDV1_reference	SRR24010803	2997	2959	38	98.7321
+nucleotide	HuCSFDV1_reference	SRR24010804	3643	3625	18	99.5059
+nucleotide	HuCSFDV1_reference	elementary-school-004-20250901-consensus	4224	4188	36	99.1477
+nucleotide	HuCSFDV1_reference	elementary-school-004-20250915-consensus	2829	2800	29	98.9749
+nucleotide	HuCSFDV1_reference	elementary-school-004-20250922-consensus	3734	3697	37	99.0091
+nucleotide	HuCSFDV1_reference	elementary-school-004-20250929-consensus	4525	4479	46	98.9834
+nucleotide	HuCSFDV1_reference	high-school-001-20250901-consensus	4619	4577	42	99.0907
+nucleotide	HuCSFDV1_reference	high-school-001-20250915-consensus	4032	3994	38	99.0575
+nucleotide	HuCSFDV1_reference	high-school-001-20250929-consensus	3419	3388	31	99.0933
+nucleotide	SRR24010780	SRR24010781	2032	2023	9	99.5571
+nucleotide	SRR24010780	SRR24010782	2396	2376	20	99.1653
+nucleotide	SRR24010780	SRR24010783	2131	2092	39	98.1699
+nucleotide	SRR24010780	SRR24010785	1344	1323	21	98.4375
+nucleotide	SRR24010780	SRR24010786	2434	2417	17	99.3016
+nucleotide	SRR24010780	SRR24010787	2629	2612	17	99.3534
+nucleotide	SRR24010780	SRR24010788	2629	2615	14	99.4675
+nucleotide	SRR24010780	SRR24010789	2537	2512	25	99.0146
+nucleotide	SRR24010780	SRR24010791	1225	1212	13	98.9388
+nucleotide	SRR24010780	SRR24010792	2630	2613	17	99.3536
+nucleotide	SRR24010780	SRR24010793	2499	2477	22	99.1196
+nucleotide	SRR24010780	SRR24010794	2000	1973	27	98.6500
+nucleotide	SRR24010780	SRR24010795	1424	1394	30	97.8933
+nucleotide	SRR24010780	SRR24010797	1977	1963	14	99.2919
+nucleotide	SRR24010780	SRR24010801	2300	2275	25	98.9130
+nucleotide	SRR24010780	SRR24010802	1833	1825	8	99.5636
+nucleotide	SRR24010780	SRR24010803	1154	1140	14	98.7868
+nucleotide	SRR24010780	SRR24010804	2144	2117	27	98.7407
+nucleotide	SRR24010780	elementary-school-004-20250901-consensus	2348	2328	20	99.1482
+nucleotide	SRR24010780	elementary-school-004-20250915-consensus	1825	1810	15	99.1781
+nucleotide	SRR24010780	elementary-school-004-20250922-consensus	1979	1961	18	99.0904
+nucleotide	SRR24010780	elementary-school-004-20250929-consensus	2605	2580	25	99.0403
+nucleotide	SRR24010780	high-school-001-20250901-consensus	2615	2598	17	99.3499
+nucleotide	SRR24010780	high-school-001-20250915-consensus	2513	2494	19	99.2439
+nucleotide	SRR24010780	high-school-001-20250929-consensus	1910	1891	19	99.0052
+nucleotide	SRR24010781	SRR24010782	3734	3713	21	99.4376
+nucleotide	SRR24010781	SRR24010783	3253	3221	32	99.0163
+nucleotide	SRR24010781	SRR24010785	1340	1331	9	99.3284
+nucleotide	SRR24010781	SRR24010786	3770	3749	21	99.4430
+nucleotide	SRR24010781	SRR24010787	3771	3753	18	99.5227
+nucleotide	SRR24010781	SRR24010788	3884	3867	17	99.5623
+nucleotide	SRR24010781	SRR24010789	3782	3750	32	99.1539
+nucleotide	SRR24010781	SRR24010791	1789	1769	20	98.8821
+nucleotide	SRR24010781	SRR24010792	3885	3865	20	99.4852
+nucleotide	SRR24010781	SRR24010793	3849	3824	25	99.3505
+nucleotide	SRR24010781	SRR24010794	3384	3333	51	98.4929
+nucleotide	SRR24010781	SRR24010795	1982	1947	35	98.2341
+nucleotide	SRR24010781	SRR24010797	2879	2861	18	99.3748
+nucleotide	SRR24010781	SRR24010801	3186	3150	36	98.8701
+nucleotide	SRR24010781	SRR24010802	3312	3309	3	99.9094
+nucleotide	SRR24010781	SRR24010803	2715	2697	18	99.3370
+nucleotide	SRR24010781	SRR24010804	3422	3393	29	99.1525
+nucleotide	SRR24010781	elementary-school-004-20250901-consensus	3480	3466	14	99.5977
+nucleotide	SRR24010781	elementary-school-004-20250915-consensus	2119	2109	10	99.5281
+nucleotide	SRR24010781	elementary-school-004-20250922-consensus	3046	3030	16	99.4747
+nucleotide	SRR24010781	elementary-school-004-20250929-consensus	3771	3750	21	99.4431
+nucleotide	SRR24010781	high-school-001-20250901-consensus	3865	3846	19	99.5084
+nucleotide	SRR24010781	high-school-001-20250915-consensus	3290	3270	20	99.3921
+nucleotide	SRR24010781	high-school-001-20250929-consensus	2856	2837	19	99.3347
+nucleotide	SRR24010782	SRR24010783	3669	3602	67	98.1739
+nucleotide	SRR24010782	SRR24010785	1706	1689	17	99.0035
+nucleotide	SRR24010782	SRR24010786	4017	3981	36	99.1038
+nucleotide	SRR24010782	SRR24010787	4132	4099	33	99.2014
+nucleotide	SRR24010782	SRR24010788	4311	4280	31	99.2809
+nucleotide	SRR24010782	SRR24010789	4207	4161	46	98.9066
+nucleotide	SRR24010782	SRR24010791	1656	1636	20	98.7923
+nucleotide	SRR24010782	SRR24010792	4312	4275	37	99.1419
+nucleotide	SRR24010782	SRR24010793	4259	4216	43	98.9904
+nucleotide	SRR24010782	SRR24010794	3265	3214	51	98.4380
+nucleotide	SRR24010782	SRR24010795	1905	1870	35	98.1627
+nucleotide	SRR24010782	SRR24010797	3236	3204	32	99.0111
+nucleotide	SRR24010782	SRR24010801	3378	3320	58	98.2830
+nucleotide	SRR24010782	SRR24010802	3237	3230	7	99.7838
+nucleotide	SRR24010782	SRR24010803	2927	2898	29	99.0092
+nucleotide	SRR24010782	SRR24010804	3483	3435	48	98.6219
+nucleotide	SRR24010782	elementary-school-004-20250901-consensus	3896	3866	30	99.2300
+nucleotide	SRR24010782	elementary-school-004-20250915-consensus	2623	2597	26	99.0088
+nucleotide	SRR24010782	elementary-school-004-20250922-consensus	3482	3451	31	99.1097
+nucleotide	SRR24010782	elementary-school-004-20250929-consensus	4202	4170	32	99.2385
+nucleotide	SRR24010782	high-school-001-20250901-consensus	4293	4257	36	99.1614
+nucleotide	SRR24010782	high-school-001-20250915-consensus	3737	3705	32	99.1437
+nucleotide	SRR24010782	high-school-001-20250929-consensus	3250	3222	28	99.1385
+nucleotide	SRR24010783	SRR24010785	1565	1527	38	97.5719
+nucleotide	SRR24010783	SRR24010786	3535	3472	63	98.2178
+nucleotide	SRR24010783	SRR24010787	3661	3599	62	98.3065
+nucleotide	SRR24010783	SRR24010788	3872	3809	63	98.3729
+nucleotide	SRR24010783	SRR24010789	3771	3691	80	97.8785
+nucleotide	SRR24010783	SRR24010791	1795	1770	25	98.6072
+nucleotide	SRR24010783	SRR24010792	3873	3809	64	98.3475
+nucleotide	SRR24010783	SRR24010793	3809	3739	70	98.1622
+nucleotide	SRR24010783	SRR24010794	2976	2908	68	97.7151
+nucleotide	SRR24010783	SRR24010795	1636	1597	39	97.6161
+nucleotide	SRR24010783	SRR24010797	2774	2716	58	97.9092
+nucleotide	SRR24010783	SRR24010801	2916	2856	60	97.9424
+nucleotide	SRR24010783	SRR24010802	2759	2725	34	98.7677
+nucleotide	SRR24010783	SRR24010803	2650	2600	50	98.1132
+nucleotide	SRR24010783	SRR24010804	3052	2987	65	97.8702
+nucleotide	SRR24010783	elementary-school-004-20250901-consensus	3461	3407	54	98.4398
+nucleotide	SRR24010783	elementary-school-004-20250915-consensus	2372	2338	34	98.5666
+nucleotide	SRR24010783	elementary-school-004-20250922-consensus	3000	2951	49	98.3667
+nucleotide	SRR24010783	elementary-school-004-20250929-consensus	3761	3697	64	98.2983
+nucleotide	SRR24010783	high-school-001-20250901-consensus	3853	3793	60	98.4428
+nucleotide	SRR24010783	high-school-001-20250915-consensus	3389	3325	64	98.1115
+nucleotide	SRR24010783	high-school-001-20250929-consensus	2810	2759	51	98.1851
+nucleotide	SRR24010785	SRR24010786	1621	1607	14	99.1363
+nucleotide	SRR24010785	SRR24010787	1740	1721	19	98.9080
+nucleotide	SRR24010785	SRR24010788	1871	1849	22	98.8242
+nucleotide	SRR24010785	SRR24010789	1781	1752	29	98.3717
+nucleotide	SRR24010785	SRR24010791	824	815	9	98.9078
+nucleotide	SRR24010785	SRR24010792	1872	1853	19	98.9850
+nucleotide	SRR24010785	SRR24010793	1844	1823	21	98.8612
+nucleotide	SRR24010785	SRR24010794	1348	1318	30	97.7745
+nucleotide	SRR24010785	SRR24010795	1054	1030	24	97.7230
+nucleotide	SRR24010785	SRR24010797	1429	1412	17	98.8104
+nucleotide	SRR24010785	SRR24010801	1448	1420	28	98.0663
+nucleotide	SRR24010785	SRR24010802	1290	1282	8	99.3798
+nucleotide	SRR24010785	SRR24010803	1198	1185	13	98.9149
+nucleotide	SRR24010785	SRR24010804	1093	1071	22	97.9872
+nucleotide	SRR24010785	elementary-school-004-20250901-consensus	1847	1830	17	99.0796
+nucleotide	SRR24010785	elementary-school-004-20250915-consensus	1436	1419	17	98.8162
+nucleotide	SRR24010785	elementary-school-004-20250922-consensus	1589	1574	15	99.0560
+nucleotide	SRR24010785	elementary-school-004-20250929-consensus	1869	1849	20	98.9299
+nucleotide	SRR24010785	high-school-001-20250901-consensus	1865	1846	19	98.9812
+nucleotide	SRR24010785	high-school-001-20250915-consensus	1755	1734	21	98.8034
+nucleotide	SRR24010785	high-school-001-20250929-consensus	1302	1287	15	98.8479
+nucleotide	SRR24010786	SRR24010787	4176	4172	4	99.9042
+nucleotide	SRR24010786	SRR24010788	4175	4155	20	99.5210
+nucleotide	SRR24010786	SRR24010789	4072	4035	37	99.0914
+nucleotide	SRR24010786	SRR24010791	1688	1674	14	99.1706
+nucleotide	SRR24010786	SRR24010792	4177	4166	11	99.7367
+nucleotide	SRR24010786	SRR24010793	4137	4120	17	99.5891
+nucleotide	SRR24010786	SRR24010794	3300	3260	40	98.7879
+nucleotide	SRR24010786	SRR24010795	1886	1845	41	97.8261
+nucleotide	SRR24010786	SRR24010797	3279	3253	26	99.2071
+nucleotide	SRR24010786	SRR24010801	3350	3294	56	98.3284
+nucleotide	SRR24010786	SRR24010802	3389	3372	17	99.4984
+nucleotide	SRR24010786	SRR24010803	2879	2853	26	99.0969
+nucleotide	SRR24010786	SRR24010804	3641	3601	40	98.9014
+nucleotide	SRR24010786	elementary-school-004-20250901-consensus	3773	3755	18	99.5229
+nucleotide	SRR24010786	elementary-school-004-20250915-consensus	2403	2390	13	99.4590
+nucleotide	SRR24010786	elementary-school-004-20250922-consensus	3299	3282	17	99.4847
+nucleotide	SRR24010786	elementary-school-004-20250929-consensus	4063	4039	24	99.4093
+nucleotide	SRR24010786	high-school-001-20250901-consensus	4158	4146	12	99.7114
+nucleotide	SRR24010786	high-school-001-20250915-consensus	3573	3556	17	99.5242
+nucleotide	SRR24010786	high-school-001-20250929-consensus	2959	2947	12	99.5945
+nucleotide	SRR24010787	SRR24010788	4371	4350	21	99.5196
+nucleotide	SRR24010787	SRR24010789	4268	4228	40	99.0628
+nucleotide	SRR24010787	SRR24010791	1688	1676	12	99.2891
+nucleotide	SRR24010787	SRR24010792	4372	4363	9	99.7941
+nucleotide	SRR24010787	SRR24010793	4241	4225	16	99.6227
+nucleotide	SRR24010787	SRR24010794	3300	3262	38	98.8485
+nucleotide	SRR24010787	SRR24010795	1886	1846	40	97.8791
+nucleotide	SRR24010787	SRR24010797	3474	3449	25	99.2804
+nucleotide	SRR24010787	SRR24010801	3421	3366	55	98.3923
+nucleotide	SRR24010787	SRR24010802	3389	3374	15	99.5574
+nucleotide	SRR24010787	SRR24010803	2880	2856	24	99.1667
+nucleotide	SRR24010787	SRR24010804	3643	3607	36	99.0118
+nucleotide	SRR24010787	elementary-school-004-20250901-consensus	3956	3939	17	99.5703
+nucleotide	SRR24010787	elementary-school-004-20250915-consensus	2599	2587	12	99.5383
+nucleotide	SRR24010787	elementary-school-004-20250922-consensus	3466	3450	16	99.5384
+nucleotide	SRR24010787	elementary-school-004-20250929-consensus	4257	4233	24	99.4362
+nucleotide	SRR24010787	high-school-001-20250901-consensus	4351	4340	11	99.7472
+nucleotide	SRR24010787	high-school-001-20250915-consensus	3767	3750	17	99.5487
+nucleotide	SRR24010787	high-school-001-20250929-consensus	3152	3139	13	99.5876
+nucleotide	SRR24010788	SRR24010789	4500	4468	32	99.2889
+nucleotide	SRR24010788	SRR24010791	1807	1784	23	98.7272
+nucleotide	SRR24010788	SRR24010792	4637	4613	24	99.4824
+nucleotide	SRR24010788	SRR24010793	4505	4478	27	99.4007
+nucleotide	SRR24010788	SRR24010794	3417	3367	50	98.5367
+nucleotide	SRR24010788	SRR24010795	2045	2002	43	97.8973
+nucleotide	SRR24010788	SRR24010797	3474	3453	21	99.3955
+nucleotide	SRR24010788	SRR24010801	3535	3482	53	98.5007
+nucleotide	SRR24010788	SRR24010802	3389	3376	13	99.6164
+nucleotide	SRR24010788	SRR24010803	2995	2971	24	99.1987
+nucleotide	SRR24010788	SRR24010804	3642	3613	29	99.2037
+nucleotide	SRR24010788	elementary-school-004-20250901-consensus	4220	4198	22	99.4787
+nucleotide	SRR24010788	elementary-school-004-20250915-consensus	2827	2814	13	99.5401
+nucleotide	SRR24010788	elementary-school-004-20250922-consensus	3732	3712	20	99.4641
+nucleotide	SRR24010788	elementary-school-004-20250929-consensus	4522	4494	28	99.3808
+nucleotide	SRR24010788	high-school-001-20250901-consensus	4615	4593	22	99.5233
+nucleotide	SRR24010788	high-school-001-20250915-consensus	4030	4006	24	99.4045
+nucleotide	SRR24010788	high-school-001-20250929-consensus	3418	3398	20	99.4149
+nucleotide	SRR24010789	SRR24010791	1715	1689	26	98.4840
+nucleotide	SRR24010789	SRR24010792	4501	4459	42	99.0669
+nucleotide	SRR24010789	SRR24010793	4369	4327	42	99.0387
+nucleotide	SRR24010789	SRR24010794	3323	3262	61	98.1643
+nucleotide	SRR24010789	SRR24010795	1957	1911	46	97.6495
+nucleotide	SRR24010789	SRR24010797	3373	3338	35	98.9623
+nucleotide	SRR24010789	SRR24010801	3440	3370	70	97.9651
+nucleotide	SRR24010789	SRR24010802	3291	3265	26	99.2100
+nucleotide	SRR24010789	SRR24010803	2894	2863	31	98.9288
+nucleotide	SRR24010789	SRR24010804	3540	3501	39	98.8983
+nucleotide	SRR24010789	elementary-school-004-20250901-consensus	4086	4058	28	99.3147
+nucleotide	SRR24010789	elementary-school-004-20250915-consensus	2696	2671	25	99.0727
+nucleotide	SRR24010789	elementary-school-004-20250922-consensus	3596	3566	30	99.1657
+nucleotide	SRR24010789	elementary-school-004-20250929-consensus	4387	4349	38	99.1338
+nucleotide	SRR24010789	high-school-001-20250901-consensus	4479	4441	38	99.1516
+nucleotide	SRR24010789	high-school-001-20250915-consensus	3915	3878	37	99.0549
+nucleotide	SRR24010789	high-school-001-20250929-consensus	3320	3290	30	99.0964
+nucleotide	SRR24010791	SRR24010792	1808	1796	12	99.3363
+nucleotide	SRR24010791	SRR24010793	1772	1756	16	99.0971
+nucleotide	SRR24010791	SRR24010794	1782	1749	33	98.1481
+nucleotide	SRR24010791	SRR24010795	1274	1235	39	96.9388
+nucleotide	SRR24010791	SRR24010797	849	838	11	98.7044
+nucleotide	SRR24010791	SRR24010801	1793	1764	29	98.3826
+nucleotide	SRR24010791	SRR24010802	1668	1650	18	98.9209
+nucleotide	SRR24010791	SRR24010803	1142	1128	14	98.7741
+nucleotide	SRR24010791	SRR24010804	1381	1359	22	98.4070
+nucleotide	SRR24010791	elementary-school-004-20250901-consensus	1619	1601	18	98.8882
+nucleotide	SRR24010791	elementary-school-004-20250915-consensus	1216	1201	15	98.7664
+nucleotide	SRR24010791	elementary-school-004-20250922-consensus	1218	1202	16	98.6864
+nucleotide	SRR24010791	elementary-school-004-20250929-consensus	1785	1764	21	98.8235
+nucleotide	SRR24010791	high-school-001-20250901-consensus	1790	1779	11	99.3855
+nucleotide	SRR24010791	high-school-001-20250915-consensus	1673	1658	15	99.1034
+nucleotide	SRR24010791	high-school-001-20250929-consensus	1154	1147	7	99.3934
+nucleotide	SRR24010792	SRR24010793	4506	4494	12	99.7337
+nucleotide	SRR24010792	SRR24010794	3418	3384	34	99.0053
+nucleotide	SRR24010792	SRR24010795	2046	2001	45	97.8006
+nucleotide	SRR24010792	SRR24010797	3476	3453	23	99.3383
+nucleotide	SRR24010792	SRR24010801	3536	3481	55	98.4446
+nucleotide	SRR24010792	SRR24010802	3390	3374	16	99.5280
+nucleotide	SRR24010792	SRR24010803	2997	2971	26	99.1325
+nucleotide	SRR24010792	SRR24010804	3643	3604	39	98.9295
+nucleotide	SRR24010792	elementary-school-004-20250901-consensus	4221	4204	17	99.5973
+nucleotide	SRR24010792	elementary-school-004-20250915-consensus	2826	2815	11	99.6108
+nucleotide	SRR24010792	elementary-school-004-20250922-consensus	3732	3715	17	99.5445
+nucleotide	SRR24010792	elementary-school-004-20250929-consensus	4523	4499	24	99.4694
+nucleotide	SRR24010792	high-school-001-20250901-consensus	4616	4609	7	99.8484
+nucleotide	SRR24010792	high-school-001-20250915-consensus	4030	4018	12	99.7022
+nucleotide	SRR24010792	high-school-001-20250929-consensus	3417	3408	9	99.7366
+nucleotide	SRR24010793	SRR24010794	3382	3339	43	98.7286
+nucleotide	SRR24010793	SRR24010795	2045	1998	47	97.7017
+nucleotide	SRR24010793	SRR24010797	3379	3350	29	99.1418
+nucleotide	SRR24010793	SRR24010801	3497	3435	62	98.2271
+nucleotide	SRR24010793	SRR24010802	3354	3334	20	99.4037
+nucleotide	SRR24010793	SRR24010803	2993	2963	30	98.9977
+nucleotide	SRR24010793	SRR24010804	3606	3565	41	98.8630
+nucleotide	SRR24010793	elementary-school-004-20250901-consensus	4092	4072	20	99.5112
+nucleotide	SRR24010793	elementary-school-004-20250915-consensus	2694	2682	12	99.5546
+nucleotide	SRR24010793	elementary-school-004-20250922-consensus	3600	3580	20	99.4444
+nucleotide	SRR24010793	elementary-school-004-20250929-consensus	4390	4366	24	99.4533
+nucleotide	SRR24010793	high-school-001-20250901-consensus	4485	4477	8	99.8216
+nucleotide	SRR24010793	high-school-001-20250915-consensus	3900	3888	12	99.6923
+nucleotide	SRR24010793	high-school-001-20250929-consensus	3311	3301	10	99.6980
+nucleotide	SRR24010794	SRR24010795	1954	1887	67	96.5711
+nucleotide	SRR24010794	SRR24010797	2420	2381	39	98.3884
+nucleotide	SRR24010794	SRR24010801	2711	2652	59	97.8237
+nucleotide	SRR24010794	SRR24010802	3060	3018	42	98.6275
+nucleotide	SRR24010794	SRR24010803	2253	2208	45	98.0027
+nucleotide	SRR24010794	SRR24010804	2961	2916	45	98.4802
+nucleotide	SRR24010794	elementary-school-004-20250901-consensus	3019	2973	46	98.4763
+nucleotide	SRR24010794	elementary-school-004-20250915-consensus	1796	1767	29	98.3853
+nucleotide	SRR24010794	elementary-school-004-20250922-consensus	2578	2539	39	98.4872
+nucleotide	SRR24010794	elementary-school-004-20250929-consensus	3390	3337	53	98.4366
+nucleotide	SRR24010794	high-school-001-20250901-consensus	3397	3359	38	98.8814
+nucleotide	SRR24010794	high-school-001-20250915-consensus	3051	3011	40	98.6890
+nucleotide	SRR24010794	high-school-001-20250929-consensus	2442	2415	27	98.8943
+nucleotide	SRR24010795	SRR24010797	1261	1239	22	98.2554
+nucleotide	SRR24010795	SRR24010801	1981	1938	43	97.8294
+nucleotide	SRR24010795	SRR24010802	1660	1629	31	98.1325
+nucleotide	SRR24010795	SRR24010803	1112	1087	25	97.7518
+nucleotide	SRR24010795	SRR24010804	1554	1516	38	97.5547
+nucleotide	SRR24010795	elementary-school-004-20250901-consensus	1710	1672	38	97.7778
+nucleotide	SRR24010795	elementary-school-004-20250915-consensus	1331	1307	24	98.1968
+nucleotide	SRR24010795	elementary-school-004-20250922-consensus	1658	1623	35	97.8890
+nucleotide	SRR24010795	elementary-school-004-20250929-consensus	2044	1997	47	97.7006
+nucleotide	SRR24010795	high-school-001-20250901-consensus	2035	1992	43	97.8870
+nucleotide	SRR24010795	high-school-001-20250915-consensus	1908	1867	41	97.8512
+nucleotide	SRR24010795	high-school-001-20250929-consensus	1394	1366	28	97.9914
+nucleotide	SRR24010797	SRR24010801	2529	2490	39	98.4579
+nucleotide	SRR24010797	SRR24010802	2548	2533	15	99.4113
+nucleotide	SRR24010797	SRR24010803	2571	2544	27	98.9498
+nucleotide	SRR24010797	SRR24010804	3052	3016	36	98.8204
+nucleotide	SRR24010797	elementary-school-004-20250901-consensus	3219	3200	19	99.4098
+nucleotide	SRR24010797	elementary-school-004-20250915-consensus	2083	2076	7	99.6639
+nucleotide	SRR24010797	elementary-school-004-20250922-consensus	2921	2905	16	99.4522
+nucleotide	SRR24010797	elementary-school-004-20250929-consensus	3362	3339	23	99.3159
+nucleotide	SRR24010797	high-school-001-20250901-consensus	3464	3441	23	99.3360
+nucleotide	SRR24010797	high-school-001-20250915-consensus	2935	2913	22	99.2504
+nucleotide	SRR24010797	high-school-001-20250929-consensus	2397	2378	19	99.2073
+nucleotide	SRR24010801	SRR24010802	2628	2599	29	98.8965
+nucleotide	SRR24010801	SRR24010803	2186	2136	50	97.7127
+nucleotide	SRR24010801	SRR24010804	2824	2778	46	98.3711
+nucleotide	SRR24010801	elementary-school-004-20250901-consensus	3180	3129	51	98.3962
+nucleotide	SRR24010801	elementary-school-004-20250915-consensus	2298	2266	32	98.6075
+nucleotide	SRR24010801	elementary-school-004-20250922-consensus	2793	2745	48	98.2814
+nucleotide	SRR24010801	elementary-school-004-20250929-consensus	3425	3369	56	98.3650
+nucleotide	SRR24010801	high-school-001-20250901-consensus	3518	3463	55	98.4366
+nucleotide	SRR24010801	high-school-001-20250915-consensus	2983	2935	48	98.3909
+nucleotide	SRR24010801	high-school-001-20250929-consensus	2363	2317	46	98.0533
+nucleotide	SRR24010802	SRR24010803	2427	2412	15	99.3820
+nucleotide	SRR24010802	SRR24010804	3041	3016	25	99.1779
+nucleotide	SRR24010802	elementary-school-004-20250901-consensus	3074	3063	11	99.6422
+nucleotide	SRR24010802	elementary-school-004-20250915-consensus	1746	1738	8	99.5418
+nucleotide	SRR24010802	elementary-school-004-20250922-consensus	2512	2499	13	99.4825
+nucleotide	SRR24010802	elementary-school-004-20250929-consensus	3360	3343	17	99.4940
+nucleotide	SRR24010802	high-school-001-20250901-consensus	3370	3355	15	99.5549
+nucleotide	SRR24010802	high-school-001-20250915-consensus	2881	2865	16	99.4446
+nucleotide	SRR24010802	high-school-001-20250929-consensus	2375	2360	15	99.3684
+nucleotide	SRR24010803	SRR24010804	2506	2469	37	98.5235
+nucleotide	SRR24010803	elementary-school-004-20250901-consensus	2802	2780	22	99.2148
+nucleotide	SRR24010803	elementary-school-004-20250915-consensus	1717	1708	9	99.4758
+nucleotide	SRR24010803	elementary-school-004-20250922-consensus	2426	2411	15	99.3817
+nucleotide	SRR24010803	elementary-school-004-20250929-consensus	2886	2863	23	99.2030
+nucleotide	SRR24010803	high-school-001-20250901-consensus	2985	2960	25	99.1625
+nucleotide	SRR24010803	high-school-001-20250915-consensus	2460	2441	19	99.2276
+nucleotide	SRR24010803	high-school-001-20250929-consensus	2098	2082	16	99.2374
+nucleotide	SRR24010804	elementary-school-004-20250901-consensus	3244	3210	34	98.9519
+nucleotide	SRR24010804	elementary-school-004-20250915-consensus	1924	1902	22	98.8565
+nucleotide	SRR24010804	elementary-school-004-20250922-consensus	2848	2819	29	98.9817
+nucleotide	SRR24010804	elementary-school-004-20250929-consensus	3528	3490	38	98.9229
+nucleotide	SRR24010804	high-school-001-20250901-consensus	3626	3592	34	99.0623
+nucleotide	SRR24010804	high-school-001-20250915-consensus	3097	3065	32	98.9667
+nucleotide	SRR24010804	high-school-001-20250929-consensus	2555	2532	23	99.0998
+nucleotide	elementary-school-004-20250901-consensus	elementary-school-004-20250915-consensus	2680	2678	2	99.9254
+nucleotide	elementary-school-004-20250901-consensus	elementary-school-004-20250922-consensus	3420	3419	1	99.9708
+nucleotide	elementary-school-004-20250901-consensus	elementary-school-004-20250929-consensus	4110	4109	1	99.9757
+nucleotide	elementary-school-004-20250901-consensus	high-school-001-20250901-consensus	4205	4189	16	99.6195
+nucleotide	elementary-school-004-20250901-consensus	high-school-001-20250915-consensus	3620	3602	18	99.5028
+nucleotide	elementary-school-004-20250901-consensus	high-school-001-20250929-consensus	3126	3113	13	99.5841
+nucleotide	elementary-school-004-20250915-consensus	elementary-school-004-20250922-consensus	2456	2455	1	99.9593
+nucleotide	elementary-school-004-20250915-consensus	elementary-school-004-20250929-consensus	2737	2735	2	99.9269
+nucleotide	elementary-school-004-20250915-consensus	high-school-001-20250901-consensus	2816	2806	10	99.6449
+nucleotide	elementary-school-004-20250915-consensus	high-school-001-20250915-consensus	2535	2525	10	99.6055
+nucleotide	elementary-school-004-20250915-consensus	high-school-001-20250929-consensus	2003	1994	9	99.5507
+nucleotide	elementary-school-004-20250922-consensus	elementary-school-004-20250929-consensus	3623	3621	2	99.9448
+nucleotide	elementary-school-004-20250922-consensus	high-school-001-20250901-consensus	3720	3705	15	99.5968
+nucleotide	elementary-school-004-20250922-consensus	high-school-001-20250915-consensus	3293	3277	16	99.5141
+nucleotide	elementary-school-004-20250922-consensus	high-school-001-20250929-consensus	2772	2758	14	99.4949
+nucleotide	elementary-school-004-20250929-consensus	high-school-001-20250901-consensus	4504	4483	21	99.5337
+nucleotide	elementary-school-004-20250929-consensus	high-school-001-20250915-consensus	3967	3945	22	99.4454
+nucleotide	elementary-school-004-20250929-consensus	high-school-001-20250929-consensus	3324	3304	20	99.3983
+nucleotide	high-school-001-20250901-consensus	high-school-001-20250915-consensus	4016	4014	2	99.9502
+nucleotide	high-school-001-20250901-consensus	high-school-001-20250929-consensus	3405	3403	2	99.9413
+nucleotide	high-school-001-20250915-consensus	high-school-001-20250929-consensus	3096	3092	4	99.8708
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010780	143	136	7	95.1049
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010781	462	460	2	99.5671
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010782	562	553	9	98.3986
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010783	483	459	24	95.0311
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010785	171	164	7	95.9064
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010786	566	558	8	98.5866
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010787	567	560	7	98.7654
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010788	568	562	6	98.9437
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010789	558	550	8	98.5663
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010792	568	562	6	98.9437
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010793	565	559	6	98.9381
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010794	309	306	3	99.0291
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010797	566	555	11	98.0565
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010801	290	277	13	95.5172
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010802	404	403	1	99.7525
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010803	536	527	9	98.3209
+putative nonstructural protein NS1	HuCSFDV1_reference	SRR24010804	531	529	2	99.6234
+putative nonstructural protein NS1	HuCSFDV1_reference	elementary-school-004-20250901-consensus	547	541	6	98.9031
+putative nonstructural protein NS1	HuCSFDV1_reference	elementary-school-004-20250915-consensus	253	248	5	98.0237
+putative nonstructural protein NS1	HuCSFDV1_reference	elementary-school-004-20250922-consensus	475	470	5	98.9474
+putative nonstructural protein NS1	HuCSFDV1_reference	elementary-school-004-20250929-consensus	535	529	6	98.8785
+putative nonstructural protein NS1	HuCSFDV1_reference	high-school-001-20250901-consensus	566	560	6	98.9399
+putative nonstructural protein NS1	HuCSFDV1_reference	high-school-001-20250915-consensus	418	414	4	99.0431
+putative nonstructural protein NS1	HuCSFDV1_reference	high-school-001-20250929-consensus	442	440	2	99.5475
+putative nonstructural protein NS1	SRR24010780	SRR24010781	41	40	1	97.5610
+putative nonstructural protein NS1	SRR24010780	SRR24010782	141	137	4	97.1631
+putative nonstructural protein NS1	SRR24010780	SRR24010783	137	126	11	91.9708
+putative nonstructural protein NS1	SRR24010780	SRR24010785	119	115	4	96.6387
+putative nonstructural protein NS1	SRR24010780	SRR24010786	142	140	2	98.5915
+putative nonstructural protein NS1	SRR24010780	SRR24010787	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	SRR24010788	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	SRR24010789	141	139	2	98.5816
+putative nonstructural protein NS1	SRR24010780	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010780	SRR24010792	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	SRR24010793	141	139	2	98.5816
+putative nonstructural protein NS1	SRR24010780	SRR24010794	34	32	2	94.1176
+putative nonstructural protein NS1	SRR24010780	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010780	SRR24010797	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	SRR24010801	78	77	1	98.7179
+putative nonstructural protein NS1	SRR24010780	SRR24010802	43	41	2	95.3488
+putative nonstructural protein NS1	SRR24010780	SRR24010803	119	116	3	97.4790
+putative nonstructural protein NS1	SRR24010780	SRR24010804	109	100	9	91.7431
+putative nonstructural protein NS1	SRR24010780	elementary-school-004-20250901-consensus	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	elementary-school-004-20250915-consensus	139	136	3	97.8417
+putative nonstructural protein NS1	SRR24010780	elementary-school-004-20250922-consensus	132	130	2	98.4848
+putative nonstructural protein NS1	SRR24010780	elementary-school-004-20250929-consensus	142	141	1	99.2958
+putative nonstructural protein NS1	SRR24010780	high-school-001-20250901-consensus	143	141	2	98.6014
+putative nonstructural protein NS1	SRR24010780	high-school-001-20250915-consensus	142	140	2	98.5915
+putative nonstructural protein NS1	SRR24010780	high-school-001-20250929-consensus	96	94	2	97.9167
+putative nonstructural protein NS1	SRR24010781	SRR24010782	458	453	5	98.9083
+putative nonstructural protein NS1	SRR24010781	SRR24010783	384	372	12	96.8750
+putative nonstructural protein NS1	SRR24010781	SRR24010785	72	71	1	98.6111
+putative nonstructural protein NS1	SRR24010781	SRR24010786	461	458	3	99.3492
+putative nonstructural protein NS1	SRR24010781	SRR24010787	462	460	2	99.5671
+putative nonstructural protein NS1	SRR24010781	SRR24010788	462	461	1	99.7835
+putative nonstructural protein NS1	SRR24010781	SRR24010789	454	451	3	99.3392
+putative nonstructural protein NS1	SRR24010781	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010781	SRR24010792	462	461	1	99.7835
+putative nonstructural protein NS1	SRR24010781	SRR24010793	462	461	1	99.7835
+putative nonstructural protein NS1	SRR24010781	SRR24010794	303	300	3	99.0099
+putative nonstructural protein NS1	SRR24010781	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010781	SRR24010797	460	453	7	98.4783
+putative nonstructural protein NS1	SRR24010781	SRR24010801	230	220	10	95.6522
+putative nonstructural protein NS1	SRR24010781	SRR24010802	382	381	1	99.7382
+putative nonstructural protein NS1	SRR24010781	SRR24010803	453	449	4	99.1170
+putative nonstructural protein NS1	SRR24010781	SRR24010804	461	458	3	99.3492
+putative nonstructural protein NS1	SRR24010781	elementary-school-004-20250901-consensus	440	439	1	99.7727
+putative nonstructural protein NS1	SRR24010781	elementary-school-004-20250915-consensus	152	151	1	99.3421
+putative nonstructural protein NS1	SRR24010781	elementary-school-004-20250922-consensus	379	378	1	99.7361
+putative nonstructural protein NS1	SRR24010781	elementary-school-004-20250929-consensus	430	429	1	99.7674
+putative nonstructural protein NS1	SRR24010781	high-school-001-20250901-consensus	459	458	1	99.7821
+putative nonstructural protein NS1	SRR24010781	high-school-001-20250915-consensus	314	313	1	99.6815
+putative nonstructural protein NS1	SRR24010781	high-school-001-20250929-consensus	383	382	1	99.7389
+putative nonstructural protein NS1	SRR24010782	SRR24010783	477	454	23	95.1782
+putative nonstructural protein NS1	SRR24010782	SRR24010785	169	165	4	97.6331
+putative nonstructural protein NS1	SRR24010782	SRR24010786	560	553	7	98.7500
+putative nonstructural protein NS1	SRR24010782	SRR24010787	561	555	6	98.9305
+putative nonstructural protein NS1	SRR24010782	SRR24010788	561	556	5	99.1087
+putative nonstructural protein NS1	SRR24010782	SRR24010789	552	545	7	98.7319
+putative nonstructural protein NS1	SRR24010782	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010782	SRR24010792	562	557	5	99.1103
+putative nonstructural protein NS1	SRR24010782	SRR24010793	559	554	5	99.1055
+putative nonstructural protein NS1	SRR24010782	SRR24010794	308	305	3	99.0260
+putative nonstructural protein NS1	SRR24010782	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010782	SRR24010797	560	549	11	98.0357
+putative nonstructural protein NS1	SRR24010782	SRR24010801	285	272	13	95.4386
+putative nonstructural protein NS1	SRR24010782	SRR24010802	403	402	1	99.7519
+putative nonstructural protein NS1	SRR24010782	SRR24010803	531	522	9	98.3051
+putative nonstructural protein NS1	SRR24010782	SRR24010804	525	514	11	97.9048
+putative nonstructural protein NS1	SRR24010782	elementary-school-004-20250901-consensus	540	535	5	99.0741
+putative nonstructural protein NS1	SRR24010782	elementary-school-004-20250915-consensus	246	240	6	97.5610
+putative nonstructural protein NS1	SRR24010782	elementary-school-004-20250922-consensus	468	463	5	98.9316
+putative nonstructural protein NS1	SRR24010782	elementary-school-004-20250929-consensus	531	527	4	99.2467
+putative nonstructural protein NS1	SRR24010782	high-school-001-20250901-consensus	559	554	5	99.1055
+putative nonstructural protein NS1	SRR24010782	high-school-001-20250915-consensus	411	408	3	99.2701
+putative nonstructural protein NS1	SRR24010782	high-school-001-20250929-consensus	439	435	4	99.0888
+putative nonstructural protein NS1	SRR24010783	SRR24010785	163	153	10	93.8650
+putative nonstructural protein NS1	SRR24010783	SRR24010786	481	459	22	95.4262
+putative nonstructural protein NS1	SRR24010783	SRR24010787	483	462	21	95.6522
+putative nonstructural protein NS1	SRR24010783	SRR24010788	483	463	20	95.8592
+putative nonstructural protein NS1	SRR24010783	SRR24010789	476	454	22	95.3782
+putative nonstructural protein NS1	SRR24010783	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010783	SRR24010792	483	463	20	95.8592
+putative nonstructural protein NS1	SRR24010783	SRR24010793	481	462	19	96.0499
+putative nonstructural protein NS1	SRR24010783	SRR24010794	293	280	13	95.5631
+putative nonstructural protein NS1	SRR24010783	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010783	SRR24010797	481	455	26	94.5946
+putative nonstructural protein NS1	SRR24010783	SRR24010801	220	207	13	94.0909
+putative nonstructural protein NS1	SRR24010783	SRR24010802	326	312	14	95.7055
+putative nonstructural protein NS1	SRR24010783	SRR24010803	456	433	23	94.9561
+putative nonstructural protein NS1	SRR24010783	SRR24010804	452	428	24	94.6903
+putative nonstructural protein NS1	SRR24010783	elementary-school-004-20250901-consensus	462	446	16	96.5368
+putative nonstructural protein NS1	SRR24010783	elementary-school-004-20250915-consensus	227	217	10	95.5947
+putative nonstructural protein NS1	SRR24010783	elementary-school-004-20250922-consensus	391	375	16	95.9079
+putative nonstructural protein NS1	SRR24010783	elementary-school-004-20250929-consensus	451	431	20	95.5654
+putative nonstructural protein NS1	SRR24010783	high-school-001-20250901-consensus	480	460	20	95.8333
+putative nonstructural protein NS1	SRR24010783	high-school-001-20250915-consensus	375	357	18	95.2000
+putative nonstructural protein NS1	SRR24010783	high-school-001-20250929-consensus	373	361	12	96.7828
+putative nonstructural protein NS1	SRR24010785	SRR24010786	170	168	2	98.8235
+putative nonstructural protein NS1	SRR24010785	SRR24010787	171	169	2	98.8304
+putative nonstructural protein NS1	SRR24010785	SRR24010788	171	169	2	98.8304
+putative nonstructural protein NS1	SRR24010785	SRR24010789	169	167	2	98.8166
+putative nonstructural protein NS1	SRR24010785	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010785	SRR24010792	171	169	2	98.8304
+putative nonstructural protein NS1	SRR24010785	SRR24010793	169	167	2	98.8166
+putative nonstructural protein NS1	SRR24010785	SRR24010794	76	76	0	100.0000
+putative nonstructural protein NS1	SRR24010785	SRR24010795	0	0	0	NA
+putative nonstructural protein NS1	SRR24010785	SRR24010797	171	166	5	97.0760
+putative nonstructural protein NS1	SRR24010785	SRR24010801	56	56	0	100.0000
+putative nonstructural protein NS1	SRR24010785	SRR24010802	92	91	1	98.9130
+putative nonstructural protein NS1	SRR24010785	SRR24010803	147	144	3	97.9592
+putative nonstructural protein NS1	SRR24010785	SRR24010804	139	130	9	93.5252
+putative nonstructural protein NS1	SRR24010785	elementary-school-004-20250901-consensus	171	169	2	98.8304
+putative nonstructural protein NS1	SRR24010785	elementary-school-004-20250915-consensus	131	129	2	98.4733
+putative nonstructural protein NS1	SRR24010785	elementary-school-004-20250922-consensus	158	156	2	98.7342
+putative nonstructural protein NS1	SRR24010785	elementary-school-004-20250929-consensus	170	168	2	98.8235
+putative nonstructural protein NS1	SRR24010785	high-school-001-20250901-consensus	171	169	2	98.8304
+putative nonstructural protein NS1	SRR24010785	high-school-001-20250915-consensus	170	168	2	98.8235
+putative nonstructural protein NS1	SRR24010785	high-school-001-20250929-consensus	123	122	1	99.1870
+putative nonstructural protein NS1	SRR24010786	SRR24010787	565	564	1	99.8230
+putative nonstructural protein NS1	SRR24010786	SRR24010788	565	563	2	99.6460
+putative nonstructural protein NS1	SRR24010786	SRR24010789	556	553	3	99.4604
+putative nonstructural protein NS1	SRR24010786	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010786	SRR24010792	566	564	2	99.6466
+putative nonstructural protein NS1	SRR24010786	SRR24010793	563	561	2	99.6448
+putative nonstructural protein NS1	SRR24010786	SRR24010794	309	307	2	99.3528
+putative nonstructural protein NS1	SRR24010786	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010786	SRR24010797	564	556	8	98.5816
+putative nonstructural protein NS1	SRR24010786	SRR24010801	289	278	11	96.1938
+putative nonstructural protein NS1	SRR24010786	SRR24010802	404	403	1	99.7525
+putative nonstructural protein NS1	SRR24010786	SRR24010803	534	528	6	98.8764
+putative nonstructural protein NS1	SRR24010786	SRR24010804	529	519	10	98.1096
+putative nonstructural protein NS1	SRR24010786	elementary-school-004-20250901-consensus	544	543	1	99.8162
+putative nonstructural protein NS1	SRR24010786	elementary-school-004-20250915-consensus	250	248	2	99.2000
+putative nonstructural protein NS1	SRR24010786	elementary-school-004-20250922-consensus	472	470	2	99.5763
+putative nonstructural protein NS1	SRR24010786	elementary-school-004-20250929-consensus	533	532	1	99.8124
+putative nonstructural protein NS1	SRR24010786	high-school-001-20250901-consensus	563	561	2	99.6448
+putative nonstructural protein NS1	SRR24010786	high-school-001-20250915-consensus	415	414	1	99.7590
+putative nonstructural protein NS1	SRR24010786	high-school-001-20250929-consensus	440	438	2	99.5455
+putative nonstructural protein NS1	SRR24010787	SRR24010788	567	566	1	99.8236
+putative nonstructural protein NS1	SRR24010787	SRR24010789	558	555	3	99.4624
+putative nonstructural protein NS1	SRR24010787	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010787	SRR24010792	567	566	1	99.8236
+putative nonstructural protein NS1	SRR24010787	SRR24010793	565	564	1	99.8230
+putative nonstructural protein NS1	SRR24010787	SRR24010794	309	307	2	99.3528
+putative nonstructural protein NS1	SRR24010787	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010787	SRR24010797	565	558	7	98.7611
+putative nonstructural protein NS1	SRR24010787	SRR24010801	290	280	10	96.5517
+putative nonstructural protein NS1	SRR24010787	SRR24010802	404	403	1	99.7525
+putative nonstructural protein NS1	SRR24010787	SRR24010803	535	530	5	99.0654
+putative nonstructural protein NS1	SRR24010787	SRR24010804	531	522	9	98.3051
+putative nonstructural protein NS1	SRR24010787	elementary-school-004-20250901-consensus	545	545	0	100.0000
+putative nonstructural protein NS1	SRR24010787	elementary-school-004-20250915-consensus	252	251	1	99.6032
+putative nonstructural protein NS1	SRR24010787	elementary-school-004-20250922-consensus	473	472	1	99.7886
+putative nonstructural protein NS1	SRR24010787	elementary-school-004-20250929-consensus	533	532	1	99.8124
+putative nonstructural protein NS1	SRR24010787	high-school-001-20250901-consensus	564	563	1	99.8227
+putative nonstructural protein NS1	SRR24010787	high-school-001-20250915-consensus	417	416	1	99.7602
+putative nonstructural protein NS1	SRR24010787	high-school-001-20250929-consensus	441	440	1	99.7732
+putative nonstructural protein NS1	SRR24010788	SRR24010789	558	556	2	99.6416
+putative nonstructural protein NS1	SRR24010788	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010788	SRR24010792	567	567	0	100.0000
+putative nonstructural protein NS1	SRR24010788	SRR24010793	565	565	0	100.0000
+putative nonstructural protein NS1	SRR24010788	SRR24010794	309	307	2	99.3528
+putative nonstructural protein NS1	SRR24010788	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010788	SRR24010797	565	559	6	98.9381
+putative nonstructural protein NS1	SRR24010788	SRR24010801	290	280	10	96.5517
+putative nonstructural protein NS1	SRR24010788	SRR24010802	404	404	0	100.0000
+putative nonstructural protein NS1	SRR24010788	SRR24010803	535	531	4	99.2523
+putative nonstructural protein NS1	SRR24010788	SRR24010804	531	523	8	98.4934
+putative nonstructural protein NS1	SRR24010788	elementary-school-004-20250901-consensus	546	546	0	100.0000
+putative nonstructural protein NS1	SRR24010788	elementary-school-004-20250915-consensus	253	252	1	99.6047
+putative nonstructural protein NS1	SRR24010788	elementary-school-004-20250922-consensus	474	474	0	100.0000
+putative nonstructural protein NS1	SRR24010788	elementary-school-004-20250929-consensus	534	534	0	100.0000
+putative nonstructural protein NS1	SRR24010788	high-school-001-20250901-consensus	565	565	0	100.0000
+putative nonstructural protein NS1	SRR24010788	high-school-001-20250915-consensus	418	418	0	100.0000
+putative nonstructural protein NS1	SRR24010788	high-school-001-20250929-consensus	442	442	0	100.0000
+putative nonstructural protein NS1	SRR24010789	SRR24010791	0	0	0	NA
+putative nonstructural protein NS1	SRR24010789	SRR24010792	558	556	2	99.6416
+putative nonstructural protein NS1	SRR24010789	SRR24010793	556	554	2	99.6403
+putative nonstructural protein NS1	SRR24010789	SRR24010794	306	304	2	99.3464
+putative nonstructural protein NS1	SRR24010789	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010789	SRR24010797	556	548	8	98.5612
+putative nonstructural protein NS1	SRR24010789	SRR24010801	283	273	10	96.4664
+putative nonstructural protein NS1	SRR24010789	SRR24010802	399	398	1	99.7494
+putative nonstructural protein NS1	SRR24010789	SRR24010803	526	520	6	98.8593
+putative nonstructural protein NS1	SRR24010789	SRR24010804	522	512	10	98.0843
+putative nonstructural protein NS1	SRR24010789	elementary-school-004-20250901-consensus	536	534	2	99.6269
+putative nonstructural protein NS1	SRR24010789	elementary-school-004-20250915-consensus	246	243	3	98.7805
+putative nonstructural protein NS1	SRR24010789	elementary-school-004-20250922-consensus	464	462	2	99.5690
+putative nonstructural protein NS1	SRR24010789	elementary-school-004-20250929-consensus	526	525	1	99.8099
+putative nonstructural protein NS1	SRR24010789	high-school-001-20250901-consensus	555	553	2	99.6396
+putative nonstructural protein NS1	SRR24010789	high-school-001-20250915-consensus	410	409	1	99.7561
+putative nonstructural protein NS1	SRR24010789	high-school-001-20250929-consensus	433	432	1	99.7691
+putative nonstructural protein NS1	SRR24010791	SRR24010792	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010793	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010794	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010795	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010797	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010801	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010802	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010803	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	SRR24010804	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	elementary-school-004-20250901-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	elementary-school-004-20250915-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	elementary-school-004-20250922-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	elementary-school-004-20250929-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	high-school-001-20250901-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	high-school-001-20250915-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010791	high-school-001-20250929-consensus	0	0	0	NA
+putative nonstructural protein NS1	SRR24010792	SRR24010793	565	565	0	100.0000
+putative nonstructural protein NS1	SRR24010792	SRR24010794	309	307	2	99.3528
+putative nonstructural protein NS1	SRR24010792	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010792	SRR24010797	566	560	6	98.9399
+putative nonstructural protein NS1	SRR24010792	SRR24010801	290	280	10	96.5517
+putative nonstructural protein NS1	SRR24010792	SRR24010802	404	404	0	100.0000
+putative nonstructural protein NS1	SRR24010792	SRR24010803	536	532	4	99.2537
+putative nonstructural protein NS1	SRR24010792	SRR24010804	531	523	8	98.4934
+putative nonstructural protein NS1	SRR24010792	elementary-school-004-20250901-consensus	546	546	0	100.0000
+putative nonstructural protein NS1	SRR24010792	elementary-school-004-20250915-consensus	252	251	1	99.6032
+putative nonstructural protein NS1	SRR24010792	elementary-school-004-20250922-consensus	474	474	0	100.0000
+putative nonstructural protein NS1	SRR24010792	elementary-school-004-20250929-consensus	534	534	0	100.0000
+putative nonstructural protein NS1	SRR24010792	high-school-001-20250901-consensus	565	565	0	100.0000
+putative nonstructural protein NS1	SRR24010792	high-school-001-20250915-consensus	417	417	0	100.0000
+putative nonstructural protein NS1	SRR24010792	high-school-001-20250929-consensus	441	441	0	100.0000
+putative nonstructural protein NS1	SRR24010793	SRR24010794	309	307	2	99.3528
+putative nonstructural protein NS1	SRR24010793	SRR24010795	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010793	SRR24010797	563	557	6	98.9343
+putative nonstructural protein NS1	SRR24010793	SRR24010801	290	280	10	96.5517
+putative nonstructural protein NS1	SRR24010793	SRR24010802	403	403	0	100.0000
+putative nonstructural protein NS1	SRR24010793	SRR24010803	533	529	4	99.2495
+putative nonstructural protein NS1	SRR24010793	SRR24010804	529	521	8	98.4877
+putative nonstructural protein NS1	SRR24010793	elementary-school-004-20250901-consensus	543	543	0	100.0000
+putative nonstructural protein NS1	SRR24010793	elementary-school-004-20250915-consensus	250	249	1	99.6000
+putative nonstructural protein NS1	SRR24010793	elementary-school-004-20250922-consensus	472	472	0	100.0000
+putative nonstructural protein NS1	SRR24010793	elementary-school-004-20250929-consensus	531	531	0	100.0000
+putative nonstructural protein NS1	SRR24010793	high-school-001-20250901-consensus	562	562	0	100.0000
+putative nonstructural protein NS1	SRR24010793	high-school-001-20250915-consensus	415	415	0	100.0000
+putative nonstructural protein NS1	SRR24010793	high-school-001-20250929-consensus	439	439	0	100.0000
+putative nonstructural protein NS1	SRR24010794	SRR24010795	7	7	0	100.0000
+putative nonstructural protein NS1	SRR24010794	SRR24010797	307	299	8	97.3941
+putative nonstructural protein NS1	SRR24010794	SRR24010801	80	74	6	92.5000
+putative nonstructural protein NS1	SRR24010794	SRR24010802	302	300	2	99.3377
+putative nonstructural protein NS1	SRR24010794	SRR24010803	302	298	4	98.6755
+putative nonstructural protein NS1	SRR24010794	SRR24010804	308	304	4	98.7013
+putative nonstructural protein NS1	SRR24010794	elementary-school-004-20250901-consensus	290	289	1	99.6552
+putative nonstructural protein NS1	SRR24010794	elementary-school-004-20250915-consensus	49	49	0	100.0000
+putative nonstructural protein NS1	SRR24010794	elementary-school-004-20250922-consensus	228	226	2	99.1228
+putative nonstructural protein NS1	SRR24010794	elementary-school-004-20250929-consensus	306	304	2	99.3464
+putative nonstructural protein NS1	SRR24010794	high-school-001-20250901-consensus	306	305	1	99.6732
+putative nonstructural protein NS1	SRR24010794	high-school-001-20250915-consensus	238	237	1	99.5798
+putative nonstructural protein NS1	SRR24010794	high-school-001-20250929-consensus	250	249	1	99.6000
+putative nonstructural protein NS1	SRR24010795	SRR24010797	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	SRR24010801	11	10	1	90.9091
+putative nonstructural protein NS1	SRR24010795	SRR24010802	0	0	0	NA
+putative nonstructural protein NS1	SRR24010795	SRR24010803	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	SRR24010804	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	elementary-school-004-20250901-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	elementary-school-004-20250915-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	elementary-school-004-20250922-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	elementary-school-004-20250929-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	high-school-001-20250901-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	high-school-001-20250915-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010795	high-school-001-20250929-consensus	11	11	0	100.0000
+putative nonstructural protein NS1	SRR24010797	SRR24010801	290	280	10	96.5517
+putative nonstructural protein NS1	SRR24010797	SRR24010802	402	396	6	98.5075
+putative nonstructural protein NS1	SRR24010797	SRR24010803	535	525	10	98.1308
+putative nonstructural protein NS1	SRR24010797	SRR24010804	529	516	13	97.5425
+putative nonstructural protein NS1	SRR24010797	elementary-school-004-20250901-consensus	544	538	6	98.8971
+putative nonstructural protein NS1	SRR24010797	elementary-school-004-20250915-consensus	252	251	1	99.6032
+putative nonstructural protein NS1	SRR24010797	elementary-school-004-20250922-consensus	473	470	3	99.3658
+putative nonstructural protein NS1	SRR24010797	elementary-school-004-20250929-consensus	532	526	6	98.8722
+putative nonstructural protein NS1	SRR24010797	high-school-001-20250901-consensus	563	557	6	98.9343
+putative nonstructural protein NS1	SRR24010797	high-school-001-20250915-consensus	416	411	5	98.7981
+putative nonstructural protein NS1	SRR24010797	high-school-001-20250929-consensus	439	433	6	98.6333
+putative nonstructural protein NS1	SRR24010801	SRR24010802	152	144	8	94.7368
+putative nonstructural protein NS1	SRR24010801	SRR24010803	267	254	13	95.1311
+putative nonstructural protein NS1	SRR24010801	SRR24010804	257	243	14	94.5525
+putative nonstructural protein NS1	SRR24010801	elementary-school-004-20250901-consensus	289	280	9	96.8858
+putative nonstructural protein NS1	SRR24010801	elementary-school-004-20250915-consensus	168	166	2	98.8095
+putative nonstructural protein NS1	SRR24010801	elementary-school-004-20250922-consensus	247	238	9	96.3563
+putative nonstructural protein NS1	SRR24010801	elementary-school-004-20250929-consensus	261	251	10	96.1686
+putative nonstructural protein NS1	SRR24010801	high-school-001-20250901-consensus	289	279	10	96.5398
+putative nonstructural protein NS1	SRR24010801	high-school-001-20250915-consensus	160	152	8	95.0000
+putative nonstructural protein NS1	SRR24010801	high-school-001-20250929-consensus	183	174	9	95.0820
+putative nonstructural protein NS1	SRR24010802	SRR24010803	396	393	3	99.2424
+putative nonstructural protein NS1	SRR24010802	SRR24010804	403	401	2	99.5037
+putative nonstructural protein NS1	SRR24010802	elementary-school-004-20250901-consensus	382	382	0	100.0000
+putative nonstructural protein NS1	SRR24010802	elementary-school-004-20250915-consensus	93	92	1	98.9247
+putative nonstructural protein NS1	SRR24010802	elementary-school-004-20250922-consensus	311	311	0	100.0000
+putative nonstructural protein NS1	SRR24010802	elementary-school-004-20250929-consensus	400	400	0	100.0000
+putative nonstructural protein NS1	SRR24010802	high-school-001-20250901-consensus	401	401	0	100.0000
+putative nonstructural protein NS1	SRR24010802	high-school-001-20250915-consensus	278	278	0	100.0000
+putative nonstructural protein NS1	SRR24010802	high-school-001-20250929-consensus	331	331	0	100.0000
+putative nonstructural protein NS1	SRR24010803	SRR24010804	521	510	11	97.8887
+putative nonstructural protein NS1	SRR24010803	elementary-school-004-20250901-consensus	514	510	4	99.2218
+putative nonstructural protein NS1	SRR24010803	elementary-school-004-20250915-consensus	225	222	3	98.6667
+putative nonstructural protein NS1	SRR24010803	elementary-school-004-20250922-consensus	444	441	3	99.3243
+putative nonstructural protein NS1	SRR24010803	elementary-school-004-20250929-consensus	503	499	4	99.2048
+putative nonstructural protein NS1	SRR24010803	high-school-001-20250901-consensus	533	529	4	99.2495
+putative nonstructural protein NS1	SRR24010803	high-school-001-20250915-consensus	386	385	1	99.7409
+putative nonstructural protein NS1	SRR24010803	high-school-001-20250929-consensus	411	409	2	99.5134
+putative nonstructural protein NS1	SRR24010804	elementary-school-004-20250901-consensus	509	501	8	98.4283
+putative nonstructural protein NS1	SRR24010804	elementary-school-004-20250915-consensus	217	210	7	96.7742
+putative nonstructural protein NS1	SRR24010804	elementary-school-004-20250922-consensus	438	431	7	98.4018
+putative nonstructural protein NS1	SRR24010804	elementary-school-004-20250929-consensus	498	490	8	98.3936
+putative nonstructural protein NS1	SRR24010804	high-school-001-20250901-consensus	528	520	8	98.4848
+putative nonstructural protein NS1	SRR24010804	high-school-001-20250915-consensus	382	376	6	98.4293
+putative nonstructural protein NS1	SRR24010804	high-school-001-20250929-consensus	418	415	3	99.2823
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	elementary-school-004-20250915-consensus	253	252	1	99.6047
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	elementary-school-004-20250922-consensus	453	453	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	elementary-school-004-20250929-consensus	513	513	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	high-school-001-20250901-consensus	545	545	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	high-school-001-20250915-consensus	397	397	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250901-consensus	high-school-001-20250929-consensus	425	425	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250915-consensus	elementary-school-004-20250922-consensus	240	239	1	99.5833
+putative nonstructural protein NS1	elementary-school-004-20250915-consensus	elementary-school-004-20250929-consensus	221	220	1	99.5475
+putative nonstructural protein NS1	elementary-school-004-20250915-consensus	high-school-001-20250901-consensus	253	252	1	99.6047
+putative nonstructural protein NS1	elementary-school-004-20250915-consensus	high-school-001-20250915-consensus	203	202	1	99.5074
+putative nonstructural protein NS1	elementary-school-004-20250915-consensus	high-school-001-20250929-consensus	203	202	1	99.5074
+putative nonstructural protein NS1	elementary-school-004-20250922-consensus	elementary-school-004-20250929-consensus	442	442	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250922-consensus	high-school-001-20250901-consensus	472	472	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250922-consensus	high-school-001-20250915-consensus	379	379	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250922-consensus	high-school-001-20250929-consensus	390	390	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250929-consensus	high-school-001-20250901-consensus	533	533	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250929-consensus	high-school-001-20250915-consensus	399	399	0	100.0000
+putative nonstructural protein NS1	elementary-school-004-20250929-consensus	high-school-001-20250929-consensus	416	416	0	100.0000
+putative nonstructural protein NS1	high-school-001-20250901-consensus	high-school-001-20250915-consensus	416	416	0	100.0000
+putative nonstructural protein NS1	high-school-001-20250901-consensus	high-school-001-20250929-consensus	441	441	0	100.0000
+putative nonstructural protein NS1	high-school-001-20250915-consensus	high-school-001-20250929-consensus	356	356	0	100.0000
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010780	86	83	3	96.5116
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010781	170	169	1	99.4118
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010782	234	230	4	98.2906
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010783	224	216	8	96.4286
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010785	135	132	3	97.7778
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010786	234	231	3	98.7179
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010787	235	233	2	99.1489
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010788	235	233	2	99.1489
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010789	233	231	2	99.1416
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010791	0	0	0	NA
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010792	235	233	2	99.1489
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010793	233	231	2	99.1416
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010794	173	169	4	97.6879
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010795	0	0	0	NA
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010797	232	224	8	96.5517
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010801	23	21	2	91.3043
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010802	192	191	1	99.4792
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010803	227	223	4	98.2379
+nonstructural protein NS2	HuCSFDV1_reference	SRR24010804	234	232	2	99.1453
+nonstructural protein NS2	HuCSFDV1_reference	elementary-school-004-20250901-consensus	235	233	2	99.1489
+nonstructural protein NS2	HuCSFDV1_reference	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	HuCSFDV1_reference	elementary-school-004-20250922-consensus	185	183	2	98.9189
+nonstructural protein NS2	HuCSFDV1_reference	elementary-school-004-20250929-consensus	232	230	2	99.1379
+nonstructural protein NS2	HuCSFDV1_reference	high-school-001-20250901-consensus	234	232	2	99.1453
+nonstructural protein NS2	HuCSFDV1_reference	high-school-001-20250915-consensus	216	214	2	99.0741
+nonstructural protein NS2	HuCSFDV1_reference	high-school-001-20250929-consensus	202	201	1	99.5050
+nonstructural protein NS2	SRR24010780	SRR24010781	23	23	0	100.0000
+nonstructural protein NS2	SRR24010780	SRR24010782	85	81	4	95.2941
+nonstructural protein NS2	SRR24010780	SRR24010783	83	77	6	92.7711
+nonstructural protein NS2	SRR24010780	SRR24010785	83	79	4	95.1807
+nonstructural protein NS2	SRR24010780	SRR24010786	85	83	2	97.6471
+nonstructural protein NS2	SRR24010780	SRR24010787	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	SRR24010788	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	SRR24010789	84	82	2	97.6190
+nonstructural protein NS2	SRR24010780	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010780	SRR24010792	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	SRR24010793	84	82	2	97.6190
+nonstructural protein NS2	SRR24010780	SRR24010794	27	26	1	96.2963
+nonstructural protein NS2	SRR24010780	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010780	SRR24010797	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010780	SRR24010802	44	43	1	97.7273
+nonstructural protein NS2	SRR24010780	SRR24010803	84	80	4	95.2381
+nonstructural protein NS2	SRR24010780	SRR24010804	86	82	4	95.3488
+nonstructural protein NS2	SRR24010780	elementary-school-004-20250901-consensus	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	elementary-school-004-20250915-consensus	82	79	3	96.3415
+nonstructural protein NS2	SRR24010780	elementary-school-004-20250922-consensus	75	73	2	97.3333
+nonstructural protein NS2	SRR24010780	elementary-school-004-20250929-consensus	85	84	1	98.8235
+nonstructural protein NS2	SRR24010780	high-school-001-20250901-consensus	86	84	2	97.6744
+nonstructural protein NS2	SRR24010780	high-school-001-20250915-consensus	84	82	2	97.6190
+nonstructural protein NS2	SRR24010780	high-school-001-20250929-consensus	56	54	2	96.4286
+nonstructural protein NS2	SRR24010781	SRR24010782	170	169	1	99.4118
+nonstructural protein NS2	SRR24010781	SRR24010783	160	158	2	98.7500
+nonstructural protein NS2	SRR24010781	SRR24010785	72	71	1	98.6111
+nonstructural protein NS2	SRR24010781	SRR24010786	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010787	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010788	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010789	169	169	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010781	SRR24010792	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010793	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010794	168	165	3	98.2143
+nonstructural protein NS2	SRR24010781	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010781	SRR24010797	167	161	6	96.4072
+nonstructural protein NS2	SRR24010781	SRR24010801	0	0	0	NA
+nonstructural protein NS2	SRR24010781	SRR24010802	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010803	163	163	0	100.0000
+nonstructural protein NS2	SRR24010781	SRR24010804	169	168	1	99.4083
+nonstructural protein NS2	SRR24010781	elementary-school-004-20250901-consensus	170	170	0	100.0000
+nonstructural protein NS2	SRR24010781	elementary-school-004-20250915-consensus	38	38	0	100.0000
+nonstructural protein NS2	SRR24010781	elementary-school-004-20250922-consensus	131	131	0	100.0000
+nonstructural protein NS2	SRR24010781	elementary-school-004-20250929-consensus	168	168	0	100.0000
+nonstructural protein NS2	SRR24010781	high-school-001-20250901-consensus	169	169	0	100.0000
+nonstructural protein NS2	SRR24010781	high-school-001-20250915-consensus	153	153	0	100.0000
+nonstructural protein NS2	SRR24010781	high-school-001-20250929-consensus	167	167	0	100.0000
+nonstructural protein NS2	SRR24010782	SRR24010783	223	215	8	96.4126
+nonstructural protein NS2	SRR24010782	SRR24010785	134	130	4	97.0149
+nonstructural protein NS2	SRR24010782	SRR24010786	233	230	3	98.7124
+nonstructural protein NS2	SRR24010782	SRR24010787	234	232	2	99.1453
+nonstructural protein NS2	SRR24010782	SRR24010788	234	232	2	99.1453
+nonstructural protein NS2	SRR24010782	SRR24010789	232	230	2	99.1379
+nonstructural protein NS2	SRR24010782	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010782	SRR24010792	234	232	2	99.1453
+nonstructural protein NS2	SRR24010782	SRR24010793	232	230	2	99.1379
+nonstructural protein NS2	SRR24010782	SRR24010794	172	168	4	97.6744
+nonstructural protein NS2	SRR24010782	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010782	SRR24010797	231	223	8	96.5368
+nonstructural protein NS2	SRR24010782	SRR24010801	23	21	2	91.3043
+nonstructural protein NS2	SRR24010782	SRR24010802	191	190	1	99.4764
+nonstructural protein NS2	SRR24010782	SRR24010803	226	222	4	98.2301
+nonstructural protein NS2	SRR24010782	SRR24010804	233	229	4	98.2833
+nonstructural protein NS2	SRR24010782	elementary-school-004-20250901-consensus	234	232	2	99.1453
+nonstructural protein NS2	SRR24010782	elementary-school-004-20250915-consensus	98	95	3	96.9388
+nonstructural protein NS2	SRR24010782	elementary-school-004-20250922-consensus	184	182	2	98.9130
+nonstructural protein NS2	SRR24010782	elementary-school-004-20250929-consensus	231	229	2	99.1342
+nonstructural protein NS2	SRR24010782	high-school-001-20250901-consensus	233	231	2	99.1416
+nonstructural protein NS2	SRR24010782	high-school-001-20250915-consensus	215	213	2	99.0698
+nonstructural protein NS2	SRR24010782	high-school-001-20250929-consensus	201	200	1	99.5025
+nonstructural protein NS2	SRR24010783	SRR24010785	129	122	7	94.5736
+nonstructural protein NS2	SRR24010783	SRR24010786	223	216	7	96.8610
+nonstructural protein NS2	SRR24010783	SRR24010787	224	218	6	97.3214
+nonstructural protein NS2	SRR24010783	SRR24010788	224	218	6	97.3214
+nonstructural protein NS2	SRR24010783	SRR24010789	222	216	6	97.2973
+nonstructural protein NS2	SRR24010783	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010783	SRR24010792	224	218	6	97.3214
+nonstructural protein NS2	SRR24010783	SRR24010793	222	216	6	97.2973
+nonstructural protein NS2	SRR24010783	SRR24010794	164	159	5	96.9512
+nonstructural protein NS2	SRR24010783	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010783	SRR24010797	221	209	12	94.5701
+nonstructural protein NS2	SRR24010783	SRR24010801	23	20	3	86.9565
+nonstructural protein NS2	SRR24010783	SRR24010802	182	178	4	97.8022
+nonstructural protein NS2	SRR24010783	SRR24010803	218	210	8	96.3303
+nonstructural protein NS2	SRR24010783	SRR24010804	223	215	8	96.4126
+nonstructural protein NS2	SRR24010783	elementary-school-004-20250901-consensus	224	218	6	97.3214
+nonstructural protein NS2	SRR24010783	elementary-school-004-20250915-consensus	94	89	5	94.6809
+nonstructural protein NS2	SRR24010783	elementary-school-004-20250922-consensus	177	173	4	97.7401
+nonstructural protein NS2	SRR24010783	elementary-school-004-20250929-consensus	221	215	6	97.2851
+nonstructural protein NS2	SRR24010783	high-school-001-20250901-consensus	223	217	6	97.3094
+nonstructural protein NS2	SRR24010783	high-school-001-20250915-consensus	206	200	6	97.0874
+nonstructural protein NS2	SRR24010783	high-school-001-20250929-consensus	191	189	2	98.9529
+nonstructural protein NS2	SRR24010785	SRR24010786	134	131	3	97.7612
+nonstructural protein NS2	SRR24010785	SRR24010787	135	133	2	98.5185
+nonstructural protein NS2	SRR24010785	SRR24010788	135	133	2	98.5185
+nonstructural protein NS2	SRR24010785	SRR24010789	133	131	2	98.4962
+nonstructural protein NS2	SRR24010785	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010785	SRR24010792	135	133	2	98.5185
+nonstructural protein NS2	SRR24010785	SRR24010793	133	131	2	98.4962
+nonstructural protein NS2	SRR24010785	SRR24010794	76	74	2	97.3684
+nonstructural protein NS2	SRR24010785	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010785	SRR24010797	135	130	5	96.2963
+nonstructural protein NS2	SRR24010785	SRR24010801	22	22	0	100.0000
+nonstructural protein NS2	SRR24010785	SRR24010802	93	92	1	98.9247
+nonstructural protein NS2	SRR24010785	SRR24010803	131	127	4	96.9466
+nonstructural protein NS2	SRR24010785	SRR24010804	135	131	4	97.0370
+nonstructural protein NS2	SRR24010785	elementary-school-004-20250901-consensus	135	133	2	98.5185
+nonstructural protein NS2	SRR24010785	elementary-school-004-20250915-consensus	95	92	3	96.8421
+nonstructural protein NS2	SRR24010785	elementary-school-004-20250922-consensus	123	121	2	98.3740
+nonstructural protein NS2	SRR24010785	elementary-school-004-20250929-consensus	134	132	2	98.5075
+nonstructural protein NS2	SRR24010785	high-school-001-20250901-consensus	135	133	2	98.5185
+nonstructural protein NS2	SRR24010785	high-school-001-20250915-consensus	133	131	2	98.4962
+nonstructural protein NS2	SRR24010785	high-school-001-20250929-consensus	104	103	1	99.0385
+nonstructural protein NS2	SRR24010786	SRR24010787	234	233	1	99.5726
+nonstructural protein NS2	SRR24010786	SRR24010788	234	233	1	99.5726
+nonstructural protein NS2	SRR24010786	SRR24010789	232	231	1	99.5690
+nonstructural protein NS2	SRR24010786	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010786	SRR24010792	234	233	1	99.5726
+nonstructural protein NS2	SRR24010786	SRR24010793	232	231	1	99.5690
+nonstructural protein NS2	SRR24010786	SRR24010794	173	170	3	98.2659
+nonstructural protein NS2	SRR24010786	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010786	SRR24010797	231	224	7	96.9697
+nonstructural protein NS2	SRR24010786	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010786	SRR24010802	192	192	0	100.0000
+nonstructural protein NS2	SRR24010786	SRR24010803	226	224	2	99.1150
+nonstructural protein NS2	SRR24010786	SRR24010804	233	230	3	98.7124
+nonstructural protein NS2	SRR24010786	elementary-school-004-20250901-consensus	234	233	1	99.5726
+nonstructural protein NS2	SRR24010786	elementary-school-004-20250915-consensus	98	96	2	97.9592
+nonstructural protein NS2	SRR24010786	elementary-school-004-20250922-consensus	184	183	1	99.4565
+nonstructural protein NS2	SRR24010786	elementary-school-004-20250929-consensus	231	230	1	99.5671
+nonstructural protein NS2	SRR24010786	high-school-001-20250901-consensus	233	232	1	99.5708
+nonstructural protein NS2	SRR24010786	high-school-001-20250915-consensus	215	214	1	99.5349
+nonstructural protein NS2	SRR24010786	high-school-001-20250929-consensus	201	200	1	99.5025
+nonstructural protein NS2	SRR24010787	SRR24010788	235	235	0	100.0000
+nonstructural protein NS2	SRR24010787	SRR24010789	233	233	0	100.0000
+nonstructural protein NS2	SRR24010787	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010787	SRR24010792	235	235	0	100.0000
+nonstructural protein NS2	SRR24010787	SRR24010793	233	233	0	100.0000
+nonstructural protein NS2	SRR24010787	SRR24010794	173	170	3	98.2659
+nonstructural protein NS2	SRR24010787	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010787	SRR24010797	232	226	6	97.4138
+nonstructural protein NS2	SRR24010787	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010787	SRR24010802	192	192	0	100.0000
+nonstructural protein NS2	SRR24010787	SRR24010803	227	225	2	99.1189
+nonstructural protein NS2	SRR24010787	SRR24010804	234	232	2	99.1453
+nonstructural protein NS2	SRR24010787	elementary-school-004-20250901-consensus	235	235	0	100.0000
+nonstructural protein NS2	SRR24010787	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	SRR24010787	elementary-school-004-20250922-consensus	185	185	0	100.0000
+nonstructural protein NS2	SRR24010787	elementary-school-004-20250929-consensus	232	232	0	100.0000
+nonstructural protein NS2	SRR24010787	high-school-001-20250901-consensus	234	234	0	100.0000
+nonstructural protein NS2	SRR24010787	high-school-001-20250915-consensus	216	216	0	100.0000
+nonstructural protein NS2	SRR24010787	high-school-001-20250929-consensus	202	202	0	100.0000
+nonstructural protein NS2	SRR24010788	SRR24010789	233	233	0	100.0000
+nonstructural protein NS2	SRR24010788	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010788	SRR24010792	235	235	0	100.0000
+nonstructural protein NS2	SRR24010788	SRR24010793	233	233	0	100.0000
+nonstructural protein NS2	SRR24010788	SRR24010794	173	170	3	98.2659
+nonstructural protein NS2	SRR24010788	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010788	SRR24010797	232	226	6	97.4138
+nonstructural protein NS2	SRR24010788	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010788	SRR24010802	192	192	0	100.0000
+nonstructural protein NS2	SRR24010788	SRR24010803	227	225	2	99.1189
+nonstructural protein NS2	SRR24010788	SRR24010804	234	232	2	99.1453
+nonstructural protein NS2	SRR24010788	elementary-school-004-20250901-consensus	235	235	0	100.0000
+nonstructural protein NS2	SRR24010788	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	SRR24010788	elementary-school-004-20250922-consensus	185	185	0	100.0000
+nonstructural protein NS2	SRR24010788	elementary-school-004-20250929-consensus	232	232	0	100.0000
+nonstructural protein NS2	SRR24010788	high-school-001-20250901-consensus	234	234	0	100.0000
+nonstructural protein NS2	SRR24010788	high-school-001-20250915-consensus	216	216	0	100.0000
+nonstructural protein NS2	SRR24010788	high-school-001-20250929-consensus	202	202	0	100.0000
+nonstructural protein NS2	SRR24010789	SRR24010791	0	0	0	NA
+nonstructural protein NS2	SRR24010789	SRR24010792	233	233	0	100.0000
+nonstructural protein NS2	SRR24010789	SRR24010793	231	231	0	100.0000
+nonstructural protein NS2	SRR24010789	SRR24010794	172	169	3	98.2558
+nonstructural protein NS2	SRR24010789	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010789	SRR24010797	230	224	6	97.3913
+nonstructural protein NS2	SRR24010789	SRR24010801	22	21	1	95.4545
+nonstructural protein NS2	SRR24010789	SRR24010802	191	191	0	100.0000
+nonstructural protein NS2	SRR24010789	SRR24010803	225	223	2	99.1111
+nonstructural protein NS2	SRR24010789	SRR24010804	232	230	2	99.1379
+nonstructural protein NS2	SRR24010789	elementary-school-004-20250901-consensus	233	233	0	100.0000
+nonstructural protein NS2	SRR24010789	elementary-school-004-20250915-consensus	97	96	1	98.9691
+nonstructural protein NS2	SRR24010789	elementary-school-004-20250922-consensus	183	183	0	100.0000
+nonstructural protein NS2	SRR24010789	elementary-school-004-20250929-consensus	230	230	0	100.0000
+nonstructural protein NS2	SRR24010789	high-school-001-20250901-consensus	232	232	0	100.0000
+nonstructural protein NS2	SRR24010789	high-school-001-20250915-consensus	215	215	0	100.0000
+nonstructural protein NS2	SRR24010789	high-school-001-20250929-consensus	201	201	0	100.0000
+nonstructural protein NS2	SRR24010791	SRR24010792	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010793	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010794	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010797	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010801	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010802	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010803	0	0	0	NA
+nonstructural protein NS2	SRR24010791	SRR24010804	0	0	0	NA
+nonstructural protein NS2	SRR24010791	elementary-school-004-20250901-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	elementary-school-004-20250915-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	elementary-school-004-20250922-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	elementary-school-004-20250929-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	high-school-001-20250901-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	high-school-001-20250915-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010791	high-school-001-20250929-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010792	SRR24010793	233	233	0	100.0000
+nonstructural protein NS2	SRR24010792	SRR24010794	173	170	3	98.2659
+nonstructural protein NS2	SRR24010792	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010792	SRR24010797	232	226	6	97.4138
+nonstructural protein NS2	SRR24010792	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010792	SRR24010802	192	192	0	100.0000
+nonstructural protein NS2	SRR24010792	SRR24010803	227	225	2	99.1189
+nonstructural protein NS2	SRR24010792	SRR24010804	234	232	2	99.1453
+nonstructural protein NS2	SRR24010792	elementary-school-004-20250901-consensus	235	235	0	100.0000
+nonstructural protein NS2	SRR24010792	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	SRR24010792	elementary-school-004-20250922-consensus	185	185	0	100.0000
+nonstructural protein NS2	SRR24010792	elementary-school-004-20250929-consensus	232	232	0	100.0000
+nonstructural protein NS2	SRR24010792	high-school-001-20250901-consensus	234	234	0	100.0000
+nonstructural protein NS2	SRR24010792	high-school-001-20250915-consensus	216	216	0	100.0000
+nonstructural protein NS2	SRR24010792	high-school-001-20250929-consensus	202	202	0	100.0000
+nonstructural protein NS2	SRR24010793	SRR24010794	173	170	3	98.2659
+nonstructural protein NS2	SRR24010793	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010793	SRR24010797	230	224	6	97.3913
+nonstructural protein NS2	SRR24010793	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010793	SRR24010802	191	191	0	100.0000
+nonstructural protein NS2	SRR24010793	SRR24010803	225	224	1	99.5556
+nonstructural protein NS2	SRR24010793	SRR24010804	232	230	2	99.1379
+nonstructural protein NS2	SRR24010793	elementary-school-004-20250901-consensus	233	233	0	100.0000
+nonstructural protein NS2	SRR24010793	elementary-school-004-20250915-consensus	97	96	1	98.9691
+nonstructural protein NS2	SRR24010793	elementary-school-004-20250922-consensus	184	184	0	100.0000
+nonstructural protein NS2	SRR24010793	elementary-school-004-20250929-consensus	230	230	0	100.0000
+nonstructural protein NS2	SRR24010793	high-school-001-20250901-consensus	232	232	0	100.0000
+nonstructural protein NS2	SRR24010793	high-school-001-20250915-consensus	214	214	0	100.0000
+nonstructural protein NS2	SRR24010793	high-school-001-20250929-consensus	200	200	0	100.0000
+nonstructural protein NS2	SRR24010794	SRR24010795	0	0	0	NA
+nonstructural protein NS2	SRR24010794	SRR24010797	170	161	9	94.7059
+nonstructural protein NS2	SRR24010794	SRR24010801	0	0	0	NA
+nonstructural protein NS2	SRR24010794	SRR24010802	173	170	3	98.2659
+nonstructural protein NS2	SRR24010794	SRR24010803	167	164	3	98.2036
+nonstructural protein NS2	SRR24010794	SRR24010804	172	168	4	97.6744
+nonstructural protein NS2	SRR24010794	elementary-school-004-20250901-consensus	173	170	3	98.2659
+nonstructural protein NS2	SRR24010794	elementary-school-004-20250915-consensus	42	42	0	100.0000
+nonstructural protein NS2	SRR24010794	elementary-school-004-20250922-consensus	135	132	3	97.7778
+nonstructural protein NS2	SRR24010794	elementary-school-004-20250929-consensus	170	167	3	98.2353
+nonstructural protein NS2	SRR24010794	high-school-001-20250901-consensus	172	169	3	98.2558
+nonstructural protein NS2	SRR24010794	high-school-001-20250915-consensus	156	153	3	98.0769
+nonstructural protein NS2	SRR24010794	high-school-001-20250929-consensus	170	167	3	98.2353
+nonstructural protein NS2	SRR24010795	SRR24010797	0	0	0	NA
+nonstructural protein NS2	SRR24010795	SRR24010801	0	0	0	NA
+nonstructural protein NS2	SRR24010795	SRR24010802	0	0	0	NA
+nonstructural protein NS2	SRR24010795	SRR24010803	0	0	0	NA
+nonstructural protein NS2	SRR24010795	SRR24010804	0	0	0	NA
+nonstructural protein NS2	SRR24010795	elementary-school-004-20250901-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	elementary-school-004-20250915-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	elementary-school-004-20250922-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	elementary-school-004-20250929-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	high-school-001-20250901-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	high-school-001-20250915-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010795	high-school-001-20250929-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010797	SRR24010801	23	22	1	95.6522
+nonstructural protein NS2	SRR24010797	SRR24010802	189	183	6	96.8254
+nonstructural protein NS2	SRR24010797	SRR24010803	225	217	8	96.4444
+nonstructural protein NS2	SRR24010797	SRR24010804	231	223	8	96.5368
+nonstructural protein NS2	SRR24010797	elementary-school-004-20250901-consensus	232	226	6	97.4138
+nonstructural protein NS2	SRR24010797	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	SRR24010797	elementary-school-004-20250922-consensus	183	180	3	98.3607
+nonstructural protein NS2	SRR24010797	elementary-school-004-20250929-consensus	229	223	6	97.3799
+nonstructural protein NS2	SRR24010797	high-school-001-20250901-consensus	231	225	6	97.4026
+nonstructural protein NS2	SRR24010797	high-school-001-20250915-consensus	214	208	6	97.1963
+nonstructural protein NS2	SRR24010797	high-school-001-20250929-consensus	199	193	6	96.9849
+nonstructural protein NS2	SRR24010801	SRR24010802	0	0	0	NA
+nonstructural protein NS2	SRR24010801	SRR24010803	23	22	1	95.6522
+nonstructural protein NS2	SRR24010801	SRR24010804	23	21	2	91.3043
+nonstructural protein NS2	SRR24010801	elementary-school-004-20250901-consensus	23	22	1	95.6522
+nonstructural protein NS2	SRR24010801	elementary-school-004-20250915-consensus	19	18	1	94.7368
+nonstructural protein NS2	SRR24010801	elementary-school-004-20250922-consensus	23	22	1	95.6522
+nonstructural protein NS2	SRR24010801	elementary-school-004-20250929-consensus	23	22	1	95.6522
+nonstructural protein NS2	SRR24010801	high-school-001-20250901-consensus	23	22	1	95.6522
+nonstructural protein NS2	SRR24010801	high-school-001-20250915-consensus	21	20	1	95.2381
+nonstructural protein NS2	SRR24010801	high-school-001-20250929-consensus	0	0	0	NA
+nonstructural protein NS2	SRR24010802	SRR24010803	185	184	1	99.4595
+nonstructural protein NS2	SRR24010802	SRR24010804	191	190	1	99.4764
+nonstructural protein NS2	SRR24010802	elementary-school-004-20250901-consensus	192	192	0	100.0000
+nonstructural protein NS2	SRR24010802	elementary-school-004-20250915-consensus	60	59	1	98.3333
+nonstructural protein NS2	SRR24010802	elementary-school-004-20250922-consensus	142	142	0	100.0000
+nonstructural protein NS2	SRR24010802	elementary-school-004-20250929-consensus	189	189	0	100.0000
+nonstructural protein NS2	SRR24010802	high-school-001-20250901-consensus	191	191	0	100.0000
+nonstructural protein NS2	SRR24010802	high-school-001-20250915-consensus	175	175	0	100.0000
+nonstructural protein NS2	SRR24010802	high-school-001-20250929-consensus	188	188	0	100.0000
+nonstructural protein NS2	SRR24010803	SRR24010804	226	222	4	98.2301
+nonstructural protein NS2	SRR24010803	elementary-school-004-20250901-consensus	227	225	2	99.1189
+nonstructural protein NS2	SRR24010803	elementary-school-004-20250915-consensus	95	92	3	96.8421
+nonstructural protein NS2	SRR24010803	elementary-school-004-20250922-consensus	180	178	2	98.8889
+nonstructural protein NS2	SRR24010803	elementary-school-004-20250929-consensus	224	222	2	99.1071
+nonstructural protein NS2	SRR24010803	high-school-001-20250901-consensus	226	224	2	99.1150
+nonstructural protein NS2	SRR24010803	high-school-001-20250915-consensus	209	207	2	99.0431
+nonstructural protein NS2	SRR24010803	high-school-001-20250929-consensus	194	192	2	98.9691
+nonstructural protein NS2	SRR24010804	elementary-school-004-20250901-consensus	234	232	2	99.1453
+nonstructural protein NS2	SRR24010804	elementary-school-004-20250915-consensus	99	97	2	97.9798
+nonstructural protein NS2	SRR24010804	elementary-school-004-20250922-consensus	185	183	2	98.9189
+nonstructural protein NS2	SRR24010804	elementary-school-004-20250929-consensus	231	229	2	99.1342
+nonstructural protein NS2	SRR24010804	high-school-001-20250901-consensus	233	231	2	99.1416
+nonstructural protein NS2	SRR24010804	high-school-001-20250915-consensus	215	213	2	99.0698
+nonstructural protein NS2	SRR24010804	high-school-001-20250929-consensus	201	200	1	99.5025
+nonstructural protein NS2	elementary-school-004-20250901-consensus	elementary-school-004-20250915-consensus	99	98	1	98.9899
+nonstructural protein NS2	elementary-school-004-20250901-consensus	elementary-school-004-20250922-consensus	185	185	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250901-consensus	elementary-school-004-20250929-consensus	232	232	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250901-consensus	high-school-001-20250901-consensus	234	234	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250901-consensus	high-school-001-20250915-consensus	216	216	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250901-consensus	high-school-001-20250929-consensus	202	202	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250915-consensus	elementary-school-004-20250922-consensus	86	85	1	98.8372
+nonstructural protein NS2	elementary-school-004-20250915-consensus	elementary-school-004-20250929-consensus	98	97	1	98.9796
+nonstructural protein NS2	elementary-school-004-20250915-consensus	high-school-001-20250901-consensus	99	98	1	98.9899
+nonstructural protein NS2	elementary-school-004-20250915-consensus	high-school-001-20250915-consensus	97	96	1	98.9691
+nonstructural protein NS2	elementary-school-004-20250915-consensus	high-school-001-20250929-consensus	73	72	1	98.6301
+nonstructural protein NS2	elementary-school-004-20250922-consensus	elementary-school-004-20250929-consensus	183	183	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250922-consensus	high-school-001-20250901-consensus	184	184	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250922-consensus	high-school-001-20250915-consensus	178	178	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250922-consensus	high-school-001-20250929-consensus	153	153	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250929-consensus	high-school-001-20250901-consensus	232	232	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250929-consensus	high-school-001-20250915-consensus	214	214	0	100.0000
+nonstructural protein NS2	elementary-school-004-20250929-consensus	high-school-001-20250929-consensus	200	200	0	100.0000
+nonstructural protein NS2	high-school-001-20250901-consensus	high-school-001-20250915-consensus	215	215	0	100.0000
+nonstructural protein NS2	high-school-001-20250901-consensus	high-school-001-20250929-consensus	202	202	0	100.0000
+nonstructural protein NS2	high-school-001-20250915-consensus	high-school-001-20250929-consensus	185	185	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010780	19	19	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010781	342	342	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010782	341	338	3	99.1202
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010783	271	261	10	96.3100
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010785	0	0	0	NA
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010786	344	342	2	99.4186
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010787	344	343	1	99.7093
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010788	345	345	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010789	337	335	2	99.4065
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010791	0	0	0	NA
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010792	345	345	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010793	344	344	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010797	345	345	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010803	341	338	3	99.1202
+nonstructural protein NS3	HuCSFDV1_reference	SRR24010804	343	343	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	elementary-school-004-20250901-consensus	324	324	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	elementary-school-004-20250915-consensus	116	116	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	elementary-school-004-20250922-consensus	301	301	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	elementary-school-004-20250929-consensus	315	315	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	high-school-001-20250901-consensus	344	344	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	high-school-001-20250915-consensus	209	209	0	100.0000
+nonstructural protein NS3	HuCSFDV1_reference	high-school-001-20250929-consensus	269	269	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010781	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010782	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010783	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010785	0	0	0	NA
+nonstructural protein NS3	SRR24010780	SRR24010786	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010787	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010788	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010789	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010780	SRR24010792	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010793	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010794	7	7	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010797	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010801	19	18	1	94.7368
+nonstructural protein NS3	SRR24010780	SRR24010802	0	0	0	NA
+nonstructural protein NS3	SRR24010780	SRR24010803	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	SRR24010804	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	elementary-school-004-20250901-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	elementary-school-004-20250915-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	elementary-school-004-20250922-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	elementary-school-004-20250929-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	high-school-001-20250901-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	high-school-001-20250915-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010780	high-school-001-20250929-consensus	19	19	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010782	338	335	3	99.1124
+nonstructural protein NS3	SRR24010781	SRR24010783	270	260	10	96.2963
+nonstructural protein NS3	SRR24010781	SRR24010785	0	0	0	NA
+nonstructural protein NS3	SRR24010781	SRR24010786	341	339	2	99.4135
+nonstructural protein NS3	SRR24010781	SRR24010787	342	341	1	99.7076
+nonstructural protein NS3	SRR24010781	SRR24010788	342	342	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010789	335	333	2	99.4030
+nonstructural protein NS3	SRR24010781	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010781	SRR24010792	342	342	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010793	342	342	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010794	185	183	2	98.9189
+nonstructural protein NS3	SRR24010781	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010797	342	342	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010801	230	220	10	95.6522
+nonstructural protein NS3	SRR24010781	SRR24010802	262	262	0	100.0000
+nonstructural protein NS3	SRR24010781	SRR24010803	338	335	3	99.1124
+nonstructural protein NS3	SRR24010781	SRR24010804	342	342	0	100.0000
+nonstructural protein NS3	SRR24010781	elementary-school-004-20250901-consensus	320	320	0	100.0000
+nonstructural protein NS3	SRR24010781	elementary-school-004-20250915-consensus	114	114	0	100.0000
+nonstructural protein NS3	SRR24010781	elementary-school-004-20250922-consensus	297	297	0	100.0000
+nonstructural protein NS3	SRR24010781	elementary-school-004-20250929-consensus	312	312	0	100.0000
+nonstructural protein NS3	SRR24010781	high-school-001-20250901-consensus	340	340	0	100.0000
+nonstructural protein NS3	SRR24010781	high-school-001-20250915-consensus	207	207	0	100.0000
+nonstructural protein NS3	SRR24010781	high-school-001-20250929-consensus	266	266	0	100.0000
+nonstructural protein NS3	SRR24010782	SRR24010783	267	254	13	95.1311
+nonstructural protein NS3	SRR24010782	SRR24010785	0	0	0	NA
+nonstructural protein NS3	SRR24010782	SRR24010786	340	335	5	98.5294
+nonstructural protein NS3	SRR24010782	SRR24010787	340	336	4	98.8235
+nonstructural protein NS3	SRR24010782	SRR24010788	340	337	3	99.1176
+nonstructural protein NS3	SRR24010782	SRR24010789	333	328	5	98.4985
+nonstructural protein NS3	SRR24010782	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010782	SRR24010792	341	338	3	99.1202
+nonstructural protein NS3	SRR24010782	SRR24010793	340	337	3	99.1176
+nonstructural protein NS3	SRR24010782	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010782	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010782	SRR24010797	341	338	3	99.1202
+nonstructural protein NS3	SRR24010782	SRR24010801	227	214	13	94.2731
+nonstructural protein NS3	SRR24010782	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	SRR24010782	SRR24010803	338	332	6	98.2249
+nonstructural protein NS3	SRR24010782	SRR24010804	339	336	3	99.1150
+nonstructural protein NS3	SRR24010782	elementary-school-004-20250901-consensus	319	316	3	99.0596
+nonstructural protein NS3	SRR24010782	elementary-school-004-20250915-consensus	111	108	3	97.2973
+nonstructural protein NS3	SRR24010782	elementary-school-004-20250922-consensus	296	293	3	98.9865
+nonstructural protein NS3	SRR24010782	elementary-school-004-20250929-consensus	313	311	2	99.3610
+nonstructural protein NS3	SRR24010782	high-school-001-20250901-consensus	339	336	3	99.1150
+nonstructural protein NS3	SRR24010782	high-school-001-20250915-consensus	204	203	1	99.5098
+nonstructural protein NS3	SRR24010782	high-school-001-20250929-consensus	267	264	3	98.8764
+nonstructural protein NS3	SRR24010783	SRR24010785	0	0	0	NA
+nonstructural protein NS3	SRR24010783	SRR24010786	270	258	12	95.5556
+nonstructural protein NS3	SRR24010783	SRR24010787	271	260	11	95.9410
+nonstructural protein NS3	SRR24010783	SRR24010788	271	261	10	96.3100
+nonstructural protein NS3	SRR24010783	SRR24010789	266	254	12	95.4887
+nonstructural protein NS3	SRR24010783	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010783	SRR24010792	271	261	10	96.3100
+nonstructural protein NS3	SRR24010783	SRR24010793	271	261	10	96.3100
+nonstructural protein NS3	SRR24010783	SRR24010794	175	164	11	93.7143
+nonstructural protein NS3	SRR24010783	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010783	SRR24010797	271	261	10	96.3100
+nonstructural protein NS3	SRR24010783	SRR24010801	165	155	10	93.9394
+nonstructural protein NS3	SRR24010783	SRR24010802	191	181	10	94.7644
+nonstructural protein NS3	SRR24010783	SRR24010803	268	255	13	95.1493
+nonstructural protein NS3	SRR24010783	SRR24010804	271	261	10	96.3100
+nonstructural protein NS3	SRR24010783	elementary-school-004-20250901-consensus	250	244	6	97.6000
+nonstructural protein NS3	SRR24010783	elementary-school-004-20250915-consensus	98	98	0	100.0000
+nonstructural protein NS3	SRR24010783	elementary-school-004-20250922-consensus	226	218	8	96.4602
+nonstructural protein NS3	SRR24010783	elementary-school-004-20250929-consensus	242	232	10	95.8678
+nonstructural protein NS3	SRR24010783	high-school-001-20250901-consensus	269	259	10	96.2825
+nonstructural protein NS3	SRR24010783	high-school-001-20250915-consensus	177	169	8	95.4802
+nonstructural protein NS3	SRR24010783	high-school-001-20250929-consensus	210	202	8	96.1905
+nonstructural protein NS3	SRR24010785	SRR24010786	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010787	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010788	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010789	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010792	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010793	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010794	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010795	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010797	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010801	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010802	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010803	0	0	0	NA
+nonstructural protein NS3	SRR24010785	SRR24010804	0	0	0	NA
+nonstructural protein NS3	SRR24010785	elementary-school-004-20250901-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	elementary-school-004-20250915-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	elementary-school-004-20250922-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	elementary-school-004-20250929-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	high-school-001-20250901-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	high-school-001-20250915-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010785	high-school-001-20250929-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010786	SRR24010787	343	342	1	99.7085
+nonstructural protein NS3	SRR24010786	SRR24010788	343	341	2	99.4169
+nonstructural protein NS3	SRR24010786	SRR24010789	336	333	3	99.1071
+nonstructural protein NS3	SRR24010786	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010786	SRR24010792	344	342	2	99.4186
+nonstructural protein NS3	SRR24010786	SRR24010793	343	341	2	99.4169
+nonstructural protein NS3	SRR24010786	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010786	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010786	SRR24010797	344	342	2	99.4186
+nonstructural protein NS3	SRR24010786	SRR24010801	230	219	11	95.2174
+nonstructural protein NS3	SRR24010786	SRR24010802	263	262	1	99.6198
+nonstructural protein NS3	SRR24010786	SRR24010803	340	335	5	98.5294
+nonstructural protein NS3	SRR24010786	SRR24010804	342	340	2	99.4152
+nonstructural protein NS3	SRR24010786	elementary-school-004-20250901-consensus	322	321	1	99.6894
+nonstructural protein NS3	SRR24010786	elementary-school-004-20250915-consensus	114	113	1	99.1228
+nonstructural protein NS3	SRR24010786	elementary-school-004-20250922-consensus	299	297	2	99.3311
+nonstructural protein NS3	SRR24010786	elementary-school-004-20250929-consensus	314	313	1	99.6815
+nonstructural protein NS3	SRR24010786	high-school-001-20250901-consensus	342	340	2	99.4152
+nonstructural protein NS3	SRR24010786	high-school-001-20250915-consensus	207	206	1	99.5169
+nonstructural protein NS3	SRR24010786	high-school-001-20250929-consensus	268	266	2	99.2537
+nonstructural protein NS3	SRR24010787	SRR24010788	344	343	1	99.7093
+nonstructural protein NS3	SRR24010787	SRR24010789	337	334	3	99.1098
+nonstructural protein NS3	SRR24010787	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010787	SRR24010792	344	343	1	99.7093
+nonstructural protein NS3	SRR24010787	SRR24010793	344	343	1	99.7093
+nonstructural protein NS3	SRR24010787	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010787	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010787	SRR24010797	344	343	1	99.7093
+nonstructural protein NS3	SRR24010787	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	SRR24010787	SRR24010802	263	262	1	99.6198
+nonstructural protein NS3	SRR24010787	SRR24010803	340	336	4	98.8235
+nonstructural protein NS3	SRR24010787	SRR24010804	343	342	1	99.7085
+nonstructural protein NS3	SRR24010787	elementary-school-004-20250901-consensus	322	322	0	100.0000
+nonstructural protein NS3	SRR24010787	elementary-school-004-20250915-consensus	115	115	0	100.0000
+nonstructural protein NS3	SRR24010787	elementary-school-004-20250922-consensus	299	298	1	99.6656
+nonstructural protein NS3	SRR24010787	elementary-school-004-20250929-consensus	313	312	1	99.6805
+nonstructural protein NS3	SRR24010787	high-school-001-20250901-consensus	342	341	1	99.7076
+nonstructural protein NS3	SRR24010787	high-school-001-20250915-consensus	208	207	1	99.5192
+nonstructural protein NS3	SRR24010787	high-school-001-20250929-consensus	268	267	1	99.6269
+nonstructural protein NS3	SRR24010788	SRR24010789	337	335	2	99.4065
+nonstructural protein NS3	SRR24010788	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010788	SRR24010792	344	344	0	100.0000
+nonstructural protein NS3	SRR24010788	SRR24010793	344	344	0	100.0000
+nonstructural protein NS3	SRR24010788	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010788	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010788	SRR24010797	344	344	0	100.0000
+nonstructural protein NS3	SRR24010788	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	SRR24010788	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	SRR24010788	SRR24010803	340	337	3	99.1176
+nonstructural protein NS3	SRR24010788	SRR24010804	343	343	0	100.0000
+nonstructural protein NS3	SRR24010788	elementary-school-004-20250901-consensus	323	323	0	100.0000
+nonstructural protein NS3	SRR24010788	elementary-school-004-20250915-consensus	116	116	0	100.0000
+nonstructural protein NS3	SRR24010788	elementary-school-004-20250922-consensus	300	300	0	100.0000
+nonstructural protein NS3	SRR24010788	elementary-school-004-20250929-consensus	314	314	0	100.0000
+nonstructural protein NS3	SRR24010788	high-school-001-20250901-consensus	343	343	0	100.0000
+nonstructural protein NS3	SRR24010788	high-school-001-20250915-consensus	209	209	0	100.0000
+nonstructural protein NS3	SRR24010788	high-school-001-20250929-consensus	269	269	0	100.0000
+nonstructural protein NS3	SRR24010789	SRR24010791	0	0	0	NA
+nonstructural protein NS3	SRR24010789	SRR24010792	337	335	2	99.4065
+nonstructural protein NS3	SRR24010789	SRR24010793	337	335	2	99.4065
+nonstructural protein NS3	SRR24010789	SRR24010794	184	182	2	98.9130
+nonstructural protein NS3	SRR24010789	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010789	SRR24010797	337	335	2	99.4065
+nonstructural protein NS3	SRR24010789	SRR24010801	225	215	10	95.5556
+nonstructural protein NS3	SRR24010789	SRR24010802	259	258	1	99.6139
+nonstructural protein NS3	SRR24010789	SRR24010803	333	328	5	98.4985
+nonstructural protein NS3	SRR24010789	SRR24010804	336	334	2	99.4048
+nonstructural protein NS3	SRR24010789	elementary-school-004-20250901-consensus	315	313	2	99.3651
+nonstructural protein NS3	SRR24010789	elementary-school-004-20250915-consensus	111	109	2	98.1982
+nonstructural protein NS3	SRR24010789	elementary-school-004-20250922-consensus	292	290	2	99.3151
+nonstructural protein NS3	SRR24010789	elementary-school-004-20250929-consensus	308	307	1	99.6753
+nonstructural protein NS3	SRR24010789	high-school-001-20250901-consensus	335	333	2	99.4030
+nonstructural protein NS3	SRR24010789	high-school-001-20250915-consensus	203	202	1	99.5074
+nonstructural protein NS3	SRR24010789	high-school-001-20250929-consensus	261	260	1	99.6169
+nonstructural protein NS3	SRR24010791	SRR24010792	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010793	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010794	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010795	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010797	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010801	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010802	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010803	0	0	0	NA
+nonstructural protein NS3	SRR24010791	SRR24010804	0	0	0	NA
+nonstructural protein NS3	SRR24010791	elementary-school-004-20250901-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	elementary-school-004-20250915-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	elementary-school-004-20250922-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	elementary-school-004-20250929-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	high-school-001-20250901-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	high-school-001-20250915-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010791	high-school-001-20250929-consensus	0	0	0	NA
+nonstructural protein NS3	SRR24010792	SRR24010793	344	344	0	100.0000
+nonstructural protein NS3	SRR24010792	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010792	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010792	SRR24010797	345	345	0	100.0000
+nonstructural protein NS3	SRR24010792	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	SRR24010792	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	SRR24010792	SRR24010803	341	338	3	99.1202
+nonstructural protein NS3	SRR24010792	SRR24010804	343	343	0	100.0000
+nonstructural protein NS3	SRR24010792	elementary-school-004-20250901-consensus	323	323	0	100.0000
+nonstructural protein NS3	SRR24010792	elementary-school-004-20250915-consensus	115	115	0	100.0000
+nonstructural protein NS3	SRR24010792	elementary-school-004-20250922-consensus	300	300	0	100.0000
+nonstructural protein NS3	SRR24010792	elementary-school-004-20250929-consensus	314	314	0	100.0000
+nonstructural protein NS3	SRR24010792	high-school-001-20250901-consensus	343	343	0	100.0000
+nonstructural protein NS3	SRR24010792	high-school-001-20250915-consensus	208	208	0	100.0000
+nonstructural protein NS3	SRR24010792	high-school-001-20250929-consensus	268	268	0	100.0000
+nonstructural protein NS3	SRR24010793	SRR24010794	186	184	2	98.9247
+nonstructural protein NS3	SRR24010793	SRR24010795	11	11	0	100.0000
+nonstructural protein NS3	SRR24010793	SRR24010797	344	344	0	100.0000
+nonstructural protein NS3	SRR24010793	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	SRR24010793	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	SRR24010793	SRR24010803	340	337	3	99.1176
+nonstructural protein NS3	SRR24010793	SRR24010804	343	343	0	100.0000
+nonstructural protein NS3	SRR24010793	elementary-school-004-20250901-consensus	322	322	0	100.0000
+nonstructural protein NS3	SRR24010793	elementary-school-004-20250915-consensus	115	115	0	100.0000
+nonstructural protein NS3	SRR24010793	elementary-school-004-20250922-consensus	299	299	0	100.0000
+nonstructural protein NS3	SRR24010793	elementary-school-004-20250929-consensus	313	313	0	100.0000
+nonstructural protein NS3	SRR24010793	high-school-001-20250901-consensus	342	342	0	100.0000
+nonstructural protein NS3	SRR24010793	high-school-001-20250915-consensus	208	208	0	100.0000
+nonstructural protein NS3	SRR24010793	high-school-001-20250929-consensus	268	268	0	100.0000
+nonstructural protein NS3	SRR24010794	SRR24010795	7	7	0	100.0000
+nonstructural protein NS3	SRR24010794	SRR24010797	186	184	2	98.9247
+nonstructural protein NS3	SRR24010794	SRR24010801	80	74	6	92.5000
+nonstructural protein NS3	SRR24010794	SRR24010802	179	177	2	98.8827
+nonstructural protein NS3	SRR24010794	SRR24010803	183	179	4	97.8142
+nonstructural protein NS3	SRR24010794	SRR24010804	186	184	2	98.9247
+nonstructural protein NS3	SRR24010794	elementary-school-004-20250901-consensus	167	166	1	99.4012
+nonstructural protein NS3	SRR24010794	elementary-school-004-20250915-consensus	7	7	0	100.0000
+nonstructural protein NS3	SRR24010794	elementary-school-004-20250922-consensus	142	140	2	98.5915
+nonstructural protein NS3	SRR24010794	elementary-school-004-20250929-consensus	186	184	2	98.9247
+nonstructural protein NS3	SRR24010794	high-school-001-20250901-consensus	184	183	1	99.4565
+nonstructural protein NS3	SRR24010794	high-school-001-20250915-consensus	128	127	1	99.2188
+nonstructural protein NS3	SRR24010794	high-school-001-20250929-consensus	130	129	1	99.2308
+nonstructural protein NS3	SRR24010795	SRR24010797	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	SRR24010801	11	10	1	90.9091
+nonstructural protein NS3	SRR24010795	SRR24010802	0	0	0	NA
+nonstructural protein NS3	SRR24010795	SRR24010803	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	SRR24010804	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	elementary-school-004-20250901-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	elementary-school-004-20250915-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	elementary-school-004-20250922-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	elementary-school-004-20250929-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	high-school-001-20250901-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	high-school-001-20250915-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010795	high-school-001-20250929-consensus	11	11	0	100.0000
+nonstructural protein NS3	SRR24010797	SRR24010801	231	221	10	95.6710
+nonstructural protein NS3	SRR24010797	SRR24010802	263	263	0	100.0000
+nonstructural protein NS3	SRR24010797	SRR24010803	341	338	3	99.1202
+nonstructural protein NS3	SRR24010797	SRR24010804	343	343	0	100.0000
+nonstructural protein NS3	SRR24010797	elementary-school-004-20250901-consensus	323	323	0	100.0000
+nonstructural protein NS3	SRR24010797	elementary-school-004-20250915-consensus	115	115	0	100.0000
+nonstructural protein NS3	SRR24010797	elementary-school-004-20250922-consensus	300	300	0	100.0000
+nonstructural protein NS3	SRR24010797	elementary-school-004-20250929-consensus	314	314	0	100.0000
+nonstructural protein NS3	SRR24010797	high-school-001-20250901-consensus	343	343	0	100.0000
+nonstructural protein NS3	SRR24010797	high-school-001-20250915-consensus	208	208	0	100.0000
+nonstructural protein NS3	SRR24010797	high-school-001-20250929-consensus	268	268	0	100.0000
+nonstructural protein NS3	SRR24010801	SRR24010802	152	144	8	94.7368
+nonstructural protein NS3	SRR24010801	SRR24010803	230	217	13	94.3478
+nonstructural protein NS3	SRR24010801	SRR24010804	231	221	10	95.6710
+nonstructural protein NS3	SRR24010801	elementary-school-004-20250901-consensus	230	221	9	96.0870
+nonstructural protein NS3	SRR24010801	elementary-school-004-20250915-consensus	113	111	2	98.2301
+nonstructural protein NS3	SRR24010801	elementary-school-004-20250922-consensus	188	179	9	95.2128
+nonstructural protein NS3	SRR24010801	elementary-school-004-20250929-consensus	202	192	10	95.0495
+nonstructural protein NS3	SRR24010801	high-school-001-20250901-consensus	230	220	10	95.6522
+nonstructural protein NS3	SRR24010801	high-school-001-20250915-consensus	102	94	8	92.1569
+nonstructural protein NS3	SRR24010801	high-school-001-20250929-consensus	162	153	9	94.4444
+nonstructural protein NS3	SRR24010802	SRR24010803	260	257	3	98.8462
+nonstructural protein NS3	SRR24010802	SRR24010804	263	263	0	100.0000
+nonstructural protein NS3	SRR24010802	elementary-school-004-20250901-consensus	241	241	0	100.0000
+nonstructural protein NS3	SRR24010802	elementary-school-004-20250915-consensus	34	34	0	100.0000
+nonstructural protein NS3	SRR24010802	elementary-school-004-20250922-consensus	219	219	0	100.0000
+nonstructural protein NS3	SRR24010802	elementary-school-004-20250929-consensus	262	262	0	100.0000
+nonstructural protein NS3	SRR24010802	high-school-001-20250901-consensus	261	261	0	100.0000
+nonstructural protein NS3	SRR24010802	high-school-001-20250915-consensus	150	150	0	100.0000
+nonstructural protein NS3	SRR24010802	high-school-001-20250929-consensus	194	194	0	100.0000
+nonstructural protein NS3	SRR24010803	SRR24010804	339	336	3	99.1150
+nonstructural protein NS3	SRR24010803	elementary-school-004-20250901-consensus	319	316	3	99.0596
+nonstructural protein NS3	SRR24010803	elementary-school-004-20250915-consensus	114	113	1	99.1228
+nonstructural protein NS3	SRR24010803	elementary-school-004-20250922-consensus	296	294	2	99.3243
+nonstructural protein NS3	SRR24010803	elementary-school-004-20250929-consensus	311	308	3	99.0354
+nonstructural protein NS3	SRR24010803	high-school-001-20250901-consensus	339	336	3	99.1150
+nonstructural protein NS3	SRR24010803	high-school-001-20250915-consensus	204	204	0	100.0000
+nonstructural protein NS3	SRR24010803	high-school-001-20250929-consensus	265	264	1	99.6226
+nonstructural protein NS3	SRR24010804	elementary-school-004-20250901-consensus	321	321	0	100.0000
+nonstructural protein NS3	SRR24010804	elementary-school-004-20250915-consensus	114	114	0	100.0000
+nonstructural protein NS3	SRR24010804	elementary-school-004-20250922-consensus	298	298	0	100.0000
+nonstructural protein NS3	SRR24010804	elementary-school-004-20250929-consensus	313	313	0	100.0000
+nonstructural protein NS3	SRR24010804	high-school-001-20250901-consensus	341	341	0	100.0000
+nonstructural protein NS3	SRR24010804	high-school-001-20250915-consensus	208	208	0	100.0000
+nonstructural protein NS3	SRR24010804	high-school-001-20250929-consensus	267	267	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	elementary-school-004-20250915-consensus	116	116	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	elementary-school-004-20250922-consensus	279	279	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	elementary-school-004-20250929-consensus	293	293	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	high-school-001-20250901-consensus	323	323	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	high-school-001-20250915-consensus	188	188	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250901-consensus	high-school-001-20250929-consensus	252	252	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250915-consensus	elementary-school-004-20250922-consensus	115	115	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250915-consensus	elementary-school-004-20250929-consensus	85	85	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250915-consensus	high-school-001-20250901-consensus	116	116	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250915-consensus	high-school-001-20250915-consensus	67	67	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250915-consensus	high-school-001-20250929-consensus	109	109	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250922-consensus	elementary-school-004-20250929-consensus	270	270	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250922-consensus	high-school-001-20250901-consensus	299	299	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250922-consensus	high-school-001-20250915-consensus	207	207	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250922-consensus	high-school-001-20250929-consensus	265	265	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250929-consensus	high-school-001-20250901-consensus	313	313	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250929-consensus	high-school-001-20250915-consensus	192	192	0	100.0000
+nonstructural protein NS3	elementary-school-004-20250929-consensus	high-school-001-20250929-consensus	245	245	0	100.0000
+nonstructural protein NS3	high-school-001-20250901-consensus	high-school-001-20250915-consensus	208	208	0	100.0000
+nonstructural protein NS3	high-school-001-20250901-consensus	high-school-001-20250929-consensus	268	268	0	100.0000
+nonstructural protein NS3	high-school-001-20250915-consensus	high-school-001-20250929-consensus	196	196	0	100.0000
+structural protein VP	HuCSFDV1_reference	SRR24010780	630	626	4	99.3651
+structural protein VP	HuCSFDV1_reference	SRR24010781	820	817	3	99.6341
+structural protein VP	HuCSFDV1_reference	SRR24010782	789	784	5	99.3663
+structural protein VP	HuCSFDV1_reference	SRR24010783	696	692	4	99.4253
+structural protein VP	HuCSFDV1_reference	SRR24010785	375	373	2	99.4667
+structural protein VP	HuCSFDV1_reference	SRR24010786	790	788	2	99.7468
+structural protein VP	HuCSFDV1_reference	SRR24010787	790	788	2	99.7468
+structural protein VP	HuCSFDV1_reference	SRR24010788	840	839	1	99.8810
+structural protein VP	HuCSFDV1_reference	SRR24010789	806	800	6	99.2556
+structural protein VP	HuCSFDV1_reference	SRR24010791	600	594	6	99.0000
+structural protein VP	HuCSFDV1_reference	SRR24010792	841	839	2	99.7622
+structural protein VP	HuCSFDV1_reference	SRR24010793	828	824	4	99.5169
+structural protein VP	HuCSFDV1_reference	SRR24010794	805	787	18	97.7640
+structural protein VP	HuCSFDV1_reference	SRR24010795	642	625	17	97.3520
+structural protein VP	HuCSFDV1_reference	SRR24010797	491	491	0	100.0000
+structural protein VP	HuCSFDV1_reference	SRR24010801	819	812	7	99.1453
+structural protein VP	HuCSFDV1_reference	SRR24010802	720	718	2	99.7222
+structural protein VP	HuCSFDV1_reference	SRR24010803	440	436	4	99.0909
+structural protein VP	HuCSFDV1_reference	SRR24010804	672	669	3	99.5536
+structural protein VP	HuCSFDV1_reference	elementary-school-004-20250901-consensus	716	714	2	99.7207
+structural protein VP	HuCSFDV1_reference	elementary-school-004-20250915-consensus	553	551	2	99.6383
+structural protein VP	HuCSFDV1_reference	elementary-school-004-20250922-consensus	632	628	4	99.3671
+structural protein VP	HuCSFDV1_reference	elementary-school-004-20250929-consensus	830	827	3	99.6386
+structural protein VP	HuCSFDV1_reference	high-school-001-20250901-consensus	824	822	2	99.7573
+structural protein VP	HuCSFDV1_reference	high-school-001-20250915-consensus	778	776	2	99.7429
+structural protein VP	HuCSFDV1_reference	high-school-001-20250929-consensus	560	556	4	99.2857
+structural protein VP	SRR24010780	SRR24010781	623	619	4	99.3579
+structural protein VP	SRR24010780	SRR24010782	578	572	6	98.9619
+structural protein VP	SRR24010780	SRR24010783	486	481	5	98.9712
+structural protein VP	SRR24010780	SRR24010785	250	248	2	99.2000
+structural protein VP	SRR24010780	SRR24010786	630	625	5	99.2063
+structural protein VP	SRR24010780	SRR24010787	630	625	5	99.2063
+structural protein VP	SRR24010780	SRR24010788	629	625	4	99.3641
+structural protein VP	SRR24010780	SRR24010789	597	592	5	99.1625
+structural protein VP	SRR24010780	SRR24010791	407	404	3	99.2629
+structural protein VP	SRR24010780	SRR24010792	630	625	5	99.2063
+structural protein VP	SRR24010780	SRR24010793	618	612	6	99.0291
+structural protein VP	SRR24010780	SRR24010794	612	598	14	97.7124
+structural protein VP	SRR24010780	SRR24010795	442	429	13	97.0588
+structural protein VP	SRR24010780	SRR24010797	412	408	4	99.0291
+structural protein VP	SRR24010780	SRR24010801	623	617	6	99.0369
+structural protein VP	SRR24010780	SRR24010802	562	560	2	99.6441
+structural protein VP	SRR24010780	SRR24010803	245	242	3	98.7755
+structural protein VP	SRR24010780	SRR24010804	593	586	7	98.8196
+structural protein VP	SRR24010780	elementary-school-004-20250901-consensus	532	527	5	99.0602
+structural protein VP	SRR24010780	elementary-school-004-20250915-consensus	370	366	4	98.9189
+structural protein VP	SRR24010780	elementary-school-004-20250922-consensus	429	422	7	98.3683
+structural protein VP	SRR24010780	elementary-school-004-20250929-consensus	619	613	6	99.0307
+structural protein VP	SRR24010780	high-school-001-20250901-consensus	617	612	5	99.1896
+structural protein VP	SRR24010780	high-school-001-20250915-consensus	587	582	5	99.1482
+structural protein VP	SRR24010780	high-school-001-20250929-consensus	442	435	7	98.4163
+structural protein VP	SRR24010781	SRR24010782	771	767	4	99.4812
+structural protein VP	SRR24010781	SRR24010783	675	671	4	99.4074
+structural protein VP	SRR24010781	SRR24010785	366	366	0	100.0000
+structural protein VP	SRR24010781	SRR24010786	782	779	3	99.6164
+structural protein VP	SRR24010781	SRR24010787	782	779	3	99.6164
+structural protein VP	SRR24010781	SRR24010788	819	817	2	99.7558
+structural protein VP	SRR24010781	SRR24010789	785	780	5	99.3631
+structural protein VP	SRR24010781	SRR24010791	591	585	6	98.9848
+structural protein VP	SRR24010781	SRR24010792	820	817	3	99.6341
+structural protein VP	SRR24010781	SRR24010793	807	802	5	99.3804
+structural protein VP	SRR24010781	SRR24010794	796	777	19	97.6131
+structural protein VP	SRR24010781	SRR24010795	625	610	15	97.6000
+structural protein VP	SRR24010781	SRR24010797	488	486	2	99.5902
+structural protein VP	SRR24010781	SRR24010801	811	806	5	99.3835
+structural protein VP	SRR24010781	SRR24010802	713	712	1	99.8597
+structural protein VP	SRR24010781	SRR24010803	438	435	3	99.3151
+structural protein VP	SRR24010781	SRR24010804	665	661	4	99.3985
+structural protein VP	SRR24010781	elementary-school-004-20250901-consensus	695	692	3	99.5683
+structural protein VP	SRR24010781	elementary-school-004-20250915-consensus	539	536	3	99.4434
+structural protein VP	SRR24010781	elementary-school-004-20250922-consensus	616	612	4	99.3506
+structural protein VP	SRR24010781	elementary-school-004-20250929-consensus	809	805	4	99.5056
+structural protein VP	SRR24010781	high-school-001-20250901-consensus	803	800	3	99.6264
+structural protein VP	SRR24010781	high-school-001-20250915-consensus	758	755	3	99.6042
+structural protein VP	SRR24010781	high-school-001-20250929-consensus	542	537	5	99.0775
+structural protein VP	SRR24010782	SRR24010783	645	640	5	99.2248
+structural protein VP	SRR24010782	SRR24010785	324	322	2	99.3827
+structural protein VP	SRR24010782	SRR24010786	738	733	5	99.3225
+structural protein VP	SRR24010782	SRR24010787	738	733	5	99.3225
+structural protein VP	SRR24010782	SRR24010788	789	785	4	99.4930
+structural protein VP	SRR24010782	SRR24010789	754	748	6	99.2042
+structural protein VP	SRR24010782	SRR24010791	549	543	6	98.9071
+structural protein VP	SRR24010782	SRR24010792	789	784	5	99.3663
+structural protein VP	SRR24010782	SRR24010793	776	769	7	99.0979
+structural protein VP	SRR24010782	SRR24010794	754	735	19	97.4801
+structural protein VP	SRR24010782	SRR24010795	595	578	17	97.1429
+structural protein VP	SRR24010782	SRR24010797	439	435	4	99.0888
+structural protein VP	SRR24010782	SRR24010801	768	761	7	99.0885
+structural protein VP	SRR24010782	SRR24010802	669	667	2	99.7010
+structural protein VP	SRR24010782	SRR24010803	421	418	3	99.2874
+structural protein VP	SRR24010782	SRR24010804	620	613	7	98.8710
+structural protein VP	SRR24010782	elementary-school-004-20250901-consensus	665	660	5	99.2481
+structural protein VP	SRR24010782	elementary-school-004-20250915-consensus	543	538	5	99.0792
+structural protein VP	SRR24010782	elementary-school-004-20250922-consensus	606	600	6	99.0099
+structural protein VP	SRR24010782	elementary-school-004-20250929-consensus	778	772	6	99.2288
+structural protein VP	SRR24010782	high-school-001-20250901-consensus	773	768	5	99.3532
+structural protein VP	SRR24010782	high-school-001-20250915-consensus	737	734	3	99.5929
+structural protein VP	SRR24010782	high-school-001-20250929-consensus	559	555	4	99.2844
+structural protein VP	SRR24010783	SRR24010785	279	277	2	99.2832
+structural protein VP	SRR24010783	SRR24010786	645	641	4	99.3798
+structural protein VP	SRR24010783	SRR24010787	645	641	4	99.3798
+structural protein VP	SRR24010783	SRR24010788	695	692	3	99.5683
+structural protein VP	SRR24010783	SRR24010789	661	655	6	99.0923
+structural protein VP	SRR24010783	SRR24010791	591	583	8	98.6464
+structural protein VP	SRR24010783	SRR24010792	696	692	4	99.4253
+structural protein VP	SRR24010783	SRR24010793	683	677	6	99.1215
+structural protein VP	SRR24010783	SRR24010794	664	648	16	97.5904
+structural protein VP	SRR24010783	SRR24010795	505	488	17	96.6337
+structural protein VP	SRR24010783	SRR24010797	352	351	1	99.7159
+structural protein VP	SRR24010783	SRR24010801	675	667	8	98.8148
+structural protein VP	SRR24010783	SRR24010802	576	573	3	99.4792
+structural protein VP	SRR24010783	SRR24010803	397	397	0	100.0000
+structural protein VP	SRR24010783	SRR24010804	542	536	6	98.8930
+structural protein VP	SRR24010783	elementary-school-004-20250901-consensus	576	573	3	99.4792
+structural protein VP	SRR24010783	elementary-school-004-20250915-consensus	461	459	2	99.5662
+structural protein VP	SRR24010783	elementary-school-004-20250922-consensus	501	498	3	99.4012
+structural protein VP	SRR24010783	elementary-school-004-20250929-consensus	687	683	4	99.4178
+structural protein VP	SRR24010783	high-school-001-20250901-consensus	680	677	3	99.5588
+structural protein VP	SRR24010783	high-school-001-20250915-consensus	635	631	4	99.3701
+structural protein VP	SRR24010783	high-school-001-20250929-consensus	455	450	5	98.9011
+structural protein VP	SRR24010785	SRR24010786	332	332	0	100.0000
+structural protein VP	SRR24010785	SRR24010787	332	332	0	100.0000
+structural protein VP	SRR24010785	SRR24010788	374	373	1	99.7326
+structural protein VP	SRR24010785	SRR24010789	344	341	3	99.1279
+structural protein VP	SRR24010785	SRR24010791	271	271	0	100.0000
+structural protein VP	SRR24010785	SRR24010792	375	374	1	99.7333
+structural protein VP	SRR24010785	SRR24010793	374	372	2	99.4652
+structural protein VP	SRR24010785	SRR24010794	357	347	10	97.1989
+structural protein VP	SRR24010785	SRR24010795	339	329	10	97.0501
+structural protein VP	SRR24010785	SRR24010797	228	228	0	100.0000
+structural protein VP	SRR24010785	SRR24010801	363	358	5	98.6226
+structural protein VP	SRR24010785	SRR24010802	329	329	0	100.0000
+structural protein VP	SRR24010785	SRR24010803	232	232	0	100.0000
+structural protein VP	SRR24010785	SRR24010804	216	215	1	99.5370
+structural protein VP	SRR24010785	elementary-school-004-20250901-consensus	365	364	1	99.7260
+structural protein VP	SRR24010785	elementary-school-004-20250915-consensus	274	273	1	99.6350
+structural protein VP	SRR24010785	elementary-school-004-20250922-consensus	299	298	1	99.6656
+structural protein VP	SRR24010785	elementary-school-004-20250929-consensus	374	373	1	99.7326
+structural protein VP	SRR24010785	high-school-001-20250901-consensus	369	368	1	99.7290
+structural protein VP	SRR24010785	high-school-001-20250915-consensus	337	336	1	99.7033
+structural protein VP	SRR24010785	high-school-001-20250929-consensus	244	243	1	99.5902
+structural protein VP	SRR24010786	SRR24010787	790	790	0	100.0000
+structural protein VP	SRR24010786	SRR24010788	789	788	1	99.8733
+structural protein VP	SRR24010786	SRR24010789	755	749	6	99.2053
+structural protein VP	SRR24010786	SRR24010791	561	557	4	99.2870
+structural protein VP	SRR24010786	SRR24010792	790	790	0	100.0000
+structural protein VP	SRR24010786	SRR24010793	778	776	2	99.7429
+structural protein VP	SRR24010786	SRR24010794	767	752	15	98.0443
+structural protein VP	SRR24010786	SRR24010795	596	581	15	97.4832
+structural protein VP	SRR24010786	SRR24010797	491	491	0	100.0000
+structural protein VP	SRR24010786	SRR24010801	782	775	7	99.1049
+structural protein VP	SRR24010786	SRR24010802	720	718	2	99.7222
+structural protein VP	SRR24010786	SRR24010803	402	399	3	99.2537
+structural protein VP	SRR24010786	SRR24010804	672	668	4	99.4048
+structural protein VP	SRR24010786	elementary-school-004-20250901-consensus	666	664	2	99.6997
+structural protein VP	SRR24010786	elementary-school-004-20250915-consensus	515	513	2	99.6117
+structural protein VP	SRR24010786	elementary-school-004-20250922-consensus	581	578	3	99.4836
+structural protein VP	SRR24010786	elementary-school-004-20250929-consensus	779	776	3	99.6149
+structural protein VP	SRR24010786	high-school-001-20250901-consensus	774	774	0	100.0000
+structural protein VP	SRR24010786	high-school-001-20250915-consensus	728	728	0	100.0000
+structural protein VP	SRR24010786	high-school-001-20250929-consensus	509	507	2	99.6071
+structural protein VP	SRR24010787	SRR24010788	789	788	1	99.8733
+structural protein VP	SRR24010787	SRR24010789	755	749	6	99.2053
+structural protein VP	SRR24010787	SRR24010791	561	557	4	99.2870
+structural protein VP	SRR24010787	SRR24010792	790	790	0	100.0000
+structural protein VP	SRR24010787	SRR24010793	778	776	2	99.7429
+structural protein VP	SRR24010787	SRR24010794	767	752	15	98.0443
+structural protein VP	SRR24010787	SRR24010795	596	581	15	97.4832
+structural protein VP	SRR24010787	SRR24010797	491	491	0	100.0000
+structural protein VP	SRR24010787	SRR24010801	782	775	7	99.1049
+structural protein VP	SRR24010787	SRR24010802	720	718	2	99.7222
+structural protein VP	SRR24010787	SRR24010803	402	399	3	99.2537
+structural protein VP	SRR24010787	SRR24010804	672	668	4	99.4048
+structural protein VP	SRR24010787	elementary-school-004-20250901-consensus	666	664	2	99.6997
+structural protein VP	SRR24010787	elementary-school-004-20250915-consensus	515	513	2	99.6117
+structural protein VP	SRR24010787	elementary-school-004-20250922-consensus	581	578	3	99.4836
+structural protein VP	SRR24010787	elementary-school-004-20250929-consensus	779	776	3	99.6149
+structural protein VP	SRR24010787	high-school-001-20250901-consensus	774	774	0	100.0000
+structural protein VP	SRR24010787	high-school-001-20250915-consensus	728	728	0	100.0000
+structural protein VP	SRR24010787	high-school-001-20250929-consensus	509	507	2	99.6071
+structural protein VP	SRR24010788	SRR24010789	805	800	5	99.3789
+structural protein VP	SRR24010788	SRR24010791	599	594	5	99.1653
+structural protein VP	SRR24010788	SRR24010792	840	839	1	99.8810
+structural protein VP	SRR24010788	SRR24010793	827	824	3	99.6372
+structural protein VP	SRR24010788	SRR24010794	804	787	17	97.8856
+structural protein VP	SRR24010788	SRR24010795	641	625	16	97.5039
+structural protein VP	SRR24010788	SRR24010797	490	490	0	100.0000
+structural protein VP	SRR24010788	SRR24010801	818	812	6	99.2665
+structural protein VP	SRR24010788	SRR24010802	719	718	1	99.8609
+structural protein VP	SRR24010788	SRR24010803	439	436	3	99.3166
+structural protein VP	SRR24010788	SRR24010804	671	668	3	99.5529
+structural protein VP	SRR24010788	elementary-school-004-20250901-consensus	715	714	1	99.8601
+structural protein VP	SRR24010788	elementary-school-004-20250915-consensus	553	552	1	99.8192
+structural protein VP	SRR24010788	elementary-school-004-20250922-consensus	632	629	3	99.5253
+structural protein VP	SRR24010788	elementary-school-004-20250929-consensus	829	827	2	99.7587
+structural protein VP	SRR24010788	high-school-001-20250901-consensus	823	822	1	99.8785
+structural protein VP	SRR24010788	high-school-001-20250915-consensus	777	776	1	99.8713
+structural protein VP	SRR24010788	high-school-001-20250929-consensus	560	557	3	99.4643
+structural protein VP	SRR24010789	SRR24010791	565	557	8	98.5841
+structural protein VP	SRR24010789	SRR24010792	806	800	6	99.2556
+structural protein VP	SRR24010789	SRR24010793	793	786	7	99.1173
+structural protein VP	SRR24010789	SRR24010794	772	751	21	97.2798
+structural protein VP	SRR24010789	SRR24010795	611	596	15	97.5450
+structural protein VP	SRR24010789	SRR24010797	458	453	5	98.9083
+structural protein VP	SRR24010789	SRR24010801	788	780	8	98.9848
+structural protein VP	SRR24010789	SRR24010802	685	681	4	99.4161
+structural protein VP	SRR24010789	SRR24010803	407	402	5	98.7715
+structural protein VP	SRR24010789	SRR24010804	638	631	7	98.9028
+structural protein VP	SRR24010789	elementary-school-004-20250901-consensus	684	680	4	99.4152
+structural protein VP	SRR24010789	elementary-school-004-20250915-consensus	521	516	5	99.0403
+structural protein VP	SRR24010789	elementary-school-004-20250922-consensus	599	592	7	98.8314
+structural protein VP	SRR24010789	elementary-school-004-20250929-consensus	795	788	7	99.1195
+structural protein VP	SRR24010789	high-school-001-20250901-consensus	790	784	6	99.2405
+structural protein VP	SRR24010789	high-school-001-20250915-consensus	750	744	6	99.2000
+structural protein VP	SRR24010789	high-school-001-20250929-consensus	539	533	6	98.8868
+structural protein VP	SRR24010791	SRR24010792	600	596	4	99.3333
+structural protein VP	SRR24010791	SRR24010793	587	582	5	99.1482
+structural protein VP	SRR24010791	SRR24010794	581	566	15	97.4182
+structural protein VP	SRR24010791	SRR24010795	410	395	15	96.3415
+structural protein VP	SRR24010791	SRR24010797	281	278	3	98.9324
+structural protein VP	SRR24010791	SRR24010801	591	581	10	98.3080
+structural protein VP	SRR24010791	SRR24010802	552	547	5	99.0942
+structural protein VP	SRR24010791	SRR24010803	375	372	3	99.2000
+structural protein VP	SRR24010791	SRR24010804	458	450	8	98.2533
+structural protein VP	SRR24010791	elementary-school-004-20250901-consensus	531	526	5	99.0584
+structural protein VP	SRR24010791	elementary-school-004-20250915-consensus	398	394	4	98.9950
+structural protein VP	SRR24010791	elementary-school-004-20250922-consensus	401	396	5	98.7531
+structural protein VP	SRR24010791	elementary-school-004-20250929-consensus	591	585	6	98.9848
+structural protein VP	SRR24010791	high-school-001-20250901-consensus	583	579	4	99.3139
+structural protein VP	SRR24010791	high-school-001-20250915-consensus	548	544	4	99.2701
+structural protein VP	SRR24010791	high-school-001-20250929-consensus	375	372	3	99.2000
+structural protein VP	SRR24010792	SRR24010793	828	826	2	99.7585
+structural protein VP	SRR24010792	SRR24010794	805	789	16	98.0124
+structural protein VP	SRR24010792	SRR24010795	642	626	16	97.5078
+structural protein VP	SRR24010792	SRR24010797	491	491	0	100.0000
+structural protein VP	SRR24010792	SRR24010801	819	812	7	99.1453
+structural protein VP	SRR24010792	SRR24010802	720	718	2	99.7222
+structural protein VP	SRR24010792	SRR24010803	440	437	3	99.3182
+structural protein VP	SRR24010792	SRR24010804	672	668	4	99.4048
+structural protein VP	SRR24010792	elementary-school-004-20250901-consensus	716	714	2	99.7207
+structural protein VP	SRR24010792	elementary-school-004-20250915-consensus	553	551	2	99.6383
+structural protein VP	SRR24010792	elementary-school-004-20250922-consensus	632	629	3	99.5253
+structural protein VP	SRR24010792	elementary-school-004-20250929-consensus	830	827	3	99.6386
+structural protein VP	SRR24010792	high-school-001-20250901-consensus	824	824	0	100.0000
+structural protein VP	SRR24010792	high-school-001-20250915-consensus	778	778	0	100.0000
+structural protein VP	SRR24010792	high-school-001-20250929-consensus	560	558	2	99.6429
+structural protein VP	SRR24010793	SRR24010794	792	774	18	97.7273
+structural protein VP	SRR24010793	SRR24010795	641	623	18	97.1919
+structural protein VP	SRR24010793	SRR24010797	491	489	2	99.5927
+structural protein VP	SRR24010793	SRR24010801	806	797	9	98.8834
+structural protein VP	SRR24010793	SRR24010802	708	704	4	99.4350
+structural protein VP	SRR24010793	SRR24010803	439	434	5	98.8610
+structural protein VP	SRR24010793	SRR24010804	660	655	5	99.2424
+structural protein VP	SRR24010793	elementary-school-004-20250901-consensus	704	701	3	99.5739
+structural protein VP	SRR24010793	elementary-school-004-20250915-consensus	540	537	3	99.4444
+structural protein VP	SRR24010793	elementary-school-004-20250922-consensus	619	615	4	99.3538
+structural protein VP	SRR24010793	elementary-school-004-20250929-consensus	817	813	4	99.5104
+structural protein VP	SRR24010793	high-school-001-20250901-consensus	811	809	2	99.7534
+structural protein VP	SRR24010793	high-school-001-20250915-consensus	765	763	2	99.7386
+structural protein VP	SRR24010793	high-school-001-20250929-consensus	555	552	3	99.4595
+structural protein VP	SRR24010794	SRR24010795	610	581	29	95.2459
+structural protein VP	SRR24010794	SRR24010797	481	473	8	98.3368
+structural protein VP	SRR24010794	SRR24010801	795	773	22	97.2327
+structural protein VP	SRR24010794	SRR24010802	698	683	15	97.8510
+structural protein VP	SRR24010794	SRR24010803	426	413	13	96.9484
+structural protein VP	SRR24010794	SRR24010804	656	643	13	98.0183
+structural protein VP	SRR24010794	elementary-school-004-20250901-consensus	682	664	18	97.3607
+structural protein VP	SRR24010794	elementary-school-004-20250915-consensus	528	513	15	97.1591
+structural protein VP	SRR24010794	elementary-school-004-20250922-consensus	602	588	14	97.6744
+structural protein VP	SRR24010794	elementary-school-004-20250929-consensus	794	775	19	97.6071
+structural protein VP	SRR24010794	high-school-001-20250901-consensus	788	772	16	97.9695
+structural protein VP	SRR24010794	high-school-001-20250915-consensus	744	732	12	98.3871
+structural protein VP	SRR24010794	high-school-001-20250929-consensus	529	517	12	97.7316
+structural protein VP	SRR24010795	SRR24010797	397	388	9	97.7330
+structural protein VP	SRR24010795	SRR24010801	621	603	18	97.1014
+structural protein VP	SRR24010795	SRR24010802	539	527	12	97.7737
+structural protein VP	SRR24010795	SRR24010803	345	334	11	96.8116
+structural protein VP	SRR24010795	SRR24010804	488	475	13	97.3361
+structural protein VP	SRR24010795	elementary-school-004-20250901-consensus	524	509	15	97.1374
+structural protein VP	SRR24010795	elementary-school-004-20250915-consensus	407	398	9	97.7887
+structural protein VP	SRR24010795	elementary-school-004-20250922-consensus	512	499	13	97.4609
+structural protein VP	SRR24010795	elementary-school-004-20250929-consensus	640	623	17	97.3438
+structural protein VP	SRR24010795	high-school-001-20250901-consensus	631	615	16	97.4643
+structural protein VP	SRR24010795	high-school-001-20250915-consensus	590	576	14	97.6271
+structural protein VP	SRR24010795	high-school-001-20250929-consensus	418	407	11	97.3684
+structural protein VP	SRR24010797	SRR24010801	485	481	4	99.1753
+structural protein VP	SRR24010797	SRR24010802	442	441	1	99.7738
+structural protein VP	SRR24010797	SRR24010803	299	296	3	98.9967
+structural protein VP	SRR24010797	SRR24010804	476	475	1	99.7899
+structural protein VP	SRR24010797	elementary-school-004-20250901-consensus	422	421	1	99.7630
+structural protein VP	SRR24010797	elementary-school-004-20250915-consensus	344	344	0	100.0000
+structural protein VP	SRR24010797	elementary-school-004-20250922-consensus	400	398	2	99.5000
+structural protein VP	SRR24010797	elementary-school-004-20250929-consensus	481	480	1	99.7921
+structural protein VP	SRR24010797	high-school-001-20250901-consensus	484	484	0	100.0000
+structural protein VP	SRR24010797	high-school-001-20250915-consensus	456	456	0	100.0000
+structural protein VP	SRR24010797	high-school-001-20250929-consensus	262	262	0	100.0000
+structural protein VP	SRR24010801	SRR24010802	713	708	5	99.2987
+structural protein VP	SRR24010801	SRR24010803	433	427	6	98.6143
+structural protein VP	SRR24010801	SRR24010804	665	658	7	98.9474
+structural protein VP	SRR24010801	elementary-school-004-20250901-consensus	697	690	7	98.9957
+structural protein VP	SRR24010801	elementary-school-004-20250915-consensus	532	526	6	98.8722
+structural protein VP	SRR24010801	elementary-school-004-20250922-consensus	612	604	8	98.6928
+structural protein VP	SRR24010801	elementary-school-004-20250929-consensus	808	800	8	99.0099
+structural protein VP	SRR24010801	high-school-001-20250901-consensus	802	795	7	99.1272
+structural protein VP	SRR24010801	high-school-001-20250915-consensus	759	753	6	99.2095
+structural protein VP	SRR24010801	high-school-001-20250929-consensus	539	532	7	98.7013
+structural protein VP	SRR24010802	SRR24010803	400	398	2	99.5000
+structural protein VP	SRR24010802	SRR24010804	603	599	4	99.3367
+structural protein VP	SRR24010802	elementary-school-004-20250901-consensus	627	625	2	99.6810
+structural protein VP	SRR24010802	elementary-school-004-20250915-consensus	479	477	2	99.5825
+structural protein VP	SRR24010802	elementary-school-004-20250922-consensus	511	507	4	99.2172
+structural protein VP	SRR24010802	elementary-school-004-20250929-consensus	709	706	3	99.5769
+structural protein VP	SRR24010802	high-school-001-20250901-consensus	704	702	2	99.7159
+structural protein VP	SRR24010802	high-school-001-20250915-consensus	668	666	2	99.7006
+structural protein VP	SRR24010802	high-school-001-20250929-consensus	443	439	4	99.0971
+structural protein VP	SRR24010803	SRR24010804	300	296	4	98.6667
+structural protein VP	SRR24010803	elementary-school-004-20250901-consensus	391	387	4	98.9770
+structural protein VP	SRR24010803	elementary-school-004-20250915-consensus	332	331	1	99.6988
+structural protein VP	SRR24010803	elementary-school-004-20250922-consensus	336	331	5	98.5119
+structural protein VP	SRR24010803	elementary-school-004-20250929-consensus	431	427	4	99.0719
+structural protein VP	SRR24010803	high-school-001-20250901-consensus	432	429	3	99.3056
+structural protein VP	SRR24010803	high-school-001-20250915-consensus	406	403	3	99.2611
+structural protein VP	SRR24010803	high-school-001-20250929-consensus	270	267	3	98.8889
+structural protein VP	SRR24010804	elementary-school-004-20250901-consensus	551	547	4	99.2740
+structural protein VP	SRR24010804	elementary-school-004-20250915-consensus	409	406	3	99.2665
+structural protein VP	SRR24010804	elementary-school-004-20250922-consensus	491	486	5	98.9817
+structural protein VP	SRR24010804	elementary-school-004-20250929-consensus	661	656	5	99.2436
+structural protein VP	SRR24010804	high-school-001-20250901-consensus	658	654	4	99.3921
+structural protein VP	SRR24010804	high-school-001-20250915-consensus	629	625	4	99.3641
+structural protein VP	SRR24010804	high-school-001-20250929-consensus	410	405	5	98.7805
+structural protein VP	elementary-school-004-20250901-consensus	elementary-school-004-20250915-consensus	501	501	0	100.0000
+structural protein VP	elementary-school-004-20250901-consensus	elementary-school-004-20250922-consensus	543	543	0	100.0000
+structural protein VP	elementary-school-004-20250901-consensus	elementary-school-004-20250929-consensus	707	707	0	100.0000
+structural protein VP	elementary-school-004-20250901-consensus	high-school-001-20250901-consensus	701	699	2	99.7147
+structural protein VP	elementary-school-004-20250901-consensus	high-school-001-20250915-consensus	658	656	2	99.6960
+structural protein VP	elementary-school-004-20250901-consensus	high-school-001-20250929-consensus	477	475	2	99.5807
+structural protein VP	elementary-school-004-20250915-consensus	elementary-school-004-20250922-consensus	447	447	0	100.0000
+structural protein VP	elementary-school-004-20250915-consensus	elementary-school-004-20250929-consensus	551	551	0	100.0000
+structural protein VP	elementary-school-004-20250915-consensus	high-school-001-20250901-consensus	542	540	2	99.6310
+structural protein VP	elementary-school-004-20250915-consensus	high-school-001-20250915-consensus	501	499	2	99.6008
+structural protein VP	elementary-school-004-20250915-consensus	high-school-001-20250929-consensus	333	331	2	99.3994
+structural protein VP	elementary-school-004-20250922-consensus	elementary-school-004-20250929-consensus	623	623	0	100.0000
+structural protein VP	elementary-school-004-20250922-consensus	high-school-001-20250901-consensus	623	620	3	99.5185
+structural protein VP	elementary-school-004-20250922-consensus	high-school-001-20250915-consensus	576	574	2	99.6528
+structural protein VP	elementary-school-004-20250922-consensus	high-school-001-20250929-consensus	402	399	3	99.2537
+structural protein VP	elementary-school-004-20250929-consensus	high-school-001-20250901-consensus	813	810	3	99.6310
+structural protein VP	elementary-school-004-20250929-consensus	high-school-001-20250915-consensus	772	769	3	99.6114
+structural protein VP	elementary-school-004-20250929-consensus	high-school-001-20250929-consensus	549	544	5	99.0893
+structural protein VP	high-school-001-20250901-consensus	high-school-001-20250915-consensus	766	766	0	100.0000
+structural protein VP	high-school-001-20250901-consensus	high-school-001-20250929-consensus	548	547	1	99.8175
+structural protein VP	high-school-001-20250915-consensus	high-school-001-20250929-consensus	529	528	1	99.8110

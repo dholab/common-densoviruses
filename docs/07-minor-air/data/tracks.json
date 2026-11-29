@@ -1,0 +1,97 @@
+[
+  {
+    "run": "SRR24010792",
+    "type": "air",
+    "reads": 15006
+  },
+  {
+    "run": "SRR24010787",
+    "type": "air",
+    "reads": 1426
+  },
+  {
+    "run": "SRR24010791",
+    "type": "air",
+    "reads": 643
+  },
+  {
+    "run": "SRR24010804",
+    "type": "air",
+    "reads": 405
+  },
+  {
+    "run": "SRR24010793",
+    "type": "air",
+    "reads": 312
+  },
+  {
+    "run": "SRR24010786",
+    "type": "air",
+    "reads": 231
+  },
+  {
+    "run": "SRR24010788",
+    "type": "air",
+    "reads": 208
+  },
+  {
+    "run": "SRR24010782",
+    "type": "air",
+    "reads": 116
+  },
+  {
+    "run": "SRR24010781",
+    "type": "air",
+    "reads": 102
+  },
+  {
+    "run": "SRR24010797",
+    "type": "air",
+    "reads": 84
+  },
+  {
+    "run": "SRR24010789",
+    "type": "air",
+    "reads": 63
+  },
+  {
+    "run": "SRR24010802",
+    "type": "air",
+    "reads": 42
+  },
+  {
+    "run": "SRR24010780",
+    "type": "air",
+    "reads": 36
+  },
+  {
+    "run": "SRR24010801",
+    "type": "air",
+    "reads": 34
+  },
+  {
+    "run": "SRR24010783",
+    "type": "air",
+    "reads": 17
+  },
+  {
+    "run": "SRR24010785",
+    "type": "air",
+    "reads": 14
+  },
+  {
+    "run": "SRR24010803",
+    "type": "air",
+    "reads": 14
+  },
+  {
+    "run": "SRR24010795",
+    "type": "air",
+    "reads": 4
+  },
+  {
+    "run": "SRR24010794",
+    "type": "no-template control",
+    "reads": 8
+  }
+]

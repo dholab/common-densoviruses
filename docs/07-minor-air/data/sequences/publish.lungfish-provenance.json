@@ -1,0 +1,1435 @@
+{
+  "workflowName": "Minor target mapping and sequence publication",
+  "workflowVersion": "1.0",
+  "argv": [
+    "/Users/dho/miniforge3/bin/python",
+    "analysis/01-air-samples/minor-2023/publish_sequences.py",
+    "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54"
+  ],
+  "runtimeIdentity": {
+    "python": "3.12.8",
+    "biopython": "1.84",
+    "samtools": "samtools 1.23.1\nUsing htslib 1.23.1\nCopyright (C) 2025 Genome Research Ltd.\n\nSamtools compilation details:\n    Features:       build=configure curses=yes \n    CC:             clang\n    CPPFLAGS:       \n    CFLAGS:         -Wall -g -O2\n    LDFLAGS:        \n    HTSDIR:         \n    LIBS:           \n    CURSES_LIB:     -lncurses\n\nHTSlib compilation details:\n    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=no htscodecs=1.6.6\n    CC:             clang\n    CPPFLAGS:       \n    CFLAGS:         -Wall -g -O2 -fvisibility=hidden\n    LDFLAGS:        -fvisibility=hidden \n\nHTSlib URL scheme handlers present:\n    built-in:\t file, preload, data\n    Amazon S3:\t s3+https, s3, s3+http\n    Google Cloud Storage:\t gs+http, gs+https, gs\n    libcurl:\t gophers, smtp, ldaps, smb, rtsp, tftp, pop3, smbs, imaps, pop3s, ftps, https, http, ftp, gopher, imap, ldap, smtps, dict, mqtt, telnet\n    crypt4gh-needed:\t crypt4gh\n    mem:\t mem\n"
+  },
+  "options": {
+    "reference": "NC_076998.1",
+    "alignmentMode": "global",
+    "match": 2,
+    "mismatch": -1,
+    "gapOpen": -5,
+    "gapExtend": -0.5,
+    "translationTable": 1,
+    "comparison": "reference coordinates, jointly callable positions",
+    "bamFilter": "target reference only, all original alignment fields retained"
+  },
+  "steps": [
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010780.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/bams/SRR24010780.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010780.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010780.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010781.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/bams/SRR24010781.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010781.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010781.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010782.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/bams/SRR24010782.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010782.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010782.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010783.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/bams/SRR24010783.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010783.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010783.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010785.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/bams/SRR24010785.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010785.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010785.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010786.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/bams/SRR24010786.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010786.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010786.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010787.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/bams/SRR24010787.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010787.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010787.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010788.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/bams/SRR24010788.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010788.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010788.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010789.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/bams/SRR24010789.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010789.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010789.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010791.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/bams/SRR24010791.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010791.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010791.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010792.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/bams/SRR24010792.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010792.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010792.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010793.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/bams/SRR24010793.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010793.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010793.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010794.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/bams/SRR24010794.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010794.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010794.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010795.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/bams/SRR24010795.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010795.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010795.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010797.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/bams/SRR24010797.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010797.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010797.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010801.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/bams/SRR24010801.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010801.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010801.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010802.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/bams/SRR24010802.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010802.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010802.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010803.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/bams/SRR24010803.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010803.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010803.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "view",
+        "--no-PG",
+        "-b",
+        "-o",
+        "docs/07-minor-air/data/bam/SRR24010804.bam",
+        "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/bams/SRR24010804.third.filt.sorted.bam",
+        "NC_076998.1"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "index",
+        "docs/07-minor-air/data/bam/SRR24010804.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "quickcheck",
+        "docs/07-minor-air/data/bam/SRR24010804.bam"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "samtools",
+        "--version"
+      ],
+      "exitStatus": 0,
+      "stderr": ""
+    }
+  ],
+  "exitStatus": 0,
+  "wallTimeSeconds": 4.154627625015564,
+  "createdAt": "2026-11-29T21:16:19.375842+00:00",
+  "inputs": [
+    {
+      "path": "analysis/01-air-samples/minor-2023/publish_sequences.py",
+      "sizeBytes": 5983,
+      "sha256": "8bd970acb7a536ac98cff1debd2943304026b73ea7639d80890db008fb56c2f1"
+    },
+    {
+      "path": "analysis/01-air-samples/minor-2023/report.py",
+      "sizeBytes": 9581,
+      "sha256": "8d9248f3ce12800b07310c6711c46e077316738e0ba69d88d8ad1900e4d7640a"
+    },
+    {
+      "path": "data/reference/NC_076998.fasta",
+      "sizeBytes": 4690,
+      "sha256": "7f5c3266f044aba059ba708556250f0e3474d6ebe36fe990ed499e64005f89bd"
+    },
+    {
+      "path": "data/reference/NC_076998.gff",
+      "sizeBytes": 823,
+      "sha256": "a1001bbb9a40d6c320040e038e7c02397f991d640f81502a996661ddee7e799b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/SRR24010780_final_consensus.fasta",
+      "sizeBytes": 38115,
+      "sha256": "d56732af80f81d829d142a39256d3a2a614ba96c613fdfb7787adb92a2deaecd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/bams/SRR24010780.third.filt.sorted.bam",
+      "sizeBytes": 220130,
+      "sha256": "0c6a26040c182831c0e2558ac3cbd7ea5cc1f5a88b78f1b80607f66b1d6d0379"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/bams/SRR24010780.third.filt.sorted.bam.bai",
+      "sizeBytes": 1296,
+      "sha256": "280260f74b9ed49770c25b4516d6090a717ea9fab412b01aacf926efa5755620"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010780/.lungfish-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "18e14cd36b4bc02473800d1e87e7c1beebc46cb6f77cb691561f229242cfe147"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/SRR24010781_final_consensus.fasta",
+      "sizeBytes": 59240,
+      "sha256": "03359b54e06a75172335d1afb5bc1f56362e751cf66ac0a16fc718a58469132f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/bams/SRR24010781.third.filt.sorted.bam",
+      "sizeBytes": 433845,
+      "sha256": "c1eca1a63626a1fe2378f354456d8a26b37cc0bdd4bbb7210869ff200907bc8b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/bams/SRR24010781.third.filt.sorted.bam.bai",
+      "sizeBytes": 1936,
+      "sha256": "9ef7339b045e8959fa4091276ae490d176985994a15c7ece0f7db09472f092cd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010781/.lungfish-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "2c600390be3a5671b6e8c4b6b032175aa158d23a312f12c0f213e0a3e571d002"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/SRR24010782_final_consensus.fasta",
+      "sizeBytes": 52040,
+      "sha256": "76dbb410e8d9e52fefe77d871f8f276a374b39e043d7ca3556b686aad2bcd214"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/bams/SRR24010782.third.filt.sorted.bam",
+      "sizeBytes": 2020641,
+      "sha256": "a278064c2bcfee4065e476094bd444a280a50835fd1cd56d7cac821e7a5df1d0"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/bams/SRR24010782.third.filt.sorted.bam.bai",
+      "sizeBytes": 2960,
+      "sha256": "6577aa91398bb8504cf9513cfd781772a9abd0fa13bee7953b070790ac03a9bc"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010782/.lungfish-provenance.json",
+      "sizeBytes": 23919,
+      "sha256": "51e28d9bbbb95f08a143ccc75816250b54710f485b7c5a4935550c20e93f2847"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/SRR24010783_final_consensus.fasta",
+      "sizeBytes": 89885,
+      "sha256": "2cd46ec3abf49f3f8152b09c148b5eae2f57bb33264c935ca0dae9d8b22f71ee"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/bams/SRR24010783.third.filt.sorted.bam",
+      "sizeBytes": 2536951,
+      "sha256": "88e774dabc9fa068547709baefb1380df6ab20728ed343b6bed9d62c62f5ca13"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/bams/SRR24010783.third.filt.sorted.bam.bai",
+      "sizeBytes": 2216,
+      "sha256": "c41e74c29f4bb053be512b18360b385361b970a68889abbff6ceb7e9df6e0973"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010783/.lungfish-provenance.json",
+      "sizeBytes": 23909,
+      "sha256": "c1afd98f7b3221f3b6aac29b3a5a0e52bd022aaa220bf604714024e63886a179"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010784/SRR24010784_final_consensus.fasta",
+      "sizeBytes": 47031,
+      "sha256": "7853ea420a4742390eed00c6d39f1b3bcb89ec1d675233c1c6858083dc2fc25a"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/SRR24010785_final_consensus.fasta",
+      "sizeBytes": 205605,
+      "sha256": "02e23564c090cb425e3aa4c2eb8213759a716fa424d71e41b31ee1f14d08d608"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/bams/SRR24010785.third.filt.sorted.bam",
+      "sizeBytes": 20554716,
+      "sha256": "d09c04c2a85330b4d77f1e55a54be0cf7287039dc6641d292f567ce05e017b7e"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/bams/SRR24010785.third.filt.sorted.bam.bai",
+      "sizeBytes": 9760,
+      "sha256": "2837917914af2732ef0b66f31ebb9b86714ab4efd8b2451019bbe50e924ebabd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010785/.lungfish-provenance.json",
+      "sizeBytes": 23889,
+      "sha256": "a9d72545ad39930efa7dca76f1313640fe60d4f1add4e2b48b4b7f5b5ddc94ee"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/SRR24010786_final_consensus.fasta",
+      "sizeBytes": 159658,
+      "sha256": "6efbadcd043b14a4029070d5b58a8de93aac88539e43cca896c487e07c83a44d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/bams/SRR24010786.third.filt.sorted.bam",
+      "sizeBytes": 10486789,
+      "sha256": "4edecd1daf03b561e4e3a92ebba65b7d15fe4ceb833fd6f46e54abbe7e39a553"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/bams/SRR24010786.third.filt.sorted.bam.bai",
+      "sizeBytes": 3976,
+      "sha256": "8d3c4fdff26cb01379103354de22393dc8fd2a6ff06b6546b4d0a9f3f50dc36a"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010786/.lungfish-provenance.json",
+      "sizeBytes": 23898,
+      "sha256": "7039d03e48758d0b6e95b7069fa1e04dd8c943ed8b95632d0d52df8138ffde7d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/SRR24010787_final_consensus.fasta",
+      "sizeBytes": 176928,
+      "sha256": "b32b431ede0cf45ee0079f2a74b03f2a40fb0112183ed2b04cbd651c36df9791"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/bams/SRR24010787.third.filt.sorted.bam",
+      "sizeBytes": 42940937,
+      "sha256": "de30b12c6056fb41744b72f2e9aa6b0d5985fc7e57f699c1cc1815f60d566fbe"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/bams/SRR24010787.third.filt.sorted.bam.bai",
+      "sizeBytes": 4576,
+      "sha256": "6c81715d40ad3e82331e9ec9684fa0df032936def1135e16a2f9d7cb69c4cb2b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010787/.lungfish-provenance.json",
+      "sizeBytes": 23906,
+      "sha256": "96f59a0b8a2f474280a2a9040b1f68a833cd42d7b9a52f28f8f2274a6fa3ae43"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/SRR24010788_final_consensus.fasta",
+      "sizeBytes": 81848,
+      "sha256": "999a914f8e793ea1b2ba60d6b36007f757c6ed4d807bd33eca9e8e7c4530fcfb"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/bams/SRR24010788.third.filt.sorted.bam",
+      "sizeBytes": 633770,
+      "sha256": "0c403a56583faf99ba183b6b00e2eb315d8606f7516fc620c040308431b6ff66"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/bams/SRR24010788.third.filt.sorted.bam.bai",
+      "sizeBytes": 2872,
+      "sha256": "81450a7ddd6091d9af08ca0b20f62b88ef1ee123398aaf619e5290dd3c5a1f6f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010788/.lungfish-provenance.json",
+      "sizeBytes": 23870,
+      "sha256": "f45c646663eeb906a864da95b3a13b78cda4391821a6006aa5dbd8f2e8eab837"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/SRR24010789_final_consensus.fasta",
+      "sizeBytes": 112424,
+      "sha256": "45dfe8cb4b0d255e03825390be1a0895d7b2e6fd415195e2ad071a2552e4a41c"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/bams/SRR24010789.third.filt.sorted.bam",
+      "sizeBytes": 1281823,
+      "sha256": "0707d7af5e797199d0730e6b09595e91722b90233fa2a2819cc03cd933c203c7"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/bams/SRR24010789.third.filt.sorted.bam.bai",
+      "sizeBytes": 3576,
+      "sha256": "0cf279683932f2c77506aeeee5da6e3198c12c1d29e30828f5cf0f8647525f49"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010789/.lungfish-provenance.json",
+      "sizeBytes": 23910,
+      "sha256": "303bef7142c7812235ca29410c188dc4f2c0e70fcebd3fc12e189a77a3b13f2f"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010790/SRR24010790_final_consensus.fasta",
+      "sizeBytes": 17349,
+      "sha256": "7c1660a578690d99971387a5c876c95529b8de876657daacb6410222ec4d693d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/SRR24010791_final_consensus.fasta",
+      "sizeBytes": 31527,
+      "sha256": "53ab5396e38b54c78124038b3ecf8b5e21055a6571361f9ff71db50fc61ab3d5"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/bams/SRR24010791.third.filt.sorted.bam",
+      "sizeBytes": 64364661,
+      "sha256": "9a2d16353d4890c147ea47f663caedfefb3ed17234bf3e28b4acaaaf5a09a066"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/bams/SRR24010791.third.filt.sorted.bam.bai",
+      "sizeBytes": 1224,
+      "sha256": "acf2dc3c187c9f54065bc8f19be82bf9f3557412271737a448a0376e58baf5ef"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010791/.lungfish-provenance.json",
+      "sizeBytes": 23959,
+      "sha256": "c78bf0b70d1facc3e1f53023321a49e773d4b339c4cce009e2c0b2a3e72d852b"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/SRR24010792_final_consensus.fasta",
+      "sizeBytes": 87596,
+      "sha256": "51931f6bf69a9c2e8b02379d40f5bcb9c31b1b7cafdf1c4ab90535225e262d17"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/bams/SRR24010792.third.filt.sorted.bam",
+      "sizeBytes": 81610473,
+      "sha256": "8e8263e7e8652af69005b430a3c8a40cb299e97b3203db59cd25dfdaa6e576f2"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/bams/SRR24010792.third.filt.sorted.bam.bai",
+      "sizeBytes": 2280,
+      "sha256": "b9152cf1d9580b3d6c6155410683fb0286e65ce6c004028f507b044218776272"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010792/.lungfish-provenance.json",
+      "sizeBytes": 23983,
+      "sha256": "210813d599da5b9ffa91c4834443168fea8cb099a527533c2b233d5cc2d24209"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/SRR24010793_final_consensus.fasta",
+      "sizeBytes": 130482,
+      "sha256": "75c71e3a36d50050dd99df2f9a77782151595404030a7f3d95a0c6af2f397c84"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/bams/SRR24010793.third.filt.sorted.bam",
+      "sizeBytes": 16611829,
+      "sha256": "8ce695e27a83f3ae76fdb43bfc939a6539122ea8dbd8d4eade5fbbe87b06320d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/bams/SRR24010793.third.filt.sorted.bam.bai",
+      "sizeBytes": 3776,
+      "sha256": "de5564998f936d681bacda4ea12eef4951dac572882b2b897d1d186df35972cc"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010793/.lungfish-provenance.json",
+      "sizeBytes": 23882,
+      "sha256": "8fafd24c5c27d3a2425bee7e23c731c11541d4c8630997b26ed26d3bdfc42ab2"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/SRR24010794_final_consensus.fasta",
+      "sizeBytes": 22034,
+      "sha256": "0f46c663b1b7f2711e13b847acca20c790e59c3ae499f047b4ebdfc2fdb83719"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/bams/SRR24010794.third.filt.sorted.bam",
+      "sizeBytes": 36333,
+      "sha256": "236c5e7e997963f3eca7bfe281486a71b11fc1a4803ea52c1f7e546fd7c3786a"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/bams/SRR24010794.third.filt.sorted.bam.bai",
+      "sizeBytes": 984,
+      "sha256": "6c4941000cd68aaed5bb70895cd001b63b3f6ec2b10a5592263d8f0363fa1fb0"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010794/.lungfish-provenance.json",
+      "sizeBytes": 23700,
+      "sha256": "470c1893fe64b86a9ff2eafd8948050cd9f34c3489d032665818ceda584741ef"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/SRR24010795_final_consensus.fasta",
+      "sizeBytes": 53411,
+      "sha256": "2e8a93d4551f35bd0ddb636acad26e8c3d36190bcd6ed3ffe06688ff5b7d54d3"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/bams/SRR24010795.third.filt.sorted.bam",
+      "sizeBytes": 460127,
+      "sha256": "ba9cb8358a036a32219f2bf026c486ef25acaa8125685aaeeef3adacbf614c90"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/bams/SRR24010795.third.filt.sorted.bam.bai",
+      "sizeBytes": 2416,
+      "sha256": "cfd8e84cc7b9280f2747b56fad416fa289fe82994e1c169e5c2b8ff8a4a4cdaa"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010795/.lungfish-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "c8da6b059e96b91bdb243107efbc6bb05a8856d0003dc290d7db1d18a2c9a153"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010796/SRR24010796_final_consensus.fasta",
+      "sizeBytes": 104096,
+      "sha256": "d144a32b719f3f4a8b1ed521378dc2a45250a4d155ba8c6231ed15d7668916be"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/SRR24010797_final_consensus.fasta",
+      "sizeBytes": 85005,
+      "sha256": "e45ea60b7624164971093653f777c8698b63e2fd6f6e6d9312a228df63160eb7"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/bams/SRR24010797.third.filt.sorted.bam",
+      "sizeBytes": 4253959,
+      "sha256": "8c5bea91352fcec9b8329066b6aa27293fb5135d5f4f43d3c079757b00432b68"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/bams/SRR24010797.third.filt.sorted.bam.bai",
+      "sizeBytes": 2832,
+      "sha256": "9381e242bf808e353d5478026a1a0742bf80b0b37cfd1a054e5997efee7e2594"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010797/.lungfish-provenance.json",
+      "sizeBytes": 23839,
+      "sha256": "b4763306f638d26790d7a9905409d51eceab5d1b5864ce5bb764762060352d90"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010798/SRR24010798_final_consensus.fasta",
+      "sizeBytes": 2606,
+      "sha256": "4d909bb7a1c771a173be0419b5034954406ab763826a5c195ce922d9a1f3b046"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010799/SRR24010799_final_consensus.fasta",
+      "sizeBytes": 4568,
+      "sha256": "7da818d87c98862fa61a5be5cbbb3868644b356622d1fcd31f5265feae6f2daf"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010800/SRR24010800_final_consensus.fasta",
+      "sizeBytes": 48793,
+      "sha256": "e5e91348b9bc9e96bf2d98d92221154395c92e94c6a166cd02a71698217a9886"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/SRR24010801_final_consensus.fasta",
+      "sizeBytes": 55345,
+      "sha256": "8f850b0621900adba75c44aeccaa3a84f366a0fece94513a572e43eca9ce1769"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/bams/SRR24010801.third.filt.sorted.bam",
+      "sizeBytes": 10621786,
+      "sha256": "3044d92adbef08e0382603520a3c0734fc58afccf13739555f9c7af41737d4c5"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/bams/SRR24010801.third.filt.sorted.bam.bai",
+      "sizeBytes": 2008,
+      "sha256": "de10c09199ca76f9ff0806a266a1ca3cf835121055b99c51045071c3ddd9b2dd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010801/.lungfish-provenance.json",
+      "sizeBytes": 23900,
+      "sha256": "0709110e4e3e89de2ea3997d5d9d67c1782fb562be515bd4c5ca9bf7944ed86d"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/SRR24010802_final_consensus.fasta",
+      "sizeBytes": 67778,
+      "sha256": "b9e432859591cd3b003847db897c0129c0c135b25f8df8103ae61d9a1988ac57"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/bams/SRR24010802.third.filt.sorted.bam",
+      "sizeBytes": 1946715,
+      "sha256": "d1c4209a77429c1044daf918aaf4359fcf17d326b9c0b3788a8f22a38005c121"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/bams/SRR24010802.third.filt.sorted.bam.bai",
+      "sizeBytes": 2320,
+      "sha256": "0cf85f909134d198c53932d6e7fdb204ef63b60c6f88162817dd3b6c54900c46"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010802/.lungfish-provenance.json",
+      "sizeBytes": 23859,
+      "sha256": "ea5127f86efa13098d904e262a963b82222411d804883df132840a0215e02189"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/SRR24010803_final_consensus.fasta",
+      "sizeBytes": 53758,
+      "sha256": "2fe77c7e1d55ff688d1c8f06f783c746dc088a7cc505571c478fc271eae53256"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/bams/SRR24010803.third.filt.sorted.bam",
+      "sizeBytes": 332494,
+      "sha256": "e72edcf9ea5d0a84de39726616c8c76fd3228287ef81c9e084b11372c3686347"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/bams/SRR24010803.third.filt.sorted.bam.bai",
+      "sizeBytes": 2440,
+      "sha256": "64bd43b05ba1d48ee2d57e133295d540955ca6efe9105b896da2441a645a47ed"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010803/.lungfish-provenance.json",
+      "sizeBytes": 23857,
+      "sha256": "1281b891c02177e2b771868556dcb01ad09dd6eae84a275e2d954978a4049053"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/SRR24010804_final_consensus.fasta",
+      "sizeBytes": 50582,
+      "sha256": "37d32bb49fab56458694cc94cc1bffa95c8cae7dc5a7d351f385d272ef816274"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/bams/SRR24010804.third.filt.sorted.bam",
+      "sizeBytes": 21019296,
+      "sha256": "9c0df21e290a066c419894f4a3274bf89eab7e4b30cb78b79cab7bda13254fa9"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/bams/SRR24010804.third.filt.sorted.bam.bai",
+      "sizeBytes": 1632,
+      "sha256": "6d47c901f282a84359c06dc86a59fa737d846ebfd86edc8d402dcaa9082cf9e3"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010804/.lungfish-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "0d478a41fa5090815425451c87efc36cc780b4e1fc61635cea9e8297b01146dd"
+    },
+    {
+      "path": "/Volumes/sra-SARS-CoV-2-vcf/32863.lungfish/Analyses/esviritu-batch-2026-11-25T17-58-54/SRR24010805/SRR24010805_final_consensus.fasta",
+      "sizeBytes": 32255,
+      "sha256": "3d9b7b5bd42ea44aa8079566a30222d452f639d7be58f79a2a273059388d1b26"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/elementary-school-004-20250901-consensus.fasta",
+      "sizeBytes": 4759,
+      "sha256": "2f23ea52649f90072f5d098371647df531ee4496afebe3953546c2971cbebc0f"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/elementary-school-004-20250915-consensus.fasta",
+      "sizeBytes": 4758,
+      "sha256": "7d54cdf3ca195c032b266b36f94bb9f960718769734ebd0fb54ea855065fee78"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/elementary-school-004-20250922-consensus.fasta",
+      "sizeBytes": 4758,
+      "sha256": "c1efb8812c1e8820d38fb594e21e0016d420d326239a3846c90c7a4b019b6ab4"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/elementary-school-004-20250929-consensus.fasta",
+      "sizeBytes": 4758,
+      "sha256": "a5df8e39ea8b0a3a45f1b6eb264f66c2475c261bed2ad5d9bc5007fd8b578b80"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/high-school-001-20250901-consensus.fasta",
+      "sizeBytes": 4758,
+      "sha256": "2c9694ee4d188b949072fe9dee9a10afde5a51b43c689fa1138a17c22d4f40c0"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/high-school-001-20250915-consensus.fasta",
+      "sizeBytes": 4758,
+      "sha256": "bdc550aba7b3b285b989e640907bb5c586f3eaa8c07cb646459e05c64999e63f"
+    },
+    {
+      "path": "analysis/01-air-samples/vsp/consensus/high-school-001-20250929-consensus.fasta",
+      "sizeBytes": 4759,
+      "sha256": "2df5e47c3c3bd4fad2d6b146ac1771cf404ce554c544a08e89ad4ae6fef1047c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010780.bam",
+      "sizeBytes": 15770,
+      "sha256": "67a3b52d45fb7d723dc67959cdc8c84938c20f11424cfc022a463688a4c5e00a"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010780.bam.bai",
+      "sizeBytes": 288,
+      "sha256": "6af3949a6c23374d59c011fa60d87b5cdd638d7a77255cd3e1d911a144f0d9cf"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010780.esviritu-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "18e14cd36b4bc02473800d1e87e7c1beebc46cb6f77cb691561f229242cfe147"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010781.bam",
+      "sizeBytes": 38360,
+      "sha256": "79dd007374001cb2350b3770ef8d58703c9c0f6b8370709107c481c96f56c6bd"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010781.bam.bai",
+      "sizeBytes": 568,
+      "sha256": "c1ac0591dad465954b08b76b027a2e1feeddb6a64ef4afc8ad132d52ef067d07"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010781.esviritu-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "2c600390be3a5671b6e8c4b6b032175aa158d23a312f12c0f213e0a3e571d002"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010782.bam",
+      "sizeBytes": 56770,
+      "sha256": "e6aa419a6febbe14d835d0871ac0780d927d72b7ee4c090ffb5603d562d48873"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010782.bam.bai",
+      "sizeBytes": 1088,
+      "sha256": "e833b62735aad986ad8f20ffffd76f4346bb5e31b384a486e3d700c07f66b787"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010782.esviritu-provenance.json",
+      "sizeBytes": 23919,
+      "sha256": "51e28d9bbbb95f08a143ccc75816250b54710f485b7c5a4935550c20e93f2847"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010783.bam",
+      "sizeBytes": 11004,
+      "sha256": "05013c044cb2842ce598eeff962d06b57fbbd7311415e9c2b93130b5c5374e31"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010783.bam.bai",
+      "sizeBytes": 456,
+      "sha256": "450d9de454c506e1fca10cb125636acb6a29e9fe6500080cb0b3174eb5d6b869"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010783.esviritu-provenance.json",
+      "sizeBytes": 23909,
+      "sha256": "c1afd98f7b3221f3b6aac29b3a5a0e52bd022aaa220bf604714024e63886a179"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010785.bam",
+      "sizeBytes": 10875,
+      "sha256": "346beb200077bed2e507fb44e96c9667aaf9ef22973cf7ceb6df320e4c40bf0b"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010785.bam.bai",
+      "sizeBytes": 2128,
+      "sha256": "873cf7837c2625d1ae4c297470c69f925d31ae754e38ad7ffcfd7b7abaccdbf7"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010785.esviritu-provenance.json",
+      "sizeBytes": 23889,
+      "sha256": "a9d72545ad39930efa7dca76f1313640fe60d4f1add4e2b48b4b7f5b5ddc94ee"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010786.bam",
+      "sizeBytes": 94438,
+      "sha256": "066cd1f91484c2f8c87d0915a3b906295cc69609f35995932b3be801e52e6ace"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010786.bam.bai",
+      "sizeBytes": 704,
+      "sha256": "93542a1c264408a79033cc83a754dd7c5d74fa10002694e7a59c6bbd916d7815"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010786.esviritu-provenance.json",
+      "sizeBytes": 23898,
+      "sha256": "7039d03e48758d0b6e95b7069fa1e04dd8c943ed8b95632d0d52df8138ffde7d"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010787.bam",
+      "sizeBytes": 429678,
+      "sha256": "73f6ca2003fa979f05ff85b648c0c426c479732d4cef10b65042212ab5234e38"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010787.bam.bai",
+      "sizeBytes": 776,
+      "sha256": "105e46ac3d0d8d1a51c2033b10664026f0e4df48716a804924aa93e2321b73b8"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010787.esviritu-provenance.json",
+      "sizeBytes": 23906,
+      "sha256": "96f59a0b8a2f474280a2a9040b1f68a833cd42d7b9a52f28f8f2274a6fa3ae43"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010788.bam",
+      "sizeBytes": 88821,
+      "sha256": "2f6e5f13fb835e899a125abde0f7cc278b4acf3c43126974c7c17f0763387213"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010788.bam.bai",
+      "sizeBytes": 480,
+      "sha256": "be6f9a6a0f7e4677fc3362e9faa3d5949d94a5163b2fd2204fd1987ae2bb7fca"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010788.esviritu-provenance.json",
+      "sizeBytes": 23870,
+      "sha256": "f45c646663eeb906a864da95b3a13b78cda4391821a6006aa5dbd8f2e8eab837"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010789.bam",
+      "sizeBytes": 27642,
+      "sha256": "0e702e55fc9d7e66c6b4921e46e833d25df08d41118aa6ccc4b8c05177fab24a"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010789.bam.bai",
+      "sizeBytes": 800,
+      "sha256": "3425da6cce30fddce4511bd18ab7a50cdc25f8529c507debe292b165b0e08c6e"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010789.esviritu-provenance.json",
+      "sizeBytes": 23910,
+      "sha256": "303bef7142c7812235ca29410c188dc4f2c0e70fcebd3fc12e189a77a3b13f2f"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010791.bam",
+      "sizeBytes": 218792,
+      "sha256": "67334c79fc7e67767b8569e8514f50f1abfbe8123afc9cebc64c07c8ab0adcfb"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010791.bam.bai",
+      "sizeBytes": 208,
+      "sha256": "e2c1e17406747e53ad3a63a00307eba04c682baa68ca25d5d7a3418dcd6b733f"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010791.esviritu-provenance.json",
+      "sizeBytes": 23959,
+      "sha256": "c78bf0b70d1facc3e1f53023321a49e773d4b339c4cce009e2c0b2a3e72d852b"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010792.bam",
+      "sizeBytes": 6938994,
+      "sha256": "c558369580d870aa1f85a4e4f213d1995d87b06a659703e21f46c041368053ca"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010792.bam.bai",
+      "sizeBytes": 592,
+      "sha256": "629f23c3a28df4756461b7f9a855814c63c32e952d5447ea578ee33efbecee61"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010792.esviritu-provenance.json",
+      "sizeBytes": 23983,
+      "sha256": "210813d599da5b9ffa91c4834443168fea8cb099a527533c2b233d5cc2d24209"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010793.bam",
+      "sizeBytes": 167188,
+      "sha256": "5f94cdde3d9c8285e8bfc576cd5941cc99d329b0db84164233512268149c9aca"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010793.bam.bai",
+      "sizeBytes": 680,
+      "sha256": "82fd79f41b83acd19081509cf5e778e956711b8756eee9a871aca26876b9030e"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010793.esviritu-provenance.json",
+      "sizeBytes": 23882,
+      "sha256": "8fafd24c5c27d3a2425bee7e23c731c11541d4c8630997b26ed26d3bdfc42ab2"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010794.bam",
+      "sizeBytes": 5687,
+      "sha256": "9ecceb4d20ac66d06b815a4bf79dfb1d53fd2dc8a106e8586083d68dcafce226"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010794.bam.bai",
+      "sizeBytes": 192,
+      "sha256": "a1b359e076d4d6f94e8e3a696b2f1ead66f8385a6232f0224d073ad0eff39b97"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010794.esviritu-provenance.json",
+      "sizeBytes": 23700,
+      "sha256": "470c1893fe64b86a9ff2eafd8948050cd9f34c3489d032665818ceda584741ef"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010795.bam",
+      "sizeBytes": 3583,
+      "sha256": "611ac005fdbf35a5e7885c144dfdc66e033f91e0f3c7ae238ad2044fb62482fc"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010795.bam.bai",
+      "sizeBytes": 544,
+      "sha256": "daf93fc5289867264ce43bd12c319607041ef92f24efc92fca1d00cc4c03bbe3"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010795.esviritu-provenance.json",
+      "sizeBytes": 23904,
+      "sha256": "c8da6b059e96b91bdb243107efbc6bb05a8856d0003dc290d7db1d18a2c9a153"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010797.bam",
+      "sizeBytes": 40000,
+      "sha256": "d04c9258a820e3e13b201652a2a8aa994f304c9ceccfa6e8df2b85ad6fab23ce"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010797.bam.bai",
+      "sizeBytes": 520,
+      "sha256": "535f6936b8bc335cb98ae59bb396037fb68d506321b1d7fb2c7be2fde2bdc6fd"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010797.esviritu-provenance.json",
+      "sizeBytes": 23839,
+      "sha256": "b4763306f638d26790d7a9905409d51eceab5d1b5864ce5bb764762060352d90"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010801.bam",
+      "sizeBytes": 24058,
+      "sha256": "3f50aa26beb2cb7ab76b893c43019e6fe96dd5211ee8de24267bf24242cb85d2"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010801.bam.bai",
+      "sizeBytes": 424,
+      "sha256": "4745a926dd6eb395b7ff4377147c92deed1042863584041b7cc47a426608115c"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010801.esviritu-provenance.json",
+      "sizeBytes": 23900,
+      "sha256": "0709110e4e3e89de2ea3997d5d9d67c1782fb562be515bd4c5ca9bf7944ed86d"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010802.bam",
+      "sizeBytes": 25739,
+      "sha256": "112606184cc7e06d21e81bf777f66f853719fb362637f016be39bd20891d96fa"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010802.bam.bai",
+      "sizeBytes": 448,
+      "sha256": "7c5d4fc8e6049207f31616cc9a6506dc72e9ec544bd6d2e4c4a230d8a6343e69"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010802.esviritu-provenance.json",
+      "sizeBytes": 23859,
+      "sha256": "ea5127f86efa13098d904e262a963b82222411d804883df132840a0215e02189"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010803.bam",
+      "sizeBytes": 8308,
+      "sha256": "6935ae5663d715ad8adb9e44ab29888a10707bbcb718f3bf81f1ec48a5994c04"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010803.bam.bai",
+      "sizeBytes": 496,
+      "sha256": "c9bf50ab3bbf8d983621ddf386b40d25a11cf77266bdf1283523a57465261009"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010803.esviritu-provenance.json",
+      "sizeBytes": 23857,
+      "sha256": "1281b891c02177e2b771868556dcb01ad09dd6eae84a275e2d954978a4049053"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010804.bam",
+      "sizeBytes": 190278,
+      "sha256": "a0a8ddcd6656631601c8ea4859ae0b7971b6805e9238ba184ad2f5a6519055b9"
+    },
+    {
+      "path": "docs/07-minor-air/data/bam/SRR24010804.bam.bai",
+      "sizeBytes": 264,
+      "sha256": "caafde573154983b879504f130f3ad9dc2e24cf957f068b0c3d34a8ee98c2b2c"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010804.esviritu-provenance.json",
+      "sizeBytes": 23894,
+      "sha256": "0d478a41fa5090815425451c87efc36cc780b4e1fc61635cea9e8297b01146dd"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/consensus-and-school.fasta",
+      "sizeBytes": 116710,
+      "sha256": "29476a8d8c824b4f6523d05bef999174fa64c12069bc675e34e1ca128b7999bb"
+    },
+    {
+      "path": "docs/07-minor-air/data/reference.fasta",
+      "sizeBytes": 4750,
+      "sha256": "04a0c6c14201342b7b0f3485050a93f6866591a007fc4d1e30ffc820cb62ba34"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/reference-projected.fasta",
+      "sizeBytes": 128442,
+      "sha256": "4458bf7f551e1e18b6095ef0d71fae6b593a90595b66a21766537f2e66658b6c"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/reference-anchored-proteins.fasta",
+      "sizeBytes": 59601,
+      "sha256": "9b0d1a80c97b7cfc6749eab27f0da7096755d4c4f4a6d008e94b639ebe6a87b3"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/pairwise-comparisons.tsv",
+      "sizeBytes": 140837,
+      "sha256": "d751a824ca78ee120ee493436713cc2a675f6741fc41ea81b5ed7b95dbec5610"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/projection-summary.tsv",
+      "sizeBytes": 772,
+      "sha256": "1899ed222f3e5d25b8e1d223a7bc9fac198b7b9179692ababdb7690a58805d48"
+    }
+  ]
+}

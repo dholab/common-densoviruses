@@ -1,0 +1,167 @@
+{
+  "workflowName": "Minor air evidence report",
+  "workflowVersion": "1.0",
+  "toolName": "Python",
+  "toolVersion": "3.14.6",
+  "argv": [
+    "python3",
+    "analysis/01-air-samples/minor-2023/report.py",
+    "report",
+    "--data",
+    "docs/07-minor-air/data"
+  ],
+  "reproducibleCommand": "python3 analysis/01-air-samples/minor-2023/report.py report --data docs/07-minor-air/data",
+  "options": {
+    "reference": "NC_076998.1",
+    "referenceLength": 4678,
+    "leadRun": "SRR24010792",
+    "sraRunInfo": "https://trace.ncbi.nlm.nih.gov/Traces/sra-db-be/runinfo?acc=PRJNA950127"
+  },
+  "runtimeIdentity": {
+    "python": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O"
+  },
+  "startedAt": "2026-11-29T20:16:46.610899+00:00",
+  "wallTimeSeconds": 0.03589333302807063,
+  "exitStatus": 0,
+  "stderr": "",
+  "inputs": [
+    {
+      "path": "analysis/01-air-samples/minor-2023/report.py",
+      "sizeBytes": 9581,
+      "sha256": "8d9248f3ce12800b07310c6711c46e077316738e0ba69d88d8ad1900e4d7640a"
+    },
+    {
+      "path": "docs/07-minor-air/data/sra-runinfo.csv",
+      "sizeBytes": 14015,
+      "sha256": "14f46958252cd81e1aad93c52dc0dfb367be92d734ab83f3bcf4e6bf3030b5f8"
+    },
+    {
+      "path": "docs/07-minor-air/data/esviritu-summary.tsv",
+      "sizeBytes": 1038,
+      "sha256": "0ced35e21b01a9e8f059a715648f68af3077fd54a4198bfa07a5f56b8df35c12"
+    },
+    {
+      "path": "docs/07-minor-air/data/esviritu-windows.tsv",
+      "sizeBytes": 63027,
+      "sha256": "5f58799a210a9aacfc56804da6be1f251b2dd5373350ba868112ff0777563392"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/07-minor-air/data/runs.tsv",
+      "sizeBytes": 2956,
+      "sha256": "1cb0c201e2654eeb1fc7d5bad55a60e12de69f3bb22f011c65169a1683087a87"
+    },
+    {
+      "path": "docs/07-minor-air/data/tracks.json",
+      "sizeBytes": 1359,
+      "sha256": "64703a62d03e5983554502e8a0aed56c95cf9bbc4eed2dbba27e5e6c6d068d89"
+    },
+    {
+      "path": "docs/07-minor-air/data/coordinates.fa",
+      "sizeBytes": 4750,
+      "sha256": "9a3f24590836c06bac673455a900bcd241f2887f4191b1cac547d24b3b7a589d"
+    },
+    {
+      "path": "docs/07-minor-air/coverage.svg",
+      "sizeBytes": 9294,
+      "sha256": "52d35d2c012ab109cfb22c8c67e0b70c0efb4f7192994673778f4394542f47a3"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010792.bedgraph",
+      "sizeBytes": 3947,
+      "sha256": "4864c056e08db5f13c3651680a932a041cd6f12c990b1e1a04a92124d0382728"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010787.bedgraph",
+      "sizeBytes": 3722,
+      "sha256": "6ceb57a33b028cf54f5f2cee718d36716ec1812bea41a7b6ebd2b39ac6b87ddd"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010791.bedgraph",
+      "sizeBytes": 2755,
+      "sha256": "6c0ba545212fe7e8ff6f35b16cf3f21b8b95d794a201e75736d28413c288d851"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010804.bedgraph",
+      "sizeBytes": 3224,
+      "sha256": "491785809fad5bbd888e5d8b26e55ab07b0a26536b60fd316908c35ff27aedcd"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010793.bedgraph",
+      "sizeBytes": 3098,
+      "sha256": "acc14edaca1f7af70cf572834e810830ae5fc5e87454db63717130a1bc39ecad"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010786.bedgraph",
+      "sizeBytes": 3106,
+      "sha256": "df19cb550f2b2e02f5a94a2acdf034066b3342cff7219856d7004aaeb562ad97"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010788.bedgraph",
+      "sizeBytes": 3468,
+      "sha256": "40e6bd4dbdc2bc7a618fccdeda297afeb556b83257592dbdfda4ced9efd070eb"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010782.bedgraph",
+      "sizeBytes": 3024,
+      "sha256": "efaca760632e4a0899a175d09f3ca57e70b08305020b71e2b16a148faa16879e"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010781.bedgraph",
+      "sizeBytes": 3123,
+      "sha256": "5db7bf88ff01b4c7c7c125035caf0b1d7661067ff31eebf0280055a7e1296618"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010797.bedgraph",
+      "sizeBytes": 2888,
+      "sha256": "7466fe77ffe166c057399c387149b3fe5a8320ef5b86d275b9538533c373058b"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010789.bedgraph",
+      "sizeBytes": 3053,
+      "sha256": "2e09f0966e4ecb8a8557727f9f3045d63eb5827f927f9ebe678016ba33922f73"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010802.bedgraph",
+      "sizeBytes": 2816,
+      "sha256": "9da892fa187c9241e4691d2de5e4884b8e72a25ff8052646968679281341fd10"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010780.bedgraph",
+      "sizeBytes": 2865,
+      "sha256": "812baca40f0fee8cb8f800371aa3edb8d2f3bc41865a07bcafd6c0ae2cca6d64"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010801.bedgraph",
+      "sizeBytes": 2775,
+      "sha256": "bed0c0f25ec5d3f430927202849c28841fc3a6dc37bd3fa8d741c855dc56f083"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010783.bedgraph",
+      "sizeBytes": 2751,
+      "sha256": "6e566df6ffff8fe40f06e7a469d28c7de3de562504456ba2c676e72ce4e57a1f"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010785.bedgraph",
+      "sizeBytes": 2698,
+      "sha256": "c80163c8342341dc43d90f79b9e34499ef00bb7f4f57d0e2f0c3ea03985771e4"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010803.bedgraph",
+      "sizeBytes": 2755,
+      "sha256": "05ef04d94cd419d692867242eac3a090bce19cbd14e73141c82e00fa95ea4968"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010795.bedgraph",
+      "sizeBytes": 2656,
+      "sha256": "3e9be8b88adb0751f40ccf5264aa5a08f9ad1d070fcc0ee93ee7fe1d7d336c67"
+    },
+    {
+      "path": "docs/07-minor-air/data/SRR24010794.bedgraph",
+      "sizeBytes": 2729,
+      "sha256": "d15c0205228023609965b4a0ca866715fb998952ef1486010db6421b85fe8fdd"
+    }
+  ]
+}
