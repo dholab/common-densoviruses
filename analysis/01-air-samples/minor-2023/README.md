@@ -79,3 +79,17 @@ node analysis/01-air-samples/minor-2023/export_bam_svg.mjs http://127.0.0.1:8769
 ```
 
 IGV read downsampling can vary the displayed read subset across renders. The BAM and coverage data remain the scientific inputs.
+
+## Combined air-sample phylogeny
+
+The [combined tree artifacts](../../../docs/07-minor-air/data/combined-tree) contain the six Minor consensuses selected at at least 90% reference coverage, the seven September 2025 school consensuses and HuCSFDV1. These 14 original sequences were aligned with MAFFT 7.526 (`--auto --thread 1`). IQ-TREE 3.0.1 used GTR+G, 1,000 ultrafast bootstrap replicates, one thread and seed 288239, with the reference used for display rooting. The tree SVG and PNG show the bootstrap consensus topology and branch lengths. This alignment retains insertions and differs from the reference-projected alignment used for pairwise identities.
+
+The complete alignment has 4,702 columns. IQ-TREE reported four columns containing only gaps or ambiguous characters and warned of two near-zero internal branches. Missing or ambiguous sequence and modest support on some internal branches limit precise relationships. School clustering and proximity to earlier air samples provide sequence context without establishing transmission between settings.
+
+Reproduce from the committed consensus FASTA and run table using Python with Biopython 1.84 and matplotlib 3.10.1, plus MAFFT 7.526 and IQ-TREE 3.0.1 on PATH:
+
+```sh
+python analysis/01-air-samples/minor-2023/build_combined_tree.py
+```
+
+The provenance sidecar records input and output hashes, runtime versions, exact commands, seed, model, exit statuses, wall times and captured stderr. The original school-only tree artifacts remain available in analysis/01-air-samples/vsp/trees.
