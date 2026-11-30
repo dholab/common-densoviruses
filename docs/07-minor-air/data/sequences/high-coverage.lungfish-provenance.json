@@ -1,0 +1,59 @@
+{
+  "workflowName": "High coverage Minor and school nucleotide comparison",
+  "workflowVersion": "1.0",
+  "argv": [
+    "python3",
+    "analysis/01-air-samples/minor-2023/compare_high_coverage.py"
+  ],
+  "options": {
+    "minimumReferenceCoveragePct": 90,
+    "referenceLength": 4678,
+    "selection": "air runs only, exact covered-base fraction",
+    "comparison": "jointly callable reference ACGT positions"
+  },
+  "runtimeIdentity": {
+    "python": "3.14.6"
+  },
+  "exitStatus": 0,
+  "stderr": "",
+  "wallTimeSeconds": 0.021686541964299977,
+  "inputs": [
+    {
+      "path": "analysis/01-air-samples/minor-2023/compare_high_coverage.py",
+      "sizeBytes": 4116,
+      "sha256": "91b71c4b25a39d9738f31cd4844878b8282b5ed8a767386a9c39ac360f355a09"
+    },
+    {
+      "path": "analysis/01-air-samples/minor-2023/report.py",
+      "sizeBytes": 9581,
+      "sha256": "8d9248f3ce12800b07310c6711c46e077316738e0ba69d88d8ad1900e4d7640a"
+    },
+    {
+      "path": "docs/07-minor-air/data/runs.tsv",
+      "sizeBytes": 2956,
+      "sha256": "1cb0c201e2654eeb1fc7d5bad55a60e12de69f3bb22f011c65169a1683087a87"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/reference-projected.fasta",
+      "sizeBytes": 128442,
+      "sha256": "4458bf7f551e1e18b6095ef0d71fae6b593a90595b66a21766537f2e66658b6c"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/07-minor-air/data/sequences/high-coverage-nucleotide-pairs.tsv",
+      "sizeBytes": 5800,
+      "sha256": "9a01cb57918da522b06643a42a9722d2171e4d61f90d07237111dc992d3f0ba9"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/high-coverage-identity-matrix.tsv",
+      "sizeBytes": 2054,
+      "sha256": "71020d196d8b5ad0aa937f7ed722b9b691405cc8274f3c71943e279eaab82496"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/high-coverage-comparisons.md",
+      "sizeBytes": 1109,
+      "sha256": "35756d9a4e58b6c4c366c127593119f1fe4e1c658074dc75278a18bf656ae036"
+    }
+  ]
+}

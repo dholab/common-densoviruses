@@ -39,7 +39,8 @@ class Figure:
 
 _FIGURE_LABELS = {
     "Figure 1",
-    "Figure 2",
+    "Figure 2A",
+    "Figure 2B",
     "Figure 3",
     "Figure 4",
     "Figure 5A",
@@ -435,7 +436,7 @@ def build(root: Path = ROOT, docs: Path = DOCS) -> Path:
     manuscript = split_manuscript(manuscript_text)
     figures = collect_figures(manuscript_text, root)
     expected_labels = [
-        "Figure 1", "Figure 2", "Figure 3", "Figure 4", "Figure 5A",
+        "Figure 1", "Figure 2A", "Figure 2B", "Figure 3", "Figure 4", "Figure 5A",
         "Figure 5B", "Figure 6", "Figure 7A", "Figure 7B",
     ]
     if [figure.label for figure in figures] != expected_labels:

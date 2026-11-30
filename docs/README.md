@@ -19,7 +19,7 @@ template, site builder, or a source figure:
 cd docs && pixi run build
 ```
 
-The build writes `docs/index.html` and the nine SVG files in
+The build writes `docs/index.html` and the ten SVG files in
 `docs/assets/figures/`. These are generated files and are committed for
 GitHub Pages to serve directly; do not edit them by hand. Regenerate and
 commit them with the source change instead.

@@ -1,0 +1,172 @@
+{
+  "workflowName": "Combined air sample phylogeny",
+  "workflowVersion": "1.0",
+  "argv": [
+    "/Users/dho/miniforge3/bin/python",
+    "analysis/01-air-samples/minor-2023/build_combined_tree.py"
+  ],
+  "options": {
+    "minimumMinorBreadthPct": 90,
+    "model": "GTR+G",
+    "ultrafastBootstrapReplicates": 1000,
+    "seed": 288239,
+    "threads": 1,
+    "root": "HuCSFDV1_reference"
+  },
+  "runtimeIdentity": {
+    "python": "3.12.8",
+    "biopython": "1.84",
+    "matplotlib": "3.10.1",
+    "tools": {
+      "mafft": "v7.526 (2024/Apr/26)",
+      "iqtree": "IQ-TREE version 3.0.1 for MacOS ARM 64-bit built Jul  9 2025\nDeveloped by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren\nContributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,\nOlga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt\n\n"
+    }
+  },
+  "steps": [
+    {
+      "argv": [
+        "mafft",
+        "--version"
+      ],
+      "exitStatus": 0,
+      "wallTimeSeconds": 0.04747550003230572,
+      "stderr": "v7.526 (2024/Apr/26)\n"
+    },
+    {
+      "argv": [
+        "iqtree",
+        "--version"
+      ],
+      "exitStatus": 0,
+      "wallTimeSeconds": 0.01750854100100696,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "mafft",
+        "--auto",
+        "--thread",
+        "1",
+        "docs/07-minor-air/data/combined-tree/combined.fasta"
+      ],
+      "exitStatus": 0,
+      "wallTimeSeconds": 0.8347170000197366,
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "iqtree",
+        "-s",
+        "docs/07-minor-air/data/combined-tree/combined.aln.fasta",
+        "-m",
+        "GTR+G",
+        "-B",
+        "1000",
+        "-o",
+        "HuCSFDV1_reference",
+        "--prefix",
+        "docs/07-minor-air/data/combined-tree/combined",
+        "-T",
+        "1",
+        "--seed",
+        "288239",
+        "-redo"
+      ],
+      "exitStatus": 0,
+      "wallTimeSeconds": 1.127619875012897,
+      "stderr": ""
+    }
+  ],
+  "exitStatus": 0,
+  "wallTimeSeconds": 2.1434654589975253,
+  "createdAt": "2026-11-30T00:02:10.866932+00:00",
+  "inputs": [
+    {
+      "path": "analysis/01-air-samples/minor-2023/build_combined_tree.py",
+      "sizeBytes": 5746,
+      "sha256": "82bc8646ddde7a1431d285030e8cdf8d13f8d0d98bcda28f4d2fd18d016d07ff"
+    },
+    {
+      "path": "analysis/01-air-samples/minor-2023/report.py",
+      "sizeBytes": 9581,
+      "sha256": "8d9248f3ce12800b07310c6711c46e077316738e0ba69d88d8ad1900e4d7640a"
+    },
+    {
+      "path": "docs/07-minor-air/data/sequences/consensus-and-school.fasta",
+      "sizeBytes": 116710,
+      "sha256": "29476a8d8c824b4f6523d05bef999174fa64c12069bc675e34e1ca128b7999bb"
+    },
+    {
+      "path": "docs/07-minor-air/data/runs.tsv",
+      "sizeBytes": 2956,
+      "sha256": "1cb0c201e2654eeb1fc7d5bad55a60e12de69f3bb22f011c65169a1683087a87"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined-tree.png",
+      "sizeBytes": 142752,
+      "sha256": "22b480264ffa9268b566425a61270aacc9ec7242ba7f9e72addc37fb12327b1b"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined-tree.svg",
+      "sizeBytes": 19198,
+      "sha256": "b26e8f21699e3f5e9b0a6371d861b3cdf68e9cd500f3dd8b3c4f3a6d0f86f593"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.aln.fasta",
+      "sizeBytes": 67308,
+      "sha256": "f2275b77c8cd822b76232638b507e98ed6ba319f5c18a4a873bb134fdcab8391"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.bionj",
+      "sizeBytes": 728,
+      "sha256": "38417c282b0da86e45a1b20caff68e81113a1ba9d4f488083871ae5bc159310a"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.ckp.gz",
+      "sizeBytes": 25116,
+      "sha256": "4b9b80bed436cca9e81771066c92fea78f6aca9fc967d40afe029bdb2dd2fdbc"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.contree",
+      "sizeBytes": 733,
+      "sha256": "3a78ae7f465f9a6ce14fee392a4a844b2ddf6c8b6421fad8f18671c274fb7388"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.fasta",
+      "sizeBytes": 66161,
+      "sha256": "f3c01ec86fcd86ad5577dc43545af571ae554e47be6e4c1e2278f08046e732aa"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.iqtree",
+      "sizeBytes": 9071,
+      "sha256": "6840fee9b1e0fc9459e3f025dde8c4b11f8edfbf9f4e9240472183c151378183"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.log",
+      "sizeBytes": 13394,
+      "sha256": "2824a28286da11798de90cea7e1979a676c110f5851ff727a8868dd0cde990ef"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.mldist",
+      "sizeBytes": 2551,
+      "sha256": "e46c4234da698180ff32af2905a04c28a441693a5ce54101de99f3a2b560372d"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.splits.nex",
+      "sizeBytes": 1653,
+      "sha256": "4a043dce521dd01456f9ca8d72e837ade82bcc11d826e439d407d369be238685"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/combined.treefile",
+      "sizeBytes": 733,
+      "sha256": "20c57b78ffe14d3ef88468fc76d96fc9932638f825ebdefda871b3c2ae0942f5"
+    },
+    {
+      "path": "docs/07-minor-air/data/combined-tree/mafft.progress.log",
+      "sizeBytes": 113220,
+      "sha256": "a1c689be983001438e81380bd278a70094108b4fd40c1b1cb8c0155562e98d45"
+    }
+  ]
+}
