@@ -1,0 +1,138 @@
+{
+  "container": {
+    "bracken_package": "3.1--h9948957_0",
+    "bracken_reported_version": "3.0.1",
+    "kraken2_version": "2.1.5",
+    "ca_bundle_sha256": "796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe",
+    "path": "/home/dhoconno/.cache/32783/kraken2-2.1.5_bracken-3.1_sratoolkit-3.4.1-ca1.sif",
+    "sha256": "577463de2bd1dc1567f99939ccf4687a337c05c838d37c8eec47fccf81648939",
+    "sra_toolkit_version": "3.4.1"
+  },
+  "database": {
+    "lock_path": "provenance/core-nt-20251015-database-lock.json",
+    "lock_sha256": "04d07434741c06bece5666f149a61995e8efb5ef98f5891bb0e4e0fe023f3654",
+    "source_path": "/staging/groups/oconnor_group/32740/ref/k2/core-nt-20251015/index",
+    "strategy": "copy-required-files-once-to-execute-scratch"
+  },
+  "parameters": {
+    "bracken_rank": "S",
+    "bracken_read_length": 75,
+    "bracken_threshold": 1,
+    "kraken_confidence": 0.2,
+    "kraken_minimum_hit_groups": 2
+  },
+  "resources": {
+    "allowed_execute_duration_seconds": 86400,
+    "cpus": 8,
+    "disk_kib": 524288000,
+    "memory_mb": 491520,
+    "retries": 0
+  },
+  "run": {
+    "accession": "ERR13760299",
+    "base_count": 901768348,
+    "biosample": "SAMEA116120802",
+    "original_reads": 11865373,
+    "reported_fastq_bytes": 382308141,
+    "study_accession": "PRJEB76548"
+  },
+  "failed_execution": {
+    "cluster_id": 593614,
+    "execute_host": "slot2_7@oconnor2002.chtc.wisc.edu",
+    "first_submitted_at": "2026-10-25T09:09:18-05:00",
+    "incident": {
+      "hold_at": "2026-10-25T09:27:52-05:00",
+      "hold_code": 13,
+      "hold_reason": "staging container transfer aborted due to lack of progress during a Ceph read outage",
+      "starts_before_hold": 0
+    },
+    "manual_release_at": "2026-10-25T09:28:47-05:00",
+    "worker_started_at": "2026-10-25T09:29:04-05:00",
+    "worker_exit_at": "2026-10-25T10:43:58-05:00",
+    "worker_exit_code": 3,
+    "worker_failure": "SRA Toolkit TLS certificate validation failed while resolving locate.ncbi.nlm.nih.gov before SRA download",
+    "worker_peak_disk_kib": 350000000,
+    "worker_peak_memory_mb": 74,
+    "worker_removed_after_diagnosis": true
+  },
+  "second_execution": {
+    "cluster_id": 594033,
+    "container_transfer": "HTCondor Cedar transfer from home; the 340 GB database remains a read-only staging input copied to execute scratch",
+    "execute_host": "slot2_1@oconnor2003.chtc.wisc.edu",
+    "submitted_at": "2026-10-25T11:24:38-05:00",
+    "worker_started_at": "2026-10-25T11:25:22-05:00",
+    "worker_exit_at": "2026-10-25T12:46:58-05:00",
+    "worker_exit_code": 1,
+    "kraken_counts": {
+      "classified": 10399663,
+      "input": 11865373,
+      "unclassified": 1465710
+    },
+    "worker_failure": "post-classification checksum inventory used GNU find -printf, which is unavailable in the BusyBox container",
+    "worker_removed_after_diagnosis": true
+  },
+  "third_execution": {
+    "cluster_id": 594060,
+    "submitted_at": "2026-10-25T13:10:06-05:00",
+    "worker_started_at": "2026-10-25T13:10:24-05:00",
+    "worker_exit_at": "2026-10-25T14:34:27-05:00",
+    "worker_exit_code": 1,
+    "kraken_counts": {
+      "classified": 10399663,
+      "input": 11865373,
+      "unclassified": 1465710
+    },
+    "worker_failure": "archive validator import failed because config.py was absent from the explicit HTCondor transfer manifest",
+    "worker_removed_after_diagnosis": true
+  },
+  "fourth_execution": {
+    "cluster_id": 594272,
+    "removed_at": "2026-10-25T15:26:20-05:00",
+    "removal_reason": "replaced by the user-requested small viral database end-to-end gate before another core-nt attempt",
+    "submitted_at": "2026-10-25T15:25:44-05:00",
+    "state": "removed_during_database_copy"
+  },
+  "fifth_execution": {
+    "cluster_id": 594290,
+    "submitted_at": "2026-10-25T15:44:59-05:00",
+    "validation_gate": {
+      "cluster_id": 594274,
+      "database_id": "viral-20260626",
+      "state": "complete"
+    },
+    "worker": "database-parameterized worker validated by viral gate",
+    "worker_exit_at": "2026-10-25T17:08:45-05:00",
+    "worker_exit_code": 6,
+    "worker_failure": "Kraken2 2.1.3 completed read classification and then aborted with free(): invalid size before Bracken and publication",
+    "worker_removed_after_diagnosis": true
+  },
+  "sixth_execution": {
+    "cluster_id": 594654,
+    "container_sha256": "577463de2bd1dc1567f99939ccf4687a337c05c838d37c8eec47fccf81648939",
+    "kraken2_version": "2.1.5",
+    "results_root": "/staging/groups/oconnor_group/32783/kraken-core-nt/smoke/kraken-2.1.5-577463de-results",
+    "submitted_at": "2026-10-25T19:50:05-05:00",
+    "worker_started_at": "2026-10-25T19:50:17-05:00",
+    "execute_host": "slot2_1@oconnor2001.chtc.wisc.edu",
+    "state": "validated_complete",
+    "completed_at": "2026-10-25T21:10:19-05:00",
+    "exit_code": 0,
+    "remote_wall_seconds": 4804,
+    "observed_memory_mb": 157620,
+    "observed_disk_kib": 336160223,
+    "classified_reads": 10399663,
+    "unclassified_reads": 1465710,
+    "independent_validation": {
+      "cluster_id": 594759,
+      "exit_code": 0,
+      "remote_wall_seconds": 18
+    },
+    "validation_gate": {
+      "analysis_cluster_id": 594636,
+      "independent_validation_cluster_id": 594651,
+      "database_id": "viral-20260626",
+      "state": "validated_complete"
+    }
+  },
+  "state": "validated_complete"
+}

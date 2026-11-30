@@ -1,0 +1,2 @@
+# Preserve the exact ENA TSV response, including tabs for empty final fields.
+*-runs.tsv whitespace=-blank-at-eol

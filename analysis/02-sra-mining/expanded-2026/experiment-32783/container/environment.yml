@@ -1,0 +1,13 @@
+name: densovirus-sra-32783
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12.15
+  - sra-tools=3.4.1
+  - minimap2=2.31
+  - samtools=1.24
+  - pigz=2.8
+  - gzip=1.14
+  - bzip2=1.0.8
+  - zstd=1.5.7

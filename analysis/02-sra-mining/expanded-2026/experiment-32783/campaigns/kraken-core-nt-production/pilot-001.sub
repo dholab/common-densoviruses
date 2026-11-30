@@ -1,0 +1,39 @@
+universe = container
+container_image = /home/dhoconno/.cache/32783/kraken2-2.1.5_bracken-3.1_sratoolkit-3.4.1-ca1.sif
+executable = worker/run_kraken_core_nt_shard.sh
+arguments = --shard-id $(shard_id) --run-manifest $(shard_manifest) --run-manifest-sha256 $(shard_manifest_sha256) --method-file campaigns/kraken-core-nt-production/method.json --db-source /staging/groups/oconnor_group/32740/ref/k2/core-nt-20251015/index --database-lock-manifest provenance/core-nt-20251015-database-lock.json --results-root /staging/groups/oconnor_group/32783/kraken-core-nt/production/kraken-2.1.5-577463de/results --ledger-root /staging/groups/oconnor_group/32783/kraken-core-nt/production/kraken-2.1.5-577463de/ledgers --partial-root /staging/groups/oconnor_group/32783/kraken-core-nt/production/kraken-2.1.5-577463de/partials --cpus 8 --stop-starting-after-seconds 79200 --tool-root .
+
+transfer_input_files = worker/run_kraken_core_nt_shard.sh,worker/run_kraken_core_nt_run.sh,worker/run_kraken_core_nt_smoke.sh,scripts/validate_kraken_core_nt_archive.py,scripts/update_kraken_core_nt_ledger.py,src/densovirus_sra/__init__.py,src/densovirus_sra/config.py,src/densovirus_sra/kraken_core_nt_archive.py,src/densovirus_sra/kraken_core_nt_method.py,src/densovirus_sra/kraken_core_nt_ledger.py,provenance/core-nt-20251015-database-lock.json,campaigns/kraken-core-nt-production/method.json,$(shard_manifest)
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files = ""
+transfer_executable = True
+preserve_relative_paths = True
+
++AccountingGroup = "Pathology_OConnor"
++ProjectName = "OConnor_32783"
++Experiment = "32783"
++Analysis = "kraken-core-nt-production"
+requirements = (Target.HasCHTCStaging == True) && (Arch == "X86_64")
+
+request_cpus = 8
+request_memory = 491520MB
+request_disk = 524288000KB
++ExpectedInputBytes = $(total_reported_fastq_bytes)
++ShardRunCount = $(run_count)
++ShardTotalBases = $(total_bases)
++ShardMaximumBases = $(maximum_base_count)
++ShardMaximumReportedFastqBytes = $(maximum_reported_fastq_bytes)
++ShardMaximumDiskKiB = $(maximum_disk_kib)
+allowed_execute_duration = 86400
+max_materialize = 1
+max_idle = 1
+max_retries = 0
+periodic_release = False
+on_exit_hold = (ExitBySignal =?= True) || (ExitCode =!= 0)
+
+log = logs/$(shard_id).$(Cluster).$(Process).log
+output = logs/$(shard_id).$(Cluster).$(Process).out
+error = logs/$(shard_id).$(Cluster).$(Process).err
+
+queue shard_id,shard_manifest,shard_manifest_sha256,run_count,total_bases,total_reported_fastq_bytes,maximum_base_count,maximum_reported_fastq_bytes,maximum_disk_kib from /home/dhoconno/dho_experiments/experiments/2026/32783/campaigns/kraken-core-nt-production/pilot-001.condor

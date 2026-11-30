@@ -1,0 +1,20 @@
+universe = container
+container_image = /home/dhoconno/.cache/32783/kraken2-2.1.5_bracken-3.1_sratoolkit-3.4.1-ca1.sif
+executable = worker/probe_kraken_staging.sh
+arguments = /staging/groups/oconnor_group/32783/kraken-core-nt/production/kraken-2.1.5-577463de
++AccountingGroup = "Pathology_OConnor"
++ProjectName = "OConnor_32783"
++Experiment = "32783"
++Analysis = "kraken-core-nt-production-staging-probe"
+request_cpus = 1
+request_memory = 256MB
+request_disk = 1048576KB
+should_transfer_files = YES
+when_to_transfer_output = ON_EXIT
+transfer_output_files = ""
+on_exit_hold = (ExitBySignal =?= True) || (ExitCode =!= 0)
+periodic_release = False
+output = campaigns/kraken-core-nt-production/logs/probe-staging.$(Cluster).$(Process).out
+error = campaigns/kraken-core-nt-production/logs/probe-staging.$(Cluster).$(Process).err
+log = campaigns/kraken-core-nt-production/logs/probe-staging.$(Cluster).$(Process).log
+queue 1

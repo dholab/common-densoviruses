@@ -1,0 +1,3 @@
+Run,ReleaseDate,LoadDate,spots,bases,avgLength,size_MB,Experiment,LibraryName,LibraryStrategy,LibrarySelection,LibrarySource,LibraryLayout,Platform,Model,SRAStudy,BioProject,Sample,BioSample,ScientificName,SampleName,CenterName,Submission
+SRR000001,2024-01-02,2024-01-03,1000,300000,300,1.5,SRX1,library one,WGS,RANDOM,GENOMIC,PAIRED,ILLUMINA,Illumina NovaSeq 6000,SRP1,PRJNA1,SRS1,SAMN1,Homo sapiens,sample one,Example Center,SRA123
+SRR000002,2024-02-02,2024-02-03,500,2500000,5000,3.25,SRX2,library two,WGS,RANDOM,GENOMIC,SINGLE,OXFORD_NANOPORE,MinION,SRP2,PRJNA2,SRS2,SAMN2,human metagenome,sample two,Other Center,SRA456

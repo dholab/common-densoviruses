@@ -1,0 +1,32 @@
+{
+  "database": "viral-20260626",
+  "files": {
+    "database75mers.kmer_distrib": {
+      "bytes": 819076,
+      "sha256": "380fc77650c395fa9de2d8dc14e6d9630123fa1447aa9e0bb55e754bac6d7613"
+    },
+    "hash.k2d": {
+      "bytes": 648733288,
+      "sha256": "1bd239b207e1d0f679f910cf323c9b6894fdb85c80f0358fa144aca25a7bdfa7"
+    },
+    "opts.k2d": {
+      "bytes": 64,
+      "sha256": "b7ecfc6e365325b71a3514049bc80faeaf2549463ab93ff07cdbc112bd5a8c75"
+    },
+    "taxo.k2d": {
+      "bytes": 2470742,
+      "sha256": "681162e42813064ebe74d55950cf53da33157d28db3ef4e4ad378af007384d24"
+    }
+  },
+  "schema": "kraken-database-lock-v1",
+  "source": {
+    "archive_bytes": 572487594,
+    "archive_md5": "2eecc5fe6eef12cb23b524996bfb7d08",
+    "archive_name": "k2_viral_20260626.tar.gz",
+    "archive_sha256": "202ec0ee8e7ea9d83edf02e77d400ec1ddc70157e0fad45988ed442a2af1c3f7",
+    "archive_url": "https://genome-idx.s3.amazonaws.com/kraken/k2_viral_20260626.tar.gz",
+    "database_path": "/staging/groups/oconnor_group/32783/kraken/databases/viral-20260626/index",
+    "publisher_md5_url": "https://genome-idx.s3.amazonaws.com/kraken/viral_20260626/viral.md5",
+    "retrieved_at": "2026-10-25T20:31:42.378751+00:00"
+  }
+}

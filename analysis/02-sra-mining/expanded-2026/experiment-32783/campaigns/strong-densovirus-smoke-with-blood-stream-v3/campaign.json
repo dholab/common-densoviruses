@@ -1,0 +1,49 @@
+{
+  "asset_root": "/staging/groups/oconnor_group/32783/strong-densovirus-follow-up/assets",
+  "campaign": "smoke",
+  "max_materialize": 25,
+  "method_version": "strong-densovirus-stream-support-v3",
+  "payload_sha256": {
+    "launch.sh": "4d0159e6c1405fa6a40e891585eecc4039c24b7647bdf827bbae0bb2e7bcb42b",
+    "payload/manifest.tsv": "65d7a54ce9b185391e5458ca372e21946b729b9ba2b0ac0814359819bc92c006",
+    "payload/payload.sha256": "203b86f3434fa4be328e53f5db355a435caf485465d83c084ee8f07a2f5e4bc4",
+    "payload/reference-lock.json": "9c4278a2e57d53b2abe45e60618d04f7ecae01130f71baf83c53fc43a789bc0f",
+    "payload/strong_signal_archive.py": "b3d4285f0fe4c22e27a7700a31fe8abb0f806ec4a5e5dac33d708f24d3e859e8",
+    "queue.tsv": "5f211e0d7e958312319f05ab0db4bbde771de1d9d35c3ccadf39e3631f988b8b",
+    "resource-estimates.tsv": "b4d78863034783d3bc020c20f9989937e7297285f3d45556e984b7b24ad86dd2"
+  },
+  "production_gate": "All ten smoke transactions, including supplemental SRR23442248 whole blood, must validate with acceptable method/resource evidence before production submission.",
+  "recovery": null,
+  "resource_policy": {
+    "acquisition_peak": "expected_bytes+ceil(2.5*estimated_fastq_bytes)",
+    "analysis_peak": "4*estimated_fastq_bytes for FASTQ, one full SAM and BAM/sort/candidate/assembler intermediates",
+    "fastq_estimate": "max(7*expected_bytes, 2*bases+512*read_count)",
+    "fixed_overhead_gib": 10,
+    "header_allowance": "256 bytes per record, allowing two records per reported read/spot regardless of declared layout",
+    "headroom_percent": 25,
+    "limits": "Planning estimate, not a mathematical bound on arbitrary headers/secondary alignments; no silent maximum clamp; monitor actual usage.",
+    "minimum_gib": 40,
+    "request": "max(source disk, 40 GiB, ceil(1.25*max(acquisition_peak,analysis_peak))+10 GiB)",
+    "sizing_source": "https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump",
+    "validation_state": "After raw scratch reclamation, execute-local names/representatives/exact-median SQLite; 8 MiB page cache; temporary sorts on disk.",
+    "version": "full-read-scratch-v2"
+  },
+  "result_root": "/staging/groups/oconnor_group/32783/strong-densovirus-follow-up/runs",
+  "run_count": 10,
+  "runs": [
+    "ERR16024393",
+    "SRR10917245",
+    "SRR12179528",
+    "SRR1754483",
+    "SRR1754708",
+    "SRR22753756",
+    "SRR23442248",
+    "SRR25288724",
+    "SRR28572122",
+    "SRR30615066"
+  ],
+  "schema": "strong-densovirus-campaign-v3",
+  "source_manifest": "manifests/strong-densovirus-sentinel.tsv",
+  "source_manifest_sha256": "a0cea63c0d9bdda00896e5c4ae55821d9d84d98d6c6592b141d710035913e222",
+  "validator_version": "strong-densovirus-bounded-validation-v2"
+}

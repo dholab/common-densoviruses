@@ -1,0 +1,18 @@
+{
+  "input_bytes": 1301141,
+  "input_path": "inputs/densovirus.sam.gz",
+  "input_sha256": "359083f7584c70fb3f1acf423d98c9c6f8d35ebcb746a787fcfcf18842cc2982",
+  "min_aligned_bases": 200,
+  "min_mapq": 20,
+  "record_count": 7111,
+  "reference_count": 5,
+  "reference_counts": {
+    "densovirus.MN687954.1": 1671,
+    "densovirus.MN968058.1": 60,
+    "densovirus.NC_076998.1": 1760,
+    "densovirus.OQ835745.1": 1987,
+    "densovirus.PQ335166.1": 1633
+  },
+  "selected_run_count": 1151,
+  "unique_run_count": 4889
+}

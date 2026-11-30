@@ -1,0 +1,10 @@
+{
+  "bytes": 11,
+  "endpoint": "count",
+  "path": "inputs/strong-densovirus-metadata/PRJNA1190437-count.tsv",
+  "requested_at_utc": "2026-11-03T03:51:27.151969+00:00",
+  "scope": "PRJNA1190437",
+  "sha256": "7f6bb65cc9a58976576e5a11cb97e492d55ba298bc757c9695d782b3d2f0c535",
+  "source": "ENA Portal API",
+  "url": "https://www.ebi.ac.uk/ena/portal/api/count?result=read_run&query=study_accession%3D%22PRJNA1190437%22&format=tsv"
+}

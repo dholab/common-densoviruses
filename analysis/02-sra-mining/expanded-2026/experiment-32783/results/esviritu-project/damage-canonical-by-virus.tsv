@@ -1,0 +1,91 @@
+accession	name	runs_with_opportunity	terminal_changes	terminal_opportunities	background_changes_positions_2_5	background_opportunities_positions_2_5	terminal_rate	background_rate_positions_2_5	terminal_to_background_enrichment	fisher_greater_p
+AB331651.1	Bos taurus papillomavirus 10	1	0	0	0	1	NA	0	NA	1
+AB493828.1	Hepatitis B virus	1	0	0	0	1	NA	0	NA	1
+AF297620.1	Hepatitis B virus	2	0	3	1	15	0	0.0666666666667	0	1
+AY161140.1	Hepatitis B virus	3	1	3	0	3	0.333333333333	0	inf	0.5
+BK066647.1	Papillomavirus homo7424	1	0	0	0	1	NA	0	NA	1
+DQ399006.1	Hepatitis B virus	2	0	0	0	2	NA	0	NA	1
+EF422221.1	Human papillomavirus 107	1	0	1	0	0	0	NA	NA	1
+FJ904434.1	Hepatitis B virus	2	1	2	1	11	0.5	0.0909090909091	5.5	0.294871794872
+FM955841.1	Human papillomavirus 105	1	0	0	0	2	NA	0	NA	1
+FR848326.1	Torque teno virus	1	0	1	0	5	0	0	NA	1
+GQ922004.1	Hepatitis B virus	1	0	1	0	0	0	NA	NA	1
+JN664921.1	Hepatitis B virus	2	1	4	0	13	0.25	0	inf	0.235294117647
+KC774461.1	Hepatitis B virus	1	0	0	0	2	NA	0	NA	1
+KF779353.1	Hepatitis B virus	2	0	0	0	12	NA	0	NA	1
+KJ533385.1	Hepatitis B virus	1	0	0	0	2	NA	0	NA	1
+KJ533386.1	Hepatitis B virus	1	0	0	0	1	NA	0	NA	1
+LC150335.1	Hepatitis B virus	1	0	1	0	3	0	0	NA	1
+LC778005.1	hepatitis B virus genotype A [tax adj: Hepatitis B virus]	1	0	1	0	2	0	0	NA	1
+LT992441.1	Hepatitis B virus	1	1	2	0	4	0.5	0	inf	0.333333333333
+LT992444.1	Hepatitis B virus	3	0	5	0	17	0	0	NA	1
+MF094130.1	High Island virus	554	118	1312	97	4132	0.0899390243902	0.0234753146176	3.83121699774	4.00963397672e-23
+MF925366.1	Hepatitis B virus	1	0	0	0	2	NA	0	NA	1
+MH229781.1	Piscine orthoreovirus 3	2	0	1	0	3	0	0	NA	1
+MH464831.1	Hepatitis B virus	2	0	0	0	6	NA	0	NA	1
+MH939383.1	Plant associated genomovirus 9	1	0	3	0	7	0	0	NA	1
+MH939401.1	Plant associated genomovirus 9	1	0	0	0	2	NA	0	NA	1
+MH939432.1	Plant associated genomovirus 18	1	0	1	0	1	0	0	NA	1
+MN379607.1	Chicken genomovirus mg4_1210 [tax adj: Genomoviridae]	1	0	1	0	4	0	0	NA	1
+MN683707.1	Hepatitis B virus	1	0	2	0	2	0	0	NA	1
+MN727300.2	avian paramyxovirus 1	227	0	0	0	240	NA	0	NA	1
+MN765171.1	Human parvovirus B19	1	0	0	0	3	NA	0	NA	1
+MN768562.1	Torque teno virus	1	1	2	0	1	0.5	0	inf	0.666666666667
+MN769098.1	Hetorquevirus hominid2	1	0	1	0	0	0	NA	NA	1
+MN769554.1	TTV-like mini virus	1	0	0	0	3	NA	0	NA	1
+MN770077.1	TTV-like mini virus	1	0	1	0	1	0	0	NA	1
+MN770091.1	TTV-like mini virus	1	0	1	0	2	0	0	NA	1
+MN770341.1	TTV-like mini virus	1	0	2	0	0	0	NA	NA	1
+MN770770.1	TTV-like mini virus	1	0	0	0	1	NA	0	NA	1
+MN770811.1	TTV-like mini virus	1	0	0	0	4	NA	0	NA	1
+MN771177.1	TTV-like mini virus	1	0	0	0	2	NA	0	NA	1
+MN771181.1	TTV-like mini virus	1	0	0	0	2	NA	0	NA	1
+MN771228.1	TTV-like mini virus	1	0	1	0	1	0	0	NA	1
+MN771431.1	TTV-like mini virus	1	0	0	0	1	NA	0	NA	1
+MN771499.1	TTV-like mini virus	1	0	1	0	0	0	NA	NA	1
+MN774952.1	Torque teno midi virus	1	0	0	0	3	NA	0	NA	1
+MT783405.1	Torque teno virus	1	0	0	0	3	NA	0	NA	1
+MT797261.1	crane CRESS-DNA virus	2	0	1	0	3	0	0	NA	1
+MT797263.1	crane CRESS-DNA virus	1	0	0	0	1	NA	0	NA	1
+MW567979.1	Hepatitis B virus	1	0	0	0	3	NA	0	NA	1
+MZ043027.1	Hepatitis B virus	2	0	1	0	5	0	0	NA	1
+MZ097627.1	Hepatitis B virus	2	0	0	0	4	NA	0	NA	1
+NC_000898.1	Human betaherpesvirus 6B	2	0	7	1	35	0	0.0285714285714	0	1
+NC_001457.1	Human papillomavirus 4	1	0	0	0	2	NA	0	NA	1
+NC_001576.1	human papillomavirus 10	1	0	0	0	5	NA	0	NA	1
+NC_001664.4	Human betaherpesvirus 6A	2	2	8	0	22	0.25	0	inf	0.064367816092
+NC_001716.2	Human betaherpesvirus 7	1	0	1	0	2	0	0	NA	1
+NC_003391.1	Camelpox virus [tax adj: Orthopoxvirus]	1	0	0	0	2	NA	0	NA	1
+NC_003977.2	Hepatitis B virus	6	0	2	0	8	0	0	NA	1
+NC_004290.1	Acheta domestica densovirus	1	0	0	0	2	NA	0	NA	1
+NC_004442.1	Canine minute virus	1	0	1	0	0	0	NA	NA	1
+NC_006273.2	Human betaherpesvirus 5	1	0	0	0	3	NA	0	NA	1
+NC_007018.1	Human parvovirus 4 G1	1	0	0	0	1	NA	0	NA	1
+NC_009333.1	Human gammaherpesvirus 8	1	0	0	0	1	NA	0	NA	1
+NC_010277.2	Merkel cell polyomavirus	1	0	0	0	1	NA	0	NA	1
+NC_014096.1	Torque teno virus 15 [tax adj: Anelloviridae]	1	1	1	0	0	1	NA	NA	1
+NC_015150.1	Human polyomavirus 9	1	0	0	0	1	NA	0	NA	1
+NC_020498.1	TTV-like mini virus	1	0	1	0	0	0	NA	NA	1
+NC_024690.1	HCBI9.212 virus	1	1	6	0	15	0.166666666667	0	inf	0.285714285714
+NC_026144.1	Sewage-associated gemycircularvirus 4	13	6	42	2	257	0.142857142857	0.00778210116732	18.3571428571	0.000124598305519
+NC_026163.1	Sewage-associated gemycircularvirus-7a [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus-7a [tax adj: Sewage derived gemycircularvirus 1] | Sewage-associated gemycircularvirus-7a [tax adj: Sewage-associated gemycircularvirus 1]	1	0	1	0	1	0	0	NA	1
+NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	64	4	207	12	876	0.0193236714976	0.013698630137	1.41062801932	0.366182954712
+NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	22	0	9	9	45	0	0.2	0	1
+NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	369	315	5983	456	23379	0.0526491726559	0.0195046836905	2.69930922702	1.60809090988e-39
+NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	8	5	26	0	76	0.192307692308	0	inf	0.000789754845833
+NC_030139.1	Sewage associated gemycircularvirus 3	1	0	1	0	3	0	0	NA	1
+NC_030447.1	Gemycircularvirus HV-GcV1	1	0	1	0	1	0	0	NA	1
+NC_031450.1	Parus major densovirus	1	0	1	0	5	0	0	NA	1
+NC_038496.1	Gemycircularvirus C1c	1	0	0	0	1	NA	0	NA	1
+NC_038524.1	Human papillomavirus 175	1	0	0	0	2	NA	0	NA	1
+NC_075336.1	Giant panda associated gemycircularvirus	1	0	8	0	34	0	0	NA	1
+NC_076998.1	Human CSF-associated densovirus	3	68	1959	40	7812	0.0347115875447	0.00512032770097	6.77917304747	1.73937124302e-22
+ON023025.1	Human parvovirus B19	2	1	4	0	5	0.25	0	inf	0.444444444444
+OR947661.1	Hepatitis B virus	5	1	4	0	15	0.25	0	inf	0.210526315789
+PP123786.1	Hepatitis B virus	1	0	0	0	2	NA	0	NA	1
+PP123820.1	Hepatitis B virus	2	0	0	0	6	NA	0	NA	1
+PP445057.1	Hepatitis B virus	1	0	0	0	1	NA	0	NA	1
+PP790594.1	Hepatitis B virus	1	0	0	0	1	NA	0	NA	1
+PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	25	1	43	0	135	0.0232558139535	0	inf	0.241573033708
+X70829.1	Human papillomavirus 65	1	0	1	0	1	0	0	NA	1
+X74466.1	human papillomavirus 12	1	0	1	0	2	0	0	NA	1

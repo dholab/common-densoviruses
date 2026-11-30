@@ -1,0 +1,34 @@
+reference_accessions = [
+  "NC_076998",
+  "PQ335166",
+  "OQ835745.1",
+  "MN968058",
+  "MN687954.1",
+]
+staging_root = "/staging/groups/oconnor_group/32783"
+max_materialize = 200
+
+[thresholds]
+min_mapq = 20
+min_aligned_bases = 200
+expected_runs = 1151
+
+[resources]
+cpus = 2
+memory_gb_tiers = [4, 8, 16]
+disk_multiplier = 12
+disk_overhead_gib = 10
+disk_min_gib = 20
+disk_max_gib = 2048
+fallback_disk_gib = 100
+fallback_memory_gb = 8
+
+[esviritu_project_resources]
+cpus = 4
+memory_gb = 24
+large_memory_gb = 24
+large_fastq_gib = 5
+min_disk_gib = 30
+fallback_disk_gib = 100
+fixed_overhead_gib = 10
+headroom_percent = 25
