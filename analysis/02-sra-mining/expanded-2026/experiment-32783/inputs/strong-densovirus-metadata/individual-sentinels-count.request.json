@@ -1,0 +1,10 @@
+{
+  "bytes": 9,
+  "endpoint": "count",
+  "path": "inputs/strong-densovirus-metadata/individual-sentinels-count.tsv",
+  "requested_at_utc": "2026-11-03T03:51:30.959902+00:00",
+  "scope": "individual-sentinels",
+  "sha256": "52c434376908c6738ca8207b7ab9edda451e28e70628f382fcbe41d0fd92992e",
+  "source": "ENA Portal API",
+  "url": "https://www.ebi.ac.uk/ena/portal/api/count?result=read_run&query=run_accession%3D%22SRR11392655%22+OR+run_accession%3D%22SRR8478958%22+OR+run_accession%3D%22SRR12819130%22+OR+run_accession%3D%22SRR12819131%22+OR+run_accession%3D%22DRR812500%22+OR+run_accession%3D%22SRR24793411%22+OR+run_accession%3D%22SRR27876286%22+OR+run_accession%3D%22SRR13494437%22+OR+run_accession%3D%22SRR28572122%22+OR+run_accession%3D%22SRR26324927%22+OR+run_accession%3D%22SRR24010792%22+OR+run_accession%3D%22ERR13366412%22+OR+run_accession%3D%22SRR30615066%22+OR+run_accession%3D%22SRR30930627%22+OR+run_accession%3D%22SRR25288724%22+OR+run_accession%3D%22SRR22334635%22+OR+run_accession%3D%22SRR22334884%22+OR+run_accession%3D%22SRR22334885%22+OR+run_accession%3D%22SRR22334886%22+OR+run_accession%3D%22SRR31728490%22+OR+run_accession%3D%22SRR29471118%22&format=tsv"
+}

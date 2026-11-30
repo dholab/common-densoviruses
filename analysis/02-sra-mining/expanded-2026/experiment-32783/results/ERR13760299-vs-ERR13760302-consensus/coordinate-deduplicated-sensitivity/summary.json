@@ -1,0 +1,14 @@
+{
+  "callable_positions": 2042,
+  "consensus_difference_positions": 1,
+  "filters": {
+    "minimum_base_quality": 30,
+    "minimum_consensus_fraction": 0.8,
+    "minimum_depth_per_sample": 3,
+    "minimum_mapq": 20
+  },
+  "identical_consensus_positions": 2041,
+  "sample_a": "ERR13760299-coordinate-deduplicated",
+  "sample_b": "ERR13760302-coordinate-deduplicated",
+  "shared_covered_positions": 3684
+}

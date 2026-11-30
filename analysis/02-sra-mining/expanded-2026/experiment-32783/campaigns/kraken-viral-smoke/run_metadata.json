@@ -1,0 +1,62 @@
+{
+  "container": {
+    "bracken_package": "3.1--h9948957_0",
+    "bracken_reported_version": "3.0.1",
+    "kraken2_version": "2.1.3",
+    "path": "/home/dhoconno/.cache/32783/kraken2-2.1.3_bracken-3.1_sratoolkit-3.4.1-ca1.sif",
+    "sha256": "57d6ff46c7ee1bd4c4d06ca20deafdee77d0531f5c5035d0c2ed10b147be93ba",
+    "sra_toolkit_version": "3.4.1"
+  },
+  "database": {
+    "archive_bytes": 572487594,
+    "archive_md5": "2eecc5fe6eef12cb23b524996bfb7d08",
+    "archive_sha256": "202ec0ee8e7ea9d83edf02e77d400ec1ddc70157e0fad45988ed442a2af1c3f7",
+    "database_id": "viral-20260626",
+    "index_bytes_required_by_worker": 652023170,
+    "lock_path": "provenance/viral-20260626-database-lock.json",
+    "lock_sha256": "f2a959d0536d5a92246b5b6650178d3bff3ada13312dede9e31c241851947157",
+    "source_path": "/staging/groups/oconnor_group/32783/kraken/databases/viral-20260626/index"
+  },
+  "execution": {
+    "cluster_id": 594274,
+    "completed_at": "2026-10-25T15:43:27-05:00",
+    "execute_host": "slot2_5@oconnor2000.chtc.wisc.edu",
+    "exit_code": 0,
+    "remote_wall_seconds": 357,
+    "submitted_at": "2026-10-25T15:37:24-05:00",
+    "worker_started_at": "2026-10-25T15:37:30-05:00"
+  },
+  "output": {
+    "archive": "ERR13760299.viral-20260626.kraken-package-v1.b470fb11f53c.tar.gz",
+    "archive_bytes": 45731315,
+    "archive_sha256": "a034ee23b85e52d6bd00c68d9d5125eda88c926654087f70c7c08cb5308b1f51",
+    "classified_reads": 323423,
+    "densovirus_reads": 69385,
+    "outcome": "classified_with_bracken",
+    "unclassified_reads": 11541950
+  },
+  "parameters": {
+    "bracken_rank": "S",
+    "bracken_read_length": 75,
+    "bracken_threshold": 1,
+    "kraken_confidence": 0.2,
+    "kraken_minimum_hit_groups": 2
+  },
+  "resources": {
+    "allowed_execute_duration_seconds": 14400,
+    "cpus": 4,
+    "disk_kib": 20971520,
+    "memory_mb": 8192,
+    "kraken_maximum_rss_kib": 3397040,
+    "observed_disk_kib": 7500000,
+    "retries": 0
+  },
+  "run": {
+    "accession": "ERR13760299",
+    "base_count": 901768348,
+    "biosample": "SAMEA116120802",
+    "original_reads": 11865373,
+    "study_accession": "PRJEB76548"
+  },
+  "state": "complete"
+}

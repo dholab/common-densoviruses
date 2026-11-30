@@ -1,0 +1,37 @@
+{
+  "asset_root": "/staging/groups/oconnor_group/32783/strong-densovirus-follow-up/assets",
+  "campaign": "smoke",
+  "max_materialize": 25,
+  "method_version": "strong-densovirus-stream-support-v2",
+  "payload_sha256": {
+    "launch.sh": "4d0159e6c1405fa6a40e891585eecc4039c24b7647bdf827bbae0bb2e7bcb42b",
+    "payload/manifest.tsv": "c1c6c005e46b98842d7b8075d3aed64e292a6950d6a9c7b204340bf30510ef38",
+    "payload/payload.sha256": "8b887a564499da799adf80108f7f5404026bd28fab920daa20a80826144f1b59",
+    "payload/reference-lock.json": "9c4278a2e57d53b2abe45e60618d04f7ecae01130f71baf83c53fc43a789bc0f",
+    "payload/strong_signal_archive.py": "863c7878c8a83202e8f2c1ad529e69be035a5f0210d00d6f2ffb72efdc3d9691",
+    "queue.tsv": "58da281c0df998623eb0e17fdd4fc4dd388a71fb0c92b0b10e42e70576525e56",
+    "resource-estimates.tsv": "11758c4b1cd1ad8ec529ca5093a7d02935f35d690a3c5e4e1a81549bb76a9b10"
+  },
+  "production_gate": "All ten smoke transactions, including supplemental SRR23442248 whole blood, must validate with acceptable method/resource evidence before production submission.",
+  "resource_policy": {
+    "acquisition_peak": "expected_bytes+ceil(2.5*estimated_fastq_bytes)",
+    "analysis_peak": "4*estimated_fastq_bytes for FASTQ, one full SAM and BAM/sort/candidate/assembler intermediates",
+    "fastq_estimate": "max(7*expected_bytes, 2*bases+512*read_count)",
+    "fixed_overhead_gib": 10,
+    "header_allowance": "256 bytes per record, allowing two records per reported read/spot regardless of declared layout",
+    "headroom_percent": 25,
+    "limits": "Planning estimate, not a mathematical bound on arbitrary headers/secondary alignments; no silent maximum clamp; monitor actual usage.",
+    "minimum_gib": 40,
+    "request": "max(source disk, 40 GiB, ceil(1.25*max(acquisition_peak,analysis_peak))+10 GiB)",
+    "sizing_source": "https://github.com/ncbi/sra-tools/wiki/08.-prefetch-and-fasterq-dump",
+    "version": "full-read-scratch-v2"
+  },
+  "result_root": "/staging/groups/oconnor_group/32783/strong-densovirus-follow-up/runs",
+  "run_count": 1,
+  "runs": [
+    "SRR22753756"
+  ],
+  "schema": "strong-densovirus-campaign-v2",
+  "source_manifest": "manifests/strong-densovirus-sentinel.tsv",
+  "source_manifest_sha256": "a0cea63c0d9bdda00896e5c4ae55821d9d84d98d6c6592b141d710035913e222"
+}

@@ -1,0 +1,25 @@
+Bootstrap: docker
+From: mambaorg/micromamba@sha256:800e7ade3ffe29c9a9ac2026163131495f8197c3852e572c5835beb4e8a33cd6
+
+%files
+    environment.yml /environment.yml
+
+%post
+    micromamba create --yes --prefix /opt/densovirus -f /environment.yml
+    micromamba clean --all --yes
+
+%environment
+    export PATH=/opt/densovirus/bin:$PATH
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+
+%test
+    minimap2 --version
+    samtools --version
+    prefetch --version
+    fasterq-dump --version
+    python --version
+
+%labels
+    Experiment 32783
+    Purpose "SRA download and densovirus mapping"
