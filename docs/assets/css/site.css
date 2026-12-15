@@ -1,0 +1,74 @@
+/* Local additions to the Lab GitHub Pages components. */
+.ds-title, .ds-prose > p, .ds-affiliations { overflow-wrap: anywhere; }
+.ds-prose :is(h2, h3, figure) { scroll-margin-top: 1.5rem; }
+.ds-authors span { display: inline-block; }
+.ds-affiliations, figcaption, .ds-footer, .ds-table { font-weight: 400; }
+.ds-affiliations li { padding-left: 1.1em; text-indent: -1.1em; }
+.ds-affiliations sup { display: inline-block; width: 1.2em; line-height: 0; text-indent: 0; margin-left: 0; }
+.ds-affiliations li:last-child { margin-top: .8rem; }
+.ds-figure > a { display: block; cursor: zoom-in; }
+.ds-figure > a > img { display: block; width: 100%; }
+
+.contents {
+  margin-top: 2.25rem;
+  color: var(--ds-primary);
+  font-size: .95rem;
+}
+.contents details { border-top: 1px solid var(--ds-hairline); }
+.contents summary { cursor: pointer; padding: .65rem 0; font-size: 1.05rem; font-weight: 400; }
+.contents summary::marker { color: var(--ds-secondary); font-size: .8em; }
+.contents ul { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+.contents a { display: inline-block; padding: .25rem 0; }
+.contents li a:not(:hover, :focus-visible) { text-decoration: none; }
+.contents > a { display: block; border-top: 1px solid var(--ds-hairline); padding-top: .85rem; }
+
+@media screen and (width > 62rem) {
+  body:not(.viewer) .ds-wrap { max-width: 70rem; }
+  .manuscript {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    gap: clamp(3rem, 6vw, 6rem);
+    align-items: start;
+  }
+  .manuscript main { grid-area: 1 / 1; }
+  .contents { grid-area: 1 / 2; position: sticky; top: 1.5rem; max-height: calc(100vh - 3rem); overflow: auto; }
+  .contents :focus-visible { outline-offset: -2px; }
+}
+@media screen and (max-width: 62rem) {
+  body:not(.viewer) .ds-wrap { max-width: 46rem; }
+  .contents { margin-top: 1rem; }
+  .contents li a { padding: .5rem 0; }
+  .contents > a { padding-block: .65rem; }
+  .ds-byline { margin-top: 1.5rem; }
+}
+
+/* Give the genome browser room for its toolbar and keep its scrolling local. */
+.viewer .ds-wrap { max-width: 100rem; }
+.viewer .ds-band-inner { padding-block: 1.75rem 2rem; }
+.viewer .ds-title { max-width: 32em; font-size: clamp(1.8rem, 3.3vw, 2.8rem); }
+.browser-frame {
+  margin-top: 1.5rem;
+  overflow-x: auto;
+  border: 1px solid var(--ds-hairline);
+}
+.browser-frame > div { min-width: 48rem; font-size: 14px; font-weight: 400; line-height: 1.5; }
+.loading-container { padding: 3rem 1rem; color: var(--ds-grey-text); }
+.run-picker { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
+.run-picker select {
+  max-width: 100%;
+  padding: .4rem;
+  font: inherit;
+  background: var(--ds-white);
+  color: var(--ds-primary);
+  border: 1px solid var(--ds-grey-text);
+}
+.error { color: var(--ds-accent-text); }
+#runs tbody tr.control { background: var(--ds-tint); }
+#runs :is(th, td):nth-last-child(-n+4) { text-align: right; }
+@media screen {
+  .viewer .ds-table-wrap { max-width: none; }
+  #runs td { white-space: nowrap; }
+}
+@media print {
+  .ds-figure > a > img { max-height: 7in; object-fit: contain; }
+}

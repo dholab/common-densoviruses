@@ -2,6 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import re
+import shutil
 import struct
 from xml.etree import ElementTree
 import zlib
@@ -11,8 +12,6 @@ from build_site import (
     build,
     collect_figures,
     make_svg_transparent,
-    render_markdown,
-    render_page,
     rewrite_repository_links,
     split_manuscript,
     stage_figure_assets,
@@ -295,6 +294,7 @@ class RepositoryContractTests(unittest.TestCase):
             "04-skin-microbiome",
             "05-cameroonian-plasma",
             "06-belgian-air",
+            "07-minor-air",
         ]
 
         figures = collect_figures(
@@ -310,12 +310,23 @@ class RepositoryContractTests(unittest.TestCase):
             sorted(asset.name for asset in published_assets.glob("*.svg")), expected_assets
         )
         committed_page = (docs / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(committed_page.count('<figure class="display" id="figure-'), 10)
+        self.assertEqual(committed_page.count('<figure class="ds-figure" id="figure-'), 10)
 
         output = build(repository_root, docs)
         rebuilt_page = output.read_text(encoding="utf-8")
         self.assertEqual(output, docs / "index.html")
-        self.assertEqual(rebuilt_page.count('<figure class="display" id="figure-'), 10)
+        self.assertEqual(committed_page, rebuilt_page)
+        for route in viewer_routes:
+            with self.subTest(route=route):
+                self.assertIn(f'href="{route}/"', rebuilt_page)
+                viewer = (docs / route / "index.html").read_text(encoding="utf-8")
+                self.assertIn('href="../"', viewer)
+                self.assertIn('class="ds-band"', viewer)
+                self.assertIn('class="ds-title"', viewer)
+                self.assertIn('class="browser-frame"', viewer)
+                for css in ("tokens", "components", "site"):
+                    self.assertIn(f'href="../assets/css/{css}.css"', viewer)
+                    self.assertIn(f'href="assets/css/{css}.css"', rebuilt_page)
 
     def test_real_manuscript_publishes_all_viewer_urls_and_valid_citations(self):
         """Committed and rebuilt manuscripts must retain every viewer and both citations."""
@@ -369,7 +380,14 @@ class PageRenderingTests(unittest.TestCase):
     def tearDown(self):
         self.temporary_directory.cleanup()
 
-    def write_complete_fixture(self, template: str) -> None:
+    def write_complete_fixture(self, template: str | None = None) -> None:
+        if template is None:
+            docs = Path(__file__).resolve().parents[1]
+            template = (docs / "template.html").read_text(encoding="utf-8")
+            shutil.copytree(docs / "assets" / "css", self.docs / "assets" / "css")
+            shutil.copy(docs / "assets" / "favicon.svg", self.docs / "assets")
+            for viewer in docs.glob("*/index.html"):
+                (self.docs / viewer.parent.name).mkdir()
         labels = [
             "Figure 1", "Figure 2A", "Figure 2B", "Figure 3", "Figure 4", "Figure 5A",
             "Figure 5B", "Figure 6", "Figure 7A", "Figure 7B",
@@ -399,7 +417,7 @@ class PageRenderingTests(unittest.TestCase):
             ])
         (self.fixture_root / "README.md").write_text("\n".join(manuscript), encoding="utf-8")
         (self.docs / "template.html").write_text(template, encoding="utf-8")
-        (self.docs / "assets").mkdir()
+        (self.docs / "assets").mkdir(exist_ok=True)
         (self.docs / "assets" / "og.png").write_bytes(b"placeholder social preview")
 
     def test_wraps_image_and_caption_as_labeled_figure(self):
@@ -409,11 +427,15 @@ class PageRenderingTests(unittest.TestCase):
             '<blockquote><p><strong>Figure 5A.</strong> Evidence caption.</p></blockquote>'
         )
 
-        wrapped = wrap_figures(body, {"docs/source.svg": "assets/figures/figure-5a.svg"})
+        wrapped = wrap_figures(
+            body, {"docs/source.svg": "assets/figures/figure-5a.svg"}, {"Figure 5A": (800, 500)}
+        )
 
-        self.assertIn('<figure class="display" id="figure-5a">', wrapped)
+        self.assertIn('<figure class="ds-figure" id="figure-5a">', wrapped)
         self.assertIn('src="assets/figures/figure-5a.svg"', wrapped)
-        self.assertIn('<span class="fig-label">Figure 5A</span>', wrapped)
+        self.assertIn('href="assets/figures/figure-5a.svg"', wrapped)
+        self.assertIn('loading="lazy" width="800" height="500"', wrapped)
+        self.assertIn('<strong>Figure 5A.</strong>', wrapped)
         self.assertNotIn("<blockquote>", wrapped)
 
     def test_rejects_image_without_a_matching_caption(self):
@@ -421,52 +443,42 @@ class PageRenderingTests(unittest.TestCase):
         body = '<p><img alt="Figure 5A" src="docs/source.svg" /></p>'
 
         with self.assertRaises(BuildError):
-            wrap_figures(body, {"docs/source.svg": "assets/figures/figure-5a.svg"})
+            wrap_figures(body, {"docs/source.svg": "assets/figures/figure-5a.svg"}, {})
 
     def test_rejects_caption_without_a_matching_image(self):
         """An orphan caption must fail rather than silently detach its evidence."""
         body = '<blockquote><p><strong>Figure 5A.</strong> Evidence caption.</p></blockquote>'
 
         with self.assertRaises(BuildError):
-            wrap_figures(body, {})
+            wrap_figures(body, {}, {})
 
     def test_builds_complete_house_style_manuscript_page(self):
         """A complete fixture must render the masthead and all ten linked figures."""
-        self.write_complete_fixture(
-            "<!doctype html><html><head><title>{{TITLE_TEXT}}</title>"
-            '<meta name="description" content="{{DESCRIPTION}}">'
-            '<meta name="theme-color" content="#F8F4E9">'
-            '<link rel="canonical" href="{{CANONICAL_URL}}"></head><body>'
-            '<header class="masthead"><h1>{{TITLE_HTML}}</h1>{{AUTHORS}}{{AFFILIATIONS}}'
-            '<p class="standfirst">{{STANDFIRST}}</p></header><main>{{BODY}}</main>'
-            '<footer class="colophon">{{REPOSITORY_URL}}</footer></body></html>',
-        )
+        self.write_complete_fixture()
 
         output = build(self.fixture_root, self.docs)
         page = output.read_text(encoding="utf-8")
 
         self.assertEqual(output, self.docs / "index.html")
         self.assertIn("Fixture manuscript", page)
-        self.assertIn('class="masthead"', page)
-        self.assertIn("<h2>Introduction</h2>", page)
-        self.assertIn("This web version is the preferred way to read this evolving manuscript", page)
-        self.assertIn('class="colophon"', page)
-        self.assertIn('name="theme-color" content="#F8F4E9"', page)
+        self.assertIn('class="ds-band"', page)
+        self.assertIn('<h2 id="introduction">Introduction</h2>', page)
+        self.assertIn('<a href="#introduction">Introduction</a>', page)
+        self.assertIn('class="ds-byline"', page)
+        self.assertIn('class="ds-footer"', page)
+        self.assertIn('name="theme-color" content="#123360"', page)
         self.assertIn(
             'name="description" content="An evolving manuscript on densoviruses in the human &amp; mammalian virospheres."',
             page,
         )
         self.assertIn('rel="canonical" href="https://dholab.github.io/common-densoviruses/"', page)
-        self.assertEqual(page.count('<figure class="display" id="figure-'), 10)
+        self.assertEqual(page.count('<figure class="ds-figure" id="figure-'), 10)
         self.assertNotRegex(page, r"{{[^}]+}}")
         self.assertEqual((self.docs / "assets" / "og.png").read_bytes(), b"placeholder social preview")
 
     def test_social_metadata_is_complete(self):
         """Shared manuscript links must expose the canonical card metadata and image."""
-        template = (Path(__file__).resolve().parents[1] / "template.html").read_text(
-            encoding="utf-8"
-        )
-        self.write_complete_fixture(template)
+        self.write_complete_fixture()
 
         page = build(self.fixture_root, self.docs).read_text(encoding="utf-8")
         image_url = "https://dholab.github.io/common-densoviruses/assets/og.png"
@@ -491,23 +503,19 @@ class PageRenderingTests(unittest.TestCase):
 
     def test_build_rejects_missing_social_preview(self):
         """The required social card must exist before publication begins."""
-        template = (Path(__file__).resolve().parents[1] / "template.html").read_text(
-            encoding="utf-8"
-        )
-        self.write_complete_fixture(template)
+        self.write_complete_fixture()
         (self.docs / "assets" / "og.png").unlink()
 
         with self.assertRaisesRegex(BuildError, "social preview"):
             build(self.fixture_root, self.docs)
 
-    def test_text_accent_meets_wcag_aa_contrast(self):
-        """Link and figure-label text must reach 4.5:1 against the cream canvas."""
-        template = (Path(__file__).resolve().parents[1] / "template.html").read_text(
-            encoding="utf-8"
-        )
+    def test_lab_text_meets_wcag_aa_contrast(self):
+        """Check the default lab palette on white and on the title band."""
+        css = Path(__file__).resolve().parents[1] / "assets" / "css"
+        tokens = (css / "tokens.css").read_text(encoding="utf-8")
 
         def css_hex(variable: str) -> tuple[int, int, int]:
-            match = re.search(rf"--{variable}:\s*#([0-9A-Fa-f]{{6}})", template)
+            match = re.search(rf"--{variable}:\s*#([0-9A-Fa-f]{{6}})", tokens)
             self.assertIsNotNone(match)
             value = match.group(1)
             return tuple(int(value[index : index + 2], 16) for index in (0, 2, 4))
@@ -526,19 +534,16 @@ class PageRenderingTests(unittest.TestCase):
                 for weight, channel in zip((0.2126, 0.7152, 0.0722), channels)
             )
 
-        foreground = relative_luminance(css_hex("text-accent"))
-        background = relative_luminance(css_hex("cream"))
-        contrast = (max(foreground, background) + 0.05) / (
-            min(foreground, background) + 0.05
-        )
+        for text, surface in [
+            ("ds-primary", "ds-white"), ("ds-ink", "ds-white"),
+            ("ds-grey-text", "ds-white"), ("ds-on-band", "ds-primary"),
+        ]:
+            with self.subTest(text=text, surface=surface):
+                dark, light = sorted(relative_luminance(css_hex(key)) for key in (text, surface))
+                self.assertGreaterEqual((light + 0.05) / (dark + 0.05), 4.5)
 
-        self.assertGreaterEqual(contrast, 4.5)
-        self.assertRegex(template, r"a\s*\{[^}]*color:\s*var\(--text-accent\)")
-        self.assertRegex(template, r"\.fig-label\s*\{[^}]*color:\s*var\(--text-accent\)")
-        self.assertEqual(css_hex("accent"), (193, 106, 60))
-
-    def test_social_preview_uses_only_approved_house_palette(self):
-        """The social card must retain only the three exact house-palette colors."""
+    def test_social_preview_uses_lab_title_band(self):
+        """The social card uses a navy band, blue edge, and antialiased light type."""
         preview = Path(__file__).resolve().parents[1] / "assets" / "og.png"
         data = preview.read_bytes()
         self.assertEqual(data[:8], b"\x89PNG\r\n\x1a\n")
@@ -606,14 +611,15 @@ class PageRenderingTests(unittest.TestCase):
             colors.update(tuple(row[index : index + 3]) for index in range(0, row_bytes, 3))
             previous = row
 
-        self.assertSetEqual(colors, {(248, 244, 233), (22, 49, 57), (193, 106, 60)})
+        self.assertTrue({(18, 51, 96), (61, 155, 245), (255, 255, 255)} <= colors)
+        self.assertEqual(previous, bytes((61, 155, 245)) * width)
 
     def test_rejects_completed_page_with_missing_local_asset(self):
         """A local page asset must exist before a build replaces the published page."""
         self.write_complete_fixture(
             "<!doctype html><html><head><title>{{TITLE_TEXT}}</title></head><body>"
             '<header class="masthead"><h1>{{TITLE_HTML}}</h1>{{AUTHORS}}{{AFFILIATIONS}}'
-            '<p class="standfirst">{{STANDFIRST}}</p></header><main>{{BODY}}'
+            '</header><main>{{BODY}}'
             '<img src="assets/missing.svg"></main>'
             '<footer class="colophon">{{REPOSITORY_URL}}</footer></body></html>'
         )
@@ -626,7 +632,7 @@ class PageRenderingTests(unittest.TestCase):
         self.write_complete_fixture(
             "<!doctype html><html><head><title>{{TITLE_TEXT}}</title></head><body>"
             '<header class="masthead"><h1>{{TITLE_HTML}}</h1>{{AUTHORS}}{{AFFILIATIONS}}'
-            '<p class="standfirst">{{STANDFIRST}}</p></header><main>{{BODY}}'
+            '</header><main>{{BODY}}'
             "<img src='README.md'></main>"
             '<footer class="colophon">{{REPOSITORY_URL}}</footer></body></html>'
         )
@@ -639,7 +645,7 @@ class PageRenderingTests(unittest.TestCase):
         self.write_complete_fixture(
             "<!doctype html><html><head><title>{{TITLE_TEXT}}</title></head><body>"
             '<header class="masthead"><h1>{{TITLE_HTML}}</h1>{{AUTHORS}}{{AFFILIATIONS}}'
-            '<p class="standfirst">{{STANDFIRST}}</p></header><main>{{BODY}}'
+            '</header><main>{{BODY}}'
             "<img src='assets/figures/stale.svg'></main>"
             '<footer class="colophon">{{REPOSITORY_URL}}</footer></body></html>'
         )

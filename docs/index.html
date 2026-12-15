@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-palette="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Common densoviruses in the human and mammalian virospheres</title>
 <meta name="description" content="An evolving manuscript on densoviruses in the human &amp; mammalian virospheres.">
-<meta name="theme-color" content="#F8F4E9">
+<meta name="theme-color" content="#123360">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&amp;display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/site.css">
 <link rel="canonical" href="https://dholab.github.io/common-densoviruses/">
 <meta property="og:title" content="Common densoviruses in the human and mammalian virospheres">
 <meta property="og:description" content="An evolving manuscript on densoviruses in the human &amp; mammalian virospheres.">
@@ -16,141 +23,74 @@
 <meta name="twitter:title" content="Common densoviruses in the human and mammalian virospheres">
 <meta name="twitter:description" content="An evolving manuscript on densoviruses in the human &amp; mammalian virospheres.">
 <meta name="twitter:image" content="https://dholab.github.io/common-densoviruses/assets/og.png">
-<style>
-:root {
-  --cream: #F8F4E9;
-  --ink: #163139;
-  --accent: #C16A3C;
-  --text-accent: #A95830;
-  --accent-light: #D98E60;
-  --surface: #FFFFFF;
-  --rule: rgba(22, 49, 57, 0.14);
-  --rule-strong: rgba(22, 49, 57, 0.32);
-  --tint: rgba(22, 49, 57, 0.05);
-  --measure: 42rem;
-  --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  --sans: Arial, Helvetica, "Liberation Sans", sans-serif;
-  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-  color-scheme: light;
-}
-* { box-sizing: border-box; }
-html, body { background: var(--cream); }
-body {
-  margin: 0;
-  color: var(--ink);
-  font: 400 16px/1.62 var(--sans);
-  -webkit-text-size-adjust: 100%;
-  -webkit-font-smoothing: antialiased;
-}
-.wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1.375rem 6rem; }
-header.masthead { padding: 4rem 0 0; }
-header.masthead h1 {
-  margin: 0 0 1.5rem;
-  font: 700 clamp(2rem, 1.35rem + 2.6vw, 2.6rem)/1.18 var(--serif);
-  letter-spacing: -0.008em;
-}
-.byline { margin: 0 0 0.85rem; font: 400 15px/1.55 var(--sans); }
-.byline sup { font-size: 0.68em; }
-.affiliations { margin: 0 0 1.1rem; font: 400 12.5px/1.6 var(--sans); color: rgba(22, 49, 57, 0.78); }
-.affiliations sup { font-size: 0.75em; }
-.standfirst {
-  margin: 1.5rem 0 0;
-  padding-top: 1.35rem;
-  border-top: 1px solid var(--rule);
-  font: 400 14px/1.6 var(--sans);
-  color: rgba(22, 49, 57, 0.8);
-}
-main { margin-top: 3.25rem; }
-h2 { margin: 3.25rem 0 1.05rem; font: 700 1.45rem/1.25 var(--serif); letter-spacing: -0.005em; }
-h3 { margin: 2.5rem 0 0.85rem; font: 700 1.1rem/1.35 var(--serif); }
-h2 + h3 { margin-top: 1.75rem; }
-p { margin: 0 0 1.15rem; }
-a {
-  color: var(--text-accent);
-  text-decoration: underline;
-  text-decoration-color: rgba(193, 106, 60, 0.42);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 2px;
-}
-a:hover { text-decoration-color: var(--accent); }
-strong { font-weight: 700; }
-em { font-family: var(--serif); font-style: italic; }
-sup { font-size: 0.7em; line-height: 0; }
-code, pre { font-family: var(--mono); }
-code { background: var(--tint); padding: 0.1em 0.34em; border-radius: 3px; font-size: 0.845em; }
-pre {
-  background: var(--surface);
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  padding: 0.95rem 1.05rem;
-  overflow-x: auto;
-  font-size: 0.8rem;
-  line-height: 1.55;
-}
-pre code { background: none; padding: 0; font-size: inherit; }
-figure.display {
-  margin: 2.5rem 0;
-  padding: 1.5rem 0 1.35rem;
-  border-top: 1px solid var(--rule-strong);
-  border-bottom: 1px solid var(--rule-strong);
-}
-figure.display > img { display: block; max-width: 100%; height: auto; }
-figure.display > figcaption { margin-top: 1.1rem; font: 400 12.5px/1.55 var(--sans); color: rgba(22, 49, 57, 0.82); }
-.fig-label {
-  display: block;
-  margin-bottom: 0.3rem;
-  font: 700 11px/1.3 var(--sans);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-accent);
-}
-.table-scroll { overflow-x: auto; background: transparent; border-radius: 4px; }
-table { border-collapse: collapse; width: 100%; font: 400 13px/1.45 var(--sans); }
-th, td { padding: 0.52rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
-th { font: 700 10.5px/1.35 var(--sans); letter-spacing: 0.09em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); white-space: nowrap; }
-tbody tr:last-child td { border-bottom: none; }
-footer.colophon {
-  margin-top: 4.5rem;
-  padding-top: 1.4rem;
-  border-top: 1px solid var(--rule);
-  font: 400 12.5px/1.6 var(--sans);
-  color: rgba(22, 49, 57, 0.72);
-}
-@media (max-width: 34rem) {
-  body { font-size: 15px; }
-  header.masthead { padding-top: 2.5rem; }
-  .wrap { padding: 0 1.1rem 4rem; }
-}
-</style>
 </head>
-<body>
-<div class="wrap">
-<header class="masthead">
-  <h1>Common densoviruses in the human and mammalian virospheres</h1>
-  <div class="byline"><p>Marc C. Johnson<sup>2,3</sup>, Rayan Chikhi<sup>5</sup>, Shelby L. O'Connor<sup>1,4</sup>, David H. O'Connor<sup>1,4*</sup></p></div>
-  <div class="affiliations"><p><sup>1</sup> Department of Pathology and Laboratory Medicine, University of Wisconsin School of Medicine and Public Health, Madison, WI 53711, USA<br />
-<sup>2</sup> Department of Molecular Microbiology and Immunology, University of Missouri School of Medicine, Columbia, MO 65211, USA<br />
-<sup>3</sup> Christopher S. Bond Life Sciences Center, University of Missouri, Columbia, MO 65211, USA<br />
-<sup>4</sup> Wisconsin National Primate Research Center, University of Wisconsin-Madison, Madison, WI 53715, USA<br />
-<sup>5</sup> Institut Pasteur, Université Paris Cité, CNRS UMR3525, Paris, France<br />
-<sup>*</sup> Corresponding author: Dave O'Connor • <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#104;&#111;&#99;&#111;&#110;&#110;&#111;&#114;&#64;&#119;&#105;&#115;&#99;&#46;&#101;&#100;&#117;">&#100;&#104;&#111;&#99;&#111;&#110;&#110;&#111;&#114;&#64;&#119;&#105;&#115;&#99;&#46;&#101;&#100;&#117;</a></p></div>
-  <p class="standfirst">This web version is the preferred way to read this evolving manuscript because each figure links directly to its interactive genomic viewer, methods, scripts, and source data in the repository. <a href="https://github.com/dholab/common-densoviruses">View the repository.</a></p>
+<body id="top">
+<a class="ds-skip" href="#main">Skip to the manuscript</a>
+<header class="ds-band">
+  <div class="ds-wrap ds-band-inner">
+    <h1 class="ds-title">Common densoviruses in the human and mammalian virospheres</h1>
+  </div>
 </header>
-<main>
-<h2>Introduction</h2>
+<div class="ds-wrap">
+  <div class="manuscript">
+    <nav class="contents ds-no-print" aria-label="Manuscript and genome viewers">
+      <details open>
+        <summary>Manuscript sections</summary>
+        <div class="toc">
+<ul>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#results">Results</a></li>
+<li><a href="#discussion">Discussion</a></li>
+<li><a href="#data-availability">Data availability</a></li>
+<li><a href="#acknowledgements">Acknowledgements</a></li>
+</ul>
+</div>
+
+      </details>
+      <details open>
+        <summary>Genome viewers</summary>
+        <ul>
+          <li><a href="01-air-samples-vsp/">Dane County school air</a></li>
+          <li><a href="07-minor-air/">Community air (Minor et al.)</a></li>
+          <li><a href="01-air-samples-tgs/">Airport air</a></li>
+          <li><a href="02-sra-mining/">Sequence Read Archive</a></li>
+          <li><a href="04-skin-microbiome/">Skin microbiome</a></li>
+          <li><a href="05-cameroonian-plasma/">Cameroonian plasma</a></li>
+          <li><a href="06-belgian-air/">Belgian daycare air</a></li>
+        </ul>
+      </details>
+      <a href="https://github.com/dholab/common-densoviruses">View repository on GitHub</a>
+    </nav>
+    <script>
+      if (matchMedia('(max-width: 62rem)').matches) {
+        document.querySelectorAll('.contents details').forEach(section => section.open = false);
+      }
+    </script>
+    <main id="main">
+      <div class="ds-byline">
+        <p class="ds-authors"><span>Marc C. Johnson<sup>2,3</sup></span>, <span>Rayan Chikhi<sup>5</sup></span>, <span>Shelby L. O'Connor<sup>1,4</sup></span>, <span>David H. O'Connor<sup>1,4*</sup></span></p>
+        <ol class="ds-affiliations"><li><sup>1</sup> Department of Pathology and Laboratory Medicine, University of Wisconsin School of Medicine and Public Health, Madison, WI 53711, USA</li>
+<li><sup>2</sup> Department of Molecular Microbiology and Immunology, University of Missouri School of Medicine, Columbia, MO 65211, USA</li>
+<li><sup>3</sup> Christopher S. Bond Life Sciences Center, University of Missouri, Columbia, MO 65211, USA</li>
+<li><sup>4</sup> Wisconsin National Primate Research Center, University of Wisconsin-Madison, Madison, WI 53715, USA</li>
+<li><sup>5</sup> Institut Pasteur, Université Paris Cité, CNRS UMR3525, Paris, France</li>
+<li><sup>*</sup> Corresponding author: Dave O'Connor • <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#100;&#104;&#111;&#99;&#111;&#110;&#110;&#111;&#114;&#64;&#119;&#105;&#115;&#99;&#46;&#101;&#100;&#117;">&#100;&#104;&#111;&#99;&#111;&#110;&#110;&#111;&#114;&#64;&#119;&#105;&#115;&#99;&#46;&#101;&#100;&#117;</a></li></ol>
+      </div>
+      <article class="ds-prose">
+<h2 id="introduction">Introduction</h2>
 <p>Densoviruses (subfamily Densovirinae, family Parvoviridae) are small, non-enveloped T=1 icosahedral single-stranded DNA viruses with linear genomes typically ranging from 4 to 6 kb that terminate in hairpin structures serving as replication origins (<a href="https://doi.org/10.1099/jgv.0.001212">Cotmore et al., 2019</a>). Their genome organization follows the characteristic parvoviral pattern, with a 5′ nonstructural block encoding NS proteins including the SF3 helicase/endonuclease NS1, and a 3′ capsid block encoding VP proteins. These viruses make extensive use of alternative promoters, leaky scanning, and splicing to generate multiple gene products (<a href="https://doi.org/10.1128/JVI.01719-14">Yu and Tijssen, 2014</a>). At the genus level, densoviruses exhibit meaningful architectural variation. Iteradensoviruses employ a monosense transcription strategy and produce multiple VP size variants (<a href="https://ictv.global/report/chapter/parvoviridae/parvoviridae/iteradensovirus">ICTV Iteradensovirus Report, 2025</a>), whereas Ambidensoviruses use an ambisense arrangement with oppositely oriented NS and VP cassettes (<a href="https://ictv.global/report/chapter/parvoviridae/parvoviridae/ambidensovirus">ICTV Ambidensovirus Report, 2025</a>). ICTV taxonomy recognizes multiple densovirus genera distributed across two deep evolutionary branches within Densovirinae, underscoring their long-standing diversification in invertebrates (<a href="https://ictv.global/report/chapter/parvoviridae/parvoviridae/densovirinae">ICTV Densovirinae Report, 2023</a>; <a href="https://doi.org/10.1099/jgv.0.001212">Cotmore et al., 2019</a>).</p>
 <p>Evidence for densovirus infection of mammals remains limited, and most detections in mammalian samples are interpreted as environmental or dietary transit from infected invertebrates rather than productive replication. For instance, densovirus sequences recovered from insectivorous bat feces cluster with arthropod densoviruses (<a href="https://doi.org/10.1128/JVI.06671-11">Ge et al., 2012</a>), consistent with ingestion and passive gut transit. The most striking human-linked genome is human CSF-associated densovirus 1 (HuCSFDV1), which was detected and independently confirmed in cerebrospinal fluid from a patient with anti-NMDA-receptor encephalitis. Although highly divergent, this genome falls within iteradensovirus-like lineages (<a href="https://doi.org/10.1007/s00705-016-3002-9">Phan et al., 2016</a>). Additional human associations include metagenomic detection of densovirus-like sequences in plasma from Cameroonian blood donors participating in blood-borne virus surveillance, again without evidence of a sustained clinical syndrome or demonstrated human tropism (<a href="https://doi.org/10.3390/v15041022">Orf et al., 2023</a>). Densoviruses have also been noted as low-abundance members of the cutaneous DNA virome in longitudinal shotgun metagenomic surveys of healthy skin (<a href="https://doi.org/10.1016/j.cell.2016.04.008">Oh et al., 2016</a>). Moreover, a novel densovirus was recently identified in air samples collected from a Belgian day care facility (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12475893/">Karatas et al., 2025</a>). Together, these reports suggest that densovirus sequences can be recovered from human-associated samples, but whether they represent rare vertebrate infection, transient carriage, or contamination remains unresolved. No robust experimental system has yet demonstrated efficient densovirus replication in vertebrate cells in vitro or in vivo (<a href="https://doi.org/10.1007/s00705-016-3002-9">Phan et al., 2016</a>; <a href="https://doi.org/10.1099/jgv.0.001212">Cotmore et al., 2019</a>).</p>
 <p>The interpretation of such sporadic detections is changing rapidly as sequence-based interrogation of the Sequence Read Archive (SRA) has become practical at petabase scale. Early efforts such as Serratus used cloud-based ultra-high-throughput alignment of SRA runs to reference sets, effectively bringing targeted BLAST-like screening to millions of datasets. However, these approaches still required substantial computational resources and were optimized for family-level discovery rather than arbitrary ad hoc queries (<a href="https://doi.org/10.1038/s41586-021-04332-2">Edgar et al., 2022</a>; <a href="https://serratus.io/">Serratus Project</a>). More recent indexing approaches build searchable k-mer or graph representations of SRA content. Logan-search allows users to submit a short query sequence and receive ranked SRA accessions likely to contain matching reads within minutes (<a href="https://github.com/IndexThePlanet/LoganSearch">LoganSearch GitHub, 2025</a>; <a href="https://doi.org/10.1101/2024.07.30.605881">Chikhi et al., 2025</a>). MetaGraph similarly indexes public read sets into compressed de Bruijn graph structures that enable rapid presence/absence and abundance queries over petabases of data, with follow-up alignment providing nucleotide-level confirmation (<a href="https://doi.org/10.1038/s41592-024-02280-z">Shiryev and Agarwala, 2024</a>; <a href="https://doi.org/10.1038/s41586-025-09603-w">Karasikov et al., 2025</a>). In practical terms, these frameworks extend BLAST-like functionality to the entire SRA, transforming what was previously computationally expensive or prohibitive into web searches that can be completed in minutes (<a href="https://doi.org/10.1038/s41592-024-02280-z">Shiryev and Agarwala, 2024</a>; <a href="https://doi.org/10.1101/2024.07.30.605881">Chikhi et al., 2025</a>).</p>
 <p>Like the Belgian group and others <a href="https://pubmed.ncbi.nlm.nih.gov/40222255/">Bobrovska et al., 2025</a>, we have been developing air sampling as a metagenomic surveillance platform for human viruses. Using Thermo Fisher AerosolSense samplers deployed in built environments, we demonstrated that sequence-independent workflows coupled with deep sequencing can recover diverse respiratory and enteric viruses directly from ambient air, including influenza A/C, RSV, seasonal coronaviruses, rhinovirus, SARS-CoV-2, rotavirus, and astroviruses. These findings validated air metagenomics as a practical complement to clinical and wastewater surveillance (<a href="https://doi.org/10.1038/s41598-023-48352-6">Minor et al., 2023</a>). In parallel, air monitoring has been extended to ports of entry. Active samplers placed near customs and immigration areas of major U.S. international airports generated nucleic acids that were processed by hybrid-capture enrichment using Illumina RNA Prep with Enrichment and the Respiratory Virus Oligo Panel. This approach enabled metagenomic recovery of dozens of viral taxa and high-quality genomes for SARS-CoV-2, influenza, bocavirus, and seasonal coronaviruses from airport air samples (<a href="https://doi.org/10.1101/2025.09.22.25336185">Gratalo et al., 2025</a>). Together, these studies establish that low-biomass air samples can be rendered sequence-informative by combining high-volume aerosol capture with unbiased or capture-enriched metagenomics, and that the approach scales from local congregate settings to globally connected travel hubs.</p>
 <p>During our continued analysis of air metagenomic datasets generated through these efforts, we repeatedly observed densovirus contigs closely related to the previously described HuCSFDV1. These sequences appeared across multiple independent air samples and settings. This unexpected recurrence provided a rationale to revisit the question of densoviruses in mammals using orthogonal data streams. Specifically, it motivated three linked investigations: targeted screening of additional air samples collected through our ongoing surveillance network; systematic mining of public SRA datasets for reads related to HuCSFDV1-like sequences using petabase-scale search tools; and re-analysis of previously described human metagenomes to quantify and contextualize densovirus signals.</p>
-<h2>Results</h2>
-<h3>HuCSFDV1 is commonly found in air samples from congregate spaces</h3>
+<h2 id="results">Results</h2>
+<h3 id="hucsfdv1-is-commonly-found-in-air-samples-from-congregate-spaces">HuCSFDV1 is commonly found in air samples from congregate spaces</h3>
 <p>We collected air samples from congregate indoor spaces in K-12 schools essentially as previously described (<a href="https://www.medrxiv.org/content/10.1101/2025.10.21.25338488v1">Ellis et al., 2025</a>; <a href="https://doi.org/10.1101/2025.09.22.25336185">Gratalo et al., 2025</a>). At most sites, a (now discontinued) <a href="https://www.fishersci.com/shop/products/aerosolsense-airborne-pathogen-detection-solution/2900AA">ThermoFisher AerosolSense</a> sampler was run continuously for at least one day and usually ~3 days. One school in our program also uses an <a href="https://inbio.com/apollo/">InBio Apollo</a> for air sample collection. Particulates were eluted in phosphate-buffered saline with 0.1% Tween, and total nucleic acids were extracted from the eluate on a <a href="https://www.promega.com/products/lab-automation/automated-dna-rna-extraction-purification-maxwell/">Promega Maxwell</a> instrument. Nucleic acids were enriched for viruses using the Illumina VSP2 protocol <a href="https://support.illumina.com/downloads/viral-surveillance-panel.html">according to the manufacturer's recommendation</a>. The purpose of target enrichment is monitoring conventional human pathogens; densoviruses are not included in the VSP probes and are therefore not specifically enriched. Sequences were obtained on an Illumina NovaSeq X Plus operated by the <a href="https://biotech.wisc.edu/dna-seq/illumina/">UW-Madison Biotechnology Center</a>. Three datasets comprising <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/vsp/metadata/vsp-sample-metadata.md">102 total samples</a> were sequenced in independent VSP2 experiments.</p>
 <p>We developed a <a href="https://github.com/dholab/common-densoviruses/tree/main/workflows/read-mapping">Snakemake workflow</a> that aligns reads to the HuCSFDV1 reference <a href="https://www.ncbi.nlm.nih.gov/nuccore/NC_076998.1">NC_076998</a> using <a href="https://github.com/lh3/minimap2">minimap2 (v2.28-r1209)</a> with short-read presets. The resulting alignments are processed through <a href="https://www.htslib.org">samtools (v1.20)</a> for coordinate sorting, mate-pair fixing, and PCR duplicate removal, yielding indexed BAM files suitable for variant calling and coverage analysis.</p>
 <p>As shown in Figure 1, 76 of the 102 samples from K-12 schools had at least one read mapped to HuCSFDV1. Although some low-level matches could reflect non-specific mapping, 14 of the samples had at least 100 reads mapped to HuCSFDV1. The sample with the strongest read support for HuCSFDV1, termed <code>high-school-001-20250901-pooled</code>, was collected between 2025-09-04 and 2025-09-08. A total of 2,355 reads from this sample mapped to HuCSFDV1, and the majority consensus sequence is 99% nucleotide identical to the reference, differing by 48 nucleotide substitutions.</p>
-<figure class="display" id="figure-1">
-  <img alt="Figure 1" src="assets/figures/figure-1.svg" />
-  <figcaption><span class="fig-label">Figure 1</span> Air samples frequently have reads mapping to HuCSFDV1. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/01-air-samples-vsp/">here</a>. </figcaption>
+<figure class="ds-figure" id="figure-1">
+  <a href="assets/figures/figure-1.svg" aria-label="Open Figure 1 at full size"><img alt="Figure 1" src="assets/figures/figure-1.svg" loading="lazy" width="1566" height="5113"></a>
+  <figcaption><strong>Figure 1.</strong> Air samples frequently have reads mapping to HuCSFDV1. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/01-air-samples-vsp/">here</a>. </figcaption>
 </figure>
 <p>Fortuitously, two sampling sites (high-school-001 and elementary-school-004) each yielded more than 100 mapped reads in independent early, mid, and late September 2025 air samples. We developed <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/vsp/consensus-align-tree.sh">a script</a> to compare sequences from these sites. For each September collection, we generated consensus sequences from indexed BAM files using <code>samtools consensus</code> (v1.20) with FASTA output and retaining ambiguous sites as N to avoid biasing downstream distance calculations. These sequences were <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/vsp/alignments/consensus_plus_ref.aln.fasta">aligned</a> together with the NC_076998 reference using <a href="https://mafft.cbrc.jp/alignment/software/">MAFFT (v7.526)</a> with default nucleotide parameters. Phylogenies were inferred with <a href="https://iqtree.github.io">IQ-TREE (v3.0.1)</a> under a GTR+G model with 1,000 ultrafast bootstrap replicates, rooting on <a href="https://www.ncbi.nlm.nih.gov/nuccore/NC_076998.1">NC_076998</a> to provide an external outgroup. These seven school consensus sequences were also included in the combined air-sample phylogeny described below.</p>
 <p>We also reanalyzed the complete public sequencing dataset from Minor et al. (2023), comprising 22 air samples collected at 10 community settings in Wisconsin and Minnesota and three unused-cartridge controls. The sequenced air samples were collected between November 2021 and December 2022 from a preschool, five K-12 schools, a campus athletic facility, an emergency housing shelter, a brewery taproom, and a household. AerosolSense samplers collected airborne material, which was processed using sequence-independent single-primer amplification (SISPA) and Oxford Nanopore sequencing. The archive contains 26 runs because one preschool sample was sequenced on both PromethION and GridION and there were three negative controls. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10696062/#Tab1">Minor et al. (2023), Table 1</a> · <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950127">BioProject PRJNA950127</a></p>
@@ -158,73 +98,76 @@ footer.colophon {
 <p>HuCSFDV1-like matches were reported in 18 of 23 air datasets, representing 17 of 22 distinct air samples. The 17 matching air samples came from six settings: the preschool, elementary schools 2 and 3, the high school, the campus athletic facility, and the brewery taproom. All four preschool samples had matches. Mapping support ranged from 4 to 15,006 reads and reference breadth from 38.7% to 99.2%, with six datasets covering at least 90% of the reference. One of three unused-cartridge negative controls also yielded a match, supported by eight reads <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/data/runs.tsv">Complete run table</a>.</p>
 <p>The strongest support came from preschool sample AE0000100A9532, collected February 23–March 1, 2022 (SRR24010792). EsViritu reported 15,006 reads covering 4,641 of 4,678 HuCSFDV1 reference bases (99.2%) and 98.94% consensus-to-reference identity. The remaining 17 matching air runs had partial reference coverage, providing observations across additional samples and settings. We compared all six Minor et al. samples with at least 90% reference coverage with one another and with the seven September 2025 school samples. Nucleotide identity ranged from 98.91% to 99.79% among the six Minor samples and from 99.01% to 99.85% between those samples and the school samples, using jointly callable reference positions. The <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/data/sequences/high-coverage-comparisons.md">comparison summary</a>, <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/data/sequences/high-coverage-identity-matrix.tsv">identity matrix</a>, and <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/data/sequences/high-coverage-nucleotide-pairs.tsv">full pairwise table</a> provide per-sample identities and callable denominators. We compared the preschool densovirus consensus sequence with those from seven September 2025 air samples collected at elementary-school-004 (four samples) and high-school-001 (three samples). Across positions with an unambiguous nucleotide in both sequences, nucleotide identity ranged from 99.47% to 99.85%. Reference-anchored amino-acid identities ranged from 98.99% to 100% across NS1, NS2, NS3, and VP comparisons. Pairwise comparisons exclude ambiguous or gapped positions and report their callable denominators, with insertions summarized separately. <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/coverage.svg">Coverage plot</a> · <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/07-minor-air/data/sequences/pairwise-comparisons.tsv">Nucleotide and amino-acid comparisons</a>. Readers can inspect the coverage and individual read alignments in IGV.js and regenerate the reporting artifacts using the supplied scripts and provenance records. <a href="https://dholab.github.io/common-densoviruses/07-minor-air/">Interactive genome viewer</a> · <a href="https://github.com/dholab/common-densoviruses/tree/main/docs/07-minor-air/data/bam">BAMs and indexes</a> · <a href="https://github.com/dholab/common-densoviruses/tree/main/docs/07-minor-air/data/sequences">Sequence artifacts</a> · <a href="https://github.com/dholab/common-densoviruses/tree/main/docs/07-minor-air/data">Source data and per-run provenance</a> · <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/minor-2023/README.md">Reproduction scripts and methods</a></p>
 <p>We inferred a combined maximum-likelihood phylogeny from the six Minor et al. samples with at least 90% reference coverage, the seven September 2025 school consensuses, and HuCSFDV1 (Figure 2A). The original consensus sequences were aligned with MAFFT v7.526, retaining insertions and ambiguous positions, and analyzed with IQ-TREE v3.0.1 under GTR+G with 1,000 ultrafast bootstrap replicates and a fixed seed. The Minor sequences occupied several branches, while the September 2025 elementary-school and high-school sequences each clustered together. Within the Minor dataset, the three qualifying preschool samples were more similar to one another (99.62–99.79% nucleotide identity) than to samples from the other collection sites (98.99–99.52%), across jointly callable reference positions. The preschool sequences belonged to a clade with 98% ultrafast bootstrap support that also contained the September 2025 high-school sequences. This pattern is consistent with temporal similarity within the preschool, although the sequences did not form an exclusive preschool clade. Each other Minor school contributed only one sequence meeting the coverage threshold, limiting assessment of within-school clustering elsewhere. Some internal relationships had modest bootstrap support, limiting interpretation of their precise branching order. <a href="https://github.com/dholab/common-densoviruses/tree/main/docs/07-minor-air/data/combined-tree">Combined alignment, trees, logs, and provenance</a></p>
-<figure class="display" id="figure-2a">
-  <img alt="Figure 2A" src="assets/figures/figure-2a.svg" />
-  <figcaption><span class="fig-label">Figure 2A</span> Combined phylogeny of HuCSFDV1-like sequences from six Minor et al. air samples (orange), seven September 2025 school samples (blue), and the HuCSFDV1 reference (gray). Branch lengths represent substitutions per site, and internal labels show ultrafast bootstrap support percentages from 1,000 replicates. The tree is rooted on the reference for display. Gaps and ambiguous bases represent missing information, and short branches and modest support limit resolution of some relationships. <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/minor-2023/README.md">Alignment, Newick trees, and reproduction details</a>.</figcaption>
+<figure class="ds-figure" id="figure-2a">
+  <a href="assets/figures/figure-2a.svg" aria-label="Open Figure 2A at full size"><img alt="Figure 2A" src="assets/figures/figure-2a.svg" loading="lazy" width="1008" height="504"></a>
+  <figcaption><strong>Figure 2A.</strong> Combined phylogeny of HuCSFDV1-like sequences from six Minor et al. air samples (orange), seven September 2025 school samples (blue), and the HuCSFDV1 reference (gray). Branch lengths represent substitutions per site, and internal labels show ultrafast bootstrap support percentages from 1,000 replicates. The tree is rooted on the reference for display. Gaps and ambiguous bases represent missing information, and short branches and modest support limit resolution of some relationships. <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/minor-2023/README.md">Alignment, Newick trees, and reproduction details</a>.</figcaption>
 </figure>
-<figure class="display" id="figure-2b">
-  <img alt="Figure 2B" src="assets/figures/figure-2b.svg" />
-  <figcaption><span class="fig-label">Figure 2B</span> HuCSFDV1-like read mappings from preschool air sample AE0000100A9532 (SRR24010792), collected February 23–March 1, 2022. The static IGV.js view shows the HuCSFDV1 reference, BAM-derived coverage, and read alignments colored by strand across the 4,678-base reference. Reads are downsampled for display. The reported reference breadth is 99.2%. Explore individual reads in the <a href="https://dholab.github.io/common-densoviruses/07-minor-air/">interactive genome viewer</a>.</figcaption>
+<figure class="ds-figure" id="figure-2b">
+  <a href="assets/figures/figure-2b.svg" aria-label="Open Figure 2B at full size"><img alt="Figure 2B" src="assets/figures/figure-2b.svg" loading="lazy" width="1400" height="400"></a>
+  <figcaption><strong>Figure 2B.</strong> HuCSFDV1-like read mappings from preschool air sample AE0000100A9532 (SRR24010792), collected February 23–March 1, 2022. The static IGV.js view shows the HuCSFDV1 reference, BAM-derived coverage, and read alignments colored by strand across the 4,678-base reference. Reads are downsampled for display. The reported reference breadth is 99.2%. Explore individual reads in the <a href="https://dholab.github.io/common-densoviruses/07-minor-air/">interactive genome viewer</a>.</figcaption>
 </figure>
 <p>We recently participated in another air sampling project at <a href="https://www.medrxiv.org/content/10.1101/2025.09.22.25336185v3">international airports</a>. Metagenomic sequencing with VSP enrichment was also performed on a subset of 159 of these samples (Bioproject: <a href="https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA989177">PRJNA989177</a>; <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/tgs/metadata/tgs-SraExperimentPackage.xml">SRA XML</a>). Reads from these datasets were downloaded and mapped to the HuCSFDV1 reference as described above. <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/01-air-samples/tgs/metadata/tgs-sample-metadata.csv">Seven samples</a> had a <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/01-air-samples/tgs/consensus">single paired-end read</a> that mapped to HuCSFDV1, and a BLASTN search against core-nt (as of 23 November 2025) unambiguously identified HuCSFDV1 as the most significant alignment for all seven. Unlike schools where air samplers are located primarily in cafeterias where students and staff dwell, the air samplers in airports were located in international arrival corridors. Arriving passengers would be in the vicinity of the air samplers only briefly, possibly accounting for the less robust detection of HuCSFDV1 reads. Nevertheless, these findings demonstrate that reads corresponding to this virus were found in multiple air samples from two international airports, Dulles and San Francisco, separated by thousands of miles. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/01-air-samples-tgs/">here</a>.</p>
-<h3>Expanded SRA mining finds recurrent densovirus sequences but does not establish infection</h3>
+<h3 id="expanded-sra-mining-finds-recurrent-densovirus-sequences-but-does-not-establish-infection">Expanded SRA mining finds recurrent densovirus sequences but does not establish infection</h3>
 <p>Rayan Chikhi performed an expanded Logan search using five human- or human-environment-associated densovirus references: HuCSFDV1 (<a href="https://www.ncbi.nlm.nih.gov/nuccore/NC_076998.1">NC_076998.1</a>), creche densovirus (<a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ335166.1">PQ335166.1</a>), and sequences reported from Cameroonian (<a href="https://www.ncbi.nlm.nih.gov/nuccore/OQ835745.1">OQ835745.1</a>), Brazilian (<a href="https://www.ncbi.nlm.nih.gov/nuccore/MN968058.1">MN968058.1</a>), and Tanzanian (<a href="https://www.ncbi.nlm.nih.gov/nuccore/MN687954.1">MN687954.1</a>) plasma. Applying a prespecified discovery threshold of at least 200 aligned bases and MAPQ at least 20 selected 1,151 unique SRA runs. We then downloaded each complete public read set and remapped it competitively rather than treating the Logan fragment alignments as confirmation. Of these runs, 1,147 contained mapped templates and four were validated zero-hit outcomes. The complete metadata, frozen inputs, software environments, scripts, compact results, and provenance are provided in the <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/02-sra-mining/expanded-2026/README.md">expanded 2026 analysis bundle</a>.</p>
-<figure class="display" id="figure-3">
-  <img alt="Figure 3" src="assets/figures/figure-3.svg" />
-  <figcaption><span class="fig-label">Figure 3</span> SRA datasets with reads mapping to HuCSFDV1 in the original analysis. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/02-sra-mining/">here</a>.</figcaption>
+<figure class="ds-figure" id="figure-3">
+  <a href="assets/figures/figure-3.svg" aria-label="Open Figure 3 at full size"><img alt="Figure 3" src="assets/figures/figure-3.svg" loading="lazy" width="1566" height="8140"></a>
+  <figcaption><strong>Figure 3.</strong> SRA datasets with reads mapping to HuCSFDV1 in the original analysis. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/02-sra-mining/">here</a>.</figcaption>
 </figure>
 <p>The expanded analysis recovered the expected HuCSFDV1 source datasets and signals in human, other-mammal, arthropod, environmental, and assay-control material. A particularly strong signal occurred in ancient-human library <code>ERR13760299</code>: direct mapping covered 4,642 of 4,678 HuCSFDV1 reference bases, and the terminal substitution pattern was consistent with damaged ancient DNA. A second library from the same project contained a much shallower, closely related signal. These observations support ancient-like HuCSFDV1-related molecules, but do not show that the ancient individual was infected; environmental material, capture-related cross-mapping, or transfer from another ancient library remain possible.</p>
 <p>We therefore performed a bounded competitive follow-up on 125 runs spanning strong candidates, full context for selected projects, reference-source datasets, arthropod and environmental controls, and an explicit no-input control. There were 118 validated result transactions; five runs reached the 24-hour execution limit and two expected run packages were absent. These seven runs remain unresolved rather than negative. Among validated runs, 51 had broad support from multiple deduplicated templates, 37 plasma-extracellular-vesicle runs shared the same restricted region of <code>PQ335166.1</code>, 21 had low or narrow support, six were non-independent reference-source controls, two mouse embryonic-stem-cell runs were linked to the no-input control, and the no-input control itself contained densovirus background.</p>
 <p>These results show that focal densovirus sequences recur across diverse archived datasets, sometimes with broad and divergent genome support. They also show why mapped-read count and breadth alone cannot establish the true host: strong signals occur in controls and environmental samples, while batch-restricted and negative-control-linked patterns provide plausible non-biological explanations for some mammalian observations. We consequently describe the strongest observations as <em>host-associated sequence candidates</em>, not infections. Study-specific controls, independent molecules after deduplication, distributed genome breadth, sample-specific variation, coherent batch behavior, and direct evidence of replication or immune engagement are needed before inferring mammalian tropism.</p>
-<h3>Integrated analysis of NS1 from air, SRA, and known densovirus samples</h3>
+<h3 id="integrated-analysis-of-ns1-from-air-sra-and-known-densovirus-samples">Integrated analysis of NS1 from air, SRA, and known densovirus samples</h3>
 <p>To determine the relationship of the various samples with HuCSFDV1-like sequences and known densoviruses in NCBI GenBank, we evaluated NS1 sequence homology. NS1 is the most conserved protein across densoviruses and aligns far more reliably than full genomes that contain long non-coding hairpins, rapidly evolving VP regions, and frequent frameshifts in fragmented metagenomic contigs. An amino acid level comparison reduces nucleotide saturation and codon-usage noise, making it easier to distinguish genuinely divergent clades from alignment artifacts. </p>
 <p>A script describing the analysis is <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/03-phylogenetics/scripts/align.sh">here</a>. We rooted the tree using four Parvovirinae NS1 sequences (human B19 erythroparvovirus, adenovirus-dependent AAV-like dependoparvovirus, feline protoparvovirus, and human bocaparvovirus) to provide a vertebrate outgroup that is clearly outside Densovirinae. This approach allowed us to polarize splits and test whether HuCSFDV1-like sequences cluster with known insect densoviruses or form a distinct vertebrate-associated branch. Putative NS1 amino acid FASTA sequences from <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/03-phylogenetics/scripts/extract_vsp_ns1.py">VSP air samples</a> and <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/03-phylogenetics/scripts/extract_logan_ns1.py">Logan SRA hits</a> were positionally inferred from the HuCSFDV1 reference. These NS1 sequences and NS1 sequences <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/03-phylogenetics/scripts/extract_ns1.py">extracted from Densovirinae NCBI Genbank entries</a> were concatenated. Low-information records containing only ambiguous characters were removed, and sequences were aligned with MAFFT (v7.526, <code>--auto</code>, 12 threads). A maximum-likelihood tree was inferred with IQ-TREE (v3.0.1) under LG+G4+F with 1,000 ultrafast bootstrap and 1,000 SH-aLRT replicates, rooting on the Parvovirinae outgroup to constrain the direction of evolution (Figure 4). All of the sequences from the air samples and SRA form a separate node from all other Densovirinae NS1 amino acid sequences.</p>
-<figure class="display" id="figure-4">
-  <img alt="Figure 4" src="assets/figures/figure-4.svg" />
-  <figcaption><span class="fig-label">Figure 4</span> NS1 tree, with the HuCSFDV1-like node containing the original HuCSFDV1 sequence and all of the SRA and air samples from this manuscript shown in green. The complete IQ-TREE output is available <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/03-phylogenetics/trees">here</a>.</figcaption>
+<figure class="ds-figure" id="figure-4">
+  <a href="assets/figures/figure-4.svg" aria-label="Open Figure 4 at full size"><img alt="Figure 4" src="assets/figures/figure-4.svg" loading="lazy" width="600" height="600"></a>
+  <figcaption><strong>Figure 4.</strong> NS1 tree, with the HuCSFDV1-like node containing the original HuCSFDV1 sequence and all of the SRA and air samples from this manuscript shown in green. The complete IQ-TREE output is available <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/03-phylogenetics/trees">here</a>.</figcaption>
 </figure>
-<h3>HuCSFDV1 may not be the only human-associated densovirus</h3>
+<h3 id="hucsfdv1-may-not-be-the-only-human-associated-densovirus">HuCSFDV1 may not be the only human-associated densovirus</h3>
 <p>We initially hypothesized that incidental detections of densoviruses in other human studies described above were also HuCSFDV1 that had been inadvertently misclassified. In a 2016 manuscript from <a href="https://doi.org/10.1016/j.cell.2016.04.008">Oh et al.</a>, metagenomic sequencing was performed on 594 skin samples from 12 healthy individuals. One of these individuals, HV08, had 47 BioSamples that contained sequencing reads categorized as Acheta domestica (i.e., house cricket) densovirus in <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0092867416303993-mmc3.xlsx">Supplemental Table 2</a>. To revisit these sequences, we created a list of <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/04-skin-microbiome/metadata/HV08-SraAccList.csv">HV08 SRA accession numbers</a> and downloaded these reads with fasterq-dump. We concatenated all HV08 reads and used minimap2 with a short-read preset to map against <a href="https://github.com/dholab/common-densoviruses/blob/main/data/reference/known_densoviruses_NCBI_genbank_2025-11-19.fasta.gz">all 1,266 densovirus sequences</a> in NCBI GenBank as of 19 November 2025. Surprisingly, only three reads mapped to HuCSFDV1 (Figure 5A), while 7,917 reads mapped to Acheta domestica densovirus (Figure 5B) as described in the original manuscript. </p>
-<figure class="display" id="figure-5a">
-  <img alt="Figure 5A" src="assets/figures/figure-5a.svg" />
-  <figcaption><span class="fig-label">Figure 5A</span> Only three reads from HV08 map to HuCSFDV1.</figcaption>
+<figure class="ds-figure" id="figure-5a">
+  <a href="assets/figures/figure-5a.svg" aria-label="Open Figure 5A at full size"><img alt="Figure 5A" src="assets/figures/figure-5a.svg" loading="lazy" width="1309" height="501"></a>
+  <figcaption><strong>Figure 5A.</strong> Only three reads from HV08 map to HuCSFDV1.</figcaption>
 </figure>
-<figure class="display" id="figure-5b">
-  <img alt="Figure 5B" src="assets/figures/figure-5b.svg" />
-  <figcaption><span class="fig-label">Figure 5B</span> 7,917 reads from HV08 map to <a href="https://www.ncbi.nlm.nih.gov/nuccore/KF015279">KF015279</a> Acheta domestica densovirus isolate AdJP12, complete genome. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/04-skin-microbiome/">here</a>.</figcaption>
+<figure class="ds-figure" id="figure-5b">
+  <a href="assets/figures/figure-5b.svg" aria-label="Open Figure 5B at full size"><img alt="Figure 5B" src="assets/figures/figure-5b.svg" loading="lazy" width="1309" height="501"></a>
+  <figcaption><strong>Figure 5B.</strong> 7,917 reads from HV08 map to <a href="https://www.ncbi.nlm.nih.gov/nuccore/KF015279">KF015279</a> Acheta domestica densovirus isolate AdJP12, complete genome. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/04-skin-microbiome/">here</a>.</figcaption>
 </figure>
 <p>Another study (<a href="https://doi.org/10.3390/v15041022">Orf et al., 2023</a>) of blood plasma from Cameroon found two volunteers (U172329 and U172471) with densovirus sequences that were virtually identical to each other but divergent from other known densoviruses. SRA reads from this project are available in <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1188190">BioProject PRJNA1188190</a>. We downloaded the reads associated with this study, pooling reads from both patients because the densovirus reads are described as being virtually identical, and mapped to the 1,266 densovirus sequences. There were no reads mapped to HuCSFDV1. The most abundant mappings are to the Genbank sequences deposited as part of this manuscript with 6,190 reads (U172329) and 999 reads (U172471), as expected. Excluding these mappings, the next closest mapping has only 28 mapped reads to AY461507 (Mythimna loreyi densovirus, complete genome) (Figure 6).</p>
-<figure class="display" id="figure-6">
-  <img alt="Figure 6" src="assets/figures/figure-6.svg" />
-  <figcaption><span class="fig-label">Figure 6</span> Densovirus reads from the plasma of two Cameroonian volunteers do not map to HuCSFDV1. However, the investigators reconstructed a novel densovirus from these patients that is well supported by sequencing reads. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/05-cameroonian-plasma/">here</a>.</figcaption>
+<figure class="ds-figure" id="figure-6">
+  <a href="assets/figures/figure-6.svg" aria-label="Open Figure 6 at full size"><img alt="Figure 6" src="assets/figures/figure-6.svg" loading="lazy" width="1309" height="706"></a>
+  <figcaption><strong>Figure 6.</strong> Densovirus reads from the plasma of two Cameroonian volunteers do not map to HuCSFDV1. However, the investigators reconstructed a novel densovirus from these patients that is well supported by sequencing reads. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/05-cameroonian-plasma/">here</a>.</figcaption>
 </figure>
 <p>A similar virus discovery effort in plasma from Brazilians suspecited of being infected with Dengue virus but negative for arbovirus RNA yielded another partial densovirus genome. The discovery of this ambidensovirus genome is described in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7058308/#pone.0229993.g003">Fahsbender et al., 2020</a> and the partial genome sequence has the Genbank accession <a href="https://www.ncbi.nlm.nih.gov/nuccore/MN968058">MN968058</a>.</p>
 <p>Finally, the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12475893/">Karatas et al., 2025</a>  study of air samples from a Belgian daycare also identified a novel densovirus by deep sequencing. Given the frequent detection of HuCSFDV1 in our air samples, it would not have been surprising to see HuCSFDV1 in these samples. Indeed, as shown in Figure 7A, HuCSFDV1-like reads were present in 18 of 46 samples. More interestingly, another divergent densovirus sequence, termed 'Creche densovirus' (<a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ335166">PQ335166</a>), appeared even more frequently, in 30 of 46 samples (Figure 7B).</p>
-<figure class="display" id="figure-7a">
-  <img alt="Figure 7A" src="assets/figures/figure-7a.svg" />
-  <figcaption><span class="fig-label">Figure 7A</span> HuCSFDV1 reads detected in 18 air samples collected from a Belgian daycare. </figcaption>
+<figure class="ds-figure" id="figure-7a">
+  <a href="assets/figures/figure-7a.svg" aria-label="Open Figure 7A at full size"><img alt="Figure 7A" src="assets/figures/figure-7a.svg" loading="lazy" width="1309" height="4006"></a>
+  <figcaption><strong>Figure 7A.</strong> HuCSFDV1 reads detected in 18 air samples collected from a Belgian daycare. </figcaption>
 </figure>
-<figure class="display" id="figure-7b">
-  <img alt="Figure 7B" src="assets/figures/figure-7b.svg" />
-  <figcaption><span class="fig-label">Figure 7B</span> Creche densovirus isolate env/indoorair/2022/BE7 is found frequently in the same Belgian daycare samples. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/06-belgian-air/">here</a>.</figcaption>
+<figure class="ds-figure" id="figure-7b">
+  <a href="assets/figures/figure-7b.svg" aria-label="Open Figure 7B at full size"><img alt="Figure 7B" src="assets/figures/figure-7b.svg" loading="lazy" width="1309" height="4006"></a>
+  <figcaption><strong>Figure 7B.</strong> Creche densovirus isolate env/indoorair/2022/BE7 is found frequently in the same Belgian daycare samples. An interactive IGV browser with these results is available <a href="https://dholab.github.io/common-densoviruses/06-belgian-air/">here</a>.</figcaption>
 </figure>
-<h2>Discussion</h2>
+<h2 id="discussion">Discussion</h2>
 <p>This study is tightly coupled to the recent emergence of petabase-scale SRA search tools, particularly Logan-Search and related graph and k-mer indexing approaches, that make rapid, sequence-specific exploration of public read archives feasible (<a href="https://doi.org/10.1101/2024.07.30.605881">Chikhi et al., 2025</a>; <a href="https://github.com/IndexThePlanet/LoganSearch">LoganSearch GitHub, 2025</a>). The SRA was built during a period when storage capacity outpaced the ability to query the archive interactively, and the continued commitment to deposit raw reads and metadata has created a resource whose value is now expanding rather than plateauing (<a href="https://www.ncbi.nlm.nih.gov/sra">NCBI SRA, 2025</a>). In a climate where biomedical infrastructure is increasingly evaluated for cost-effectiveness, the decision to preserve deep sequencing datasets at scale is proving prescient because it supports unforeseen secondary analyses such as the present work (<a href="https://doi.org/10.1101/2024.07.30.605881">Logan Consortium, 2024</a>; <a href="https://doi.org/10.1038/s41592-024-02280-z">Karasikov et al., 2024</a>). A concrete example in our findings is the monozygotic twin multiple sclerosis cohort, where HuCSFDV1-like reads were present but not highlighted in the original study. Only through retrospective archive-wide querying could they be recognized as part of a reproducible signal (<a href="https://doi.org/10.1038/s41586-022-04419-4">Ingelfinger et al., 2022</a>). The broader implication is that depositing sequence data in the SRA, despite real costs in time and effort for investigators, enables discovery of unexpected viral associations years after primary publication.</p>
 <p>SRA-centric discovery inherits the archive's sampling biases and laboratory artifacts. The bounded follow-up makes those limitations concrete: an explicit no-input control contained densovirus background, two mouse-cell signals were linked to it, and 37 plasma-extracellular-vesicle runs shared one restricted reference region. Conversely, broad signals occurred not only in mammalian specimens but also in arthropod, air, dust, and assay controls. The distribution of hits therefore cannot by itself distinguish infection from environmental carriage, reagent or batch effects, cross-sample transfer, or conserved sequence shared with an unrepresented competitor.</p>
 <p>Multiple observation streams nevertheless justify continued study. HuCSFDV1 was originally recovered from human CSF and independently confirmed (<a href="https://doi.org/10.1007/s00705-016-3002-9">Phan et al., 2016</a>); related sequences recur in other human-associated, mammalian, environmental, and ancient-library datasets; and some observations have broad genome coverage and sample-specific differences. The ancient-library damage pattern is especially difficult to explain as an ordinary modern contaminant, although it remains compatible with ancient environmental material or transfer from another ancient library. These are sequence associations across diverse contexts, not independent demonstrations of infection in each named host.</p>
 <p>The appropriate next step is targeted validation rather than a stronger host-range claim. Priority studies should include matched extraction and library controls, batch-level comparisons, molecular deduplication, distributed genome coverage, replication intermediates or transcripts, serology, and recovery of sample-specific sequence variation. Archive-scale tools such as Logan-Search and MetaGraph remain valuable for finding candidates, but complete-read remapping and project controls are essential before biological interpretation. Direct evidence of replication, tropism, or immune engagement will be required to determine whether HuCSFDV1-like densoviruses infect mammals or are recurrent environmental and laboratory-associated sequences.</p>
-<h2>Data availability</h2>
+<h2 id="data-availability">Data availability</h2>
 <p>The VSP2 sequence reads are available in NCBI BioProject XX (TBD). Yes, we recognize the irony that our data isn't yet in SRA when we rely on data from SRA. We're working on it. All other reads are already available in SRA as described above. The frozen inputs, scripts, software definitions, provenance, compact results, and verification records for the expanded SRA work are in the <a href="https://github.com/dholab/common-densoviruses/blob/main/analysis/02-sra-mining/expanded-2026/README.md">2026 analysis bundle</a>; mapped-only BAM/BAI evidence is retained in the checksum-verified <a href="https://dholk.primate.wisc.edu/dho/experiments/32783/project-begin.view">LabKey experiment archive</a>.</p>
-<h2>Acknowledgements</h2>
+<h2 id="acknowledgements">Acknowledgements</h2>
 <p>This work is funded by <a href="https://ink.fish">Inkfish</a>.</p>
 <p>This work would not have been possible without data submitted to NCBI SRA as acknowledged in the text. Searching SRA datasets for densovirus reads was made possible by <a href="https://logan-search.org">Logan Search</a> (<a href="https://github.com/IndexThePlanet/LoganSearch">GitHub</a>) and the work of the Logan Team.</p>
 <p>We would like to thank <a href="https://bailey.pathology.wisc.edu">Adam Bailey</a> for helpful discussions and preliminary conversations about modeling HuCSFDV1-related pathology in animal models. <a href="https://scholar.google.com/citations?user=1gRtTPkAAAAJ&amp;hl=en">Suman Mitra</a> and <a href="https://kazemianlab.com">Majid Kazemian</a> provided information on SRR11392655. <a href="https://irp.nih.gov/pi/julie-segre">Julie Segre</a> patiently helped us understand the sample composition of NCBI BioProject 46333. <a href="https://pathology.ucsf.edu/about/faculty/eric-l-delwart-phd">Eric Delwart</a>, <a href="https://mcardle.wisc.edu/faculty/kinjal-majumder/">Kinjal Majumder</a>, and <a href="https://researchportal.helsinki.fi/en/persons/maria-söderlund-venermo/">Maria Söderlund-Venermo</a> provided valuable feedback on the initial version of this repository and suggested additional experiments and analyses</p>
 <p>Computing was performed on the UW-Madison Center for High Throughput Computing cluster. Claude Code, Claude Sonnet v4.5, Claude Opus v4.5, and ChatGPT v5.1 were used for research and text drafting. Claude Code was used the most, until it started generating spurious Usage Policy violations that required us to fallback to ChatGPT v5.1.</p>
-</main>
-<footer class="colophon">
-  Generated from <a href="https://github.com/dholab/common-densoviruses/blob/main/README.md">README.md</a> by
-  <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/build_site.py">docs/build_site.py</a>.
-</footer>
+      </article>
+    </main>
+  </div>
+  <footer class="ds-footer">
+    <p class="ds-source">Generated from <a href="https://github.com/dholab/common-densoviruses/blob/main/README.md">README.md</a> by
+      <a href="https://github.com/dholab/common-densoviruses/blob/main/docs/build_site.py">docs/build_site.py</a>.</p>
+    <a class="ds-no-print" href="#top">Back to top</a>
+  </footer>
 </div>
 </body>
 </html>

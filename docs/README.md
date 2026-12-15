@@ -4,6 +4,20 @@
 manuscript. The repository-root `README.md` remains the source of truth for
 the manuscript text, captions, and figure references.
 
+## Lab design system
+
+The manuscript and seven genome viewers use the
+[Lab GitHub Pages starter](https://github.com/dholab/lab-design-system/tree/0a2e4da54517ad2fe59e32928e3d919dbc9b8794/Lab%20Design%20System/Lab%20themes/Web/github-pages)
+(version 2026.12.1, palette 01). To update the theme, copy
+`assets/css/tokens.css`, `assets/css/components.css`, and `assets/favicon.svg`
+from the starter. Keep project styles in `assets/css/site.css`.
+The 1200 × 630 link preview in `assets/og.png` uses the title and byline.
+Refresh it if either changes.
+
+The builder derives the section links from the manuscript's level-two headings.
+The genome viewer links live in `template.html`. Each viewer has its own static
+`index.html` and links back to the manuscript.
+
 ## Build and test
 
 Run the automated tests from the repository root:
@@ -43,11 +57,11 @@ The interactive IGV viewers remain published at their existing routes:
 `01-air-samples-tgs/`, `01-air-samples-vsp/`, `02-sra-mining/`,
 `04-skin-microbiome/`, `05-cameroonian-plasma/`, `06-belgian-air/`, and
 `07-minor-air/`.
-Keep these directories and their `index.html` files intact when maintaining
-the manuscript landing page.
+The manuscript build leaves the viewer directories intact. Use a server that
+supports HTTP range requests when testing interactive tracks.
 
 ## Deployment
 
-GitHub Pages deploys the committed `docs/` directory from `main` (`main:/docs`).
-Build and commit the generated artifact before merging a Pages change; no
-separate runtime application or deployment build step is required.
+GitHub Pages serves `main:/docs`. The [Pages workflow](../.github/workflows/deploy-igv.yml) publishes the committed
+`docs/` directory when a push to `main` changes it. Build and commit the generated
+artifact before merging a Pages change.

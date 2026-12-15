@@ -18,11 +18,6 @@ DOCS = Path(__file__).resolve().parent
 ROOT = DOCS.parent
 REPOSITORY_URL = "https://github.com/dholab/common-densoviruses"
 CANONICAL_URL = "https://dholab.github.io/common-densoviruses/"
-STANDFIRST = (
-    "This web version is the preferred way to read this evolving manuscript "
-    "because each figure links directly to its interactive genomic viewer, "
-    "methods, scripts, and source data in the repository."
-)
 DESCRIPTION = "An evolving manuscript on densoviruses in the human & mammalian virospheres."
 
 
@@ -233,6 +228,10 @@ class Manuscript:
     body_markdown: str
 
 
+def _inline_markdown(text: str) -> str:
+    return markdown.markdown(text, extensions=["nl2br"]).removeprefix("<p>").removesuffix("</p>")
+
+
 def split_manuscript(text: str) -> Manuscript:
     """Split a manuscript Markdown document into masthead and body fields."""
     heading = re.match(r"^#\s+(.+?)\s*$", text, re.MULTILINE)
@@ -250,18 +249,25 @@ def split_manuscript(text: str) -> Manuscript:
 
     return Manuscript(
         title=heading.group(1),
-        authors_html=markdown.markdown(blocks[0], extensions=["nl2br"]),
-        affiliations_html=markdown.markdown(blocks[1], extensions=["nl2br"]),
+        authors_html=", ".join(
+            f"<span>{_inline_markdown(author)}</span>"
+            for author in re.split(r"(?<=</sup>),\s+", blocks[0])
+        ),
+        affiliations_html="\n".join(
+            f"<li>{_inline_markdown(line)}</li>"
+            for line in re.split(r"(?:<br\s*/?>)?\s*\n", blocks[1])
+        ),
         body_markdown=text[first_section.start() :],
     )
 
 
-def render_markdown(text: str) -> str:
-    """Render manuscript body Markdown using the site extensions."""
-    return markdown.markdown(
-        text,
-        extensions=["tables", "fenced_code", "attr_list", "sane_lists", "nl2br"],
+def render_markdown(text: str) -> tuple[str, str]:
+    """Generate the section links and their targets from the same headings."""
+    renderer = markdown.Markdown(
+        extensions=["tables", "fenced_code", "attr_list", "sane_lists", "nl2br", "toc"],
+        extension_configs={"toc": {"toc_depth": 2}},
     )
+    return renderer.convert(text), renderer.toc
 
 
 def rewrite_repository_links(
@@ -309,7 +315,9 @@ _FIGURE_CAPTION = re.compile(
 )
 
 
-def wrap_figures(body_html: str, figure_assets: dict[str, str]) -> str:
+def wrap_figures(
+    body_html: str, figure_assets: dict[str, str], sizes: dict[str, tuple[float, float]]
+) -> str:
     """Turn each rendered manuscript image and its following caption into a figure."""
     images = list(_FIGURE_IMAGE.finditer(body_html))
     captions = list(_FIGURE_CAPTION.finditer(body_html))
@@ -338,11 +346,16 @@ def wrap_figures(body_html: str, figure_assets: dict[str, str]) -> str:
         if asset is None:
             raise BuildError(f"No staged asset exists for {source}")
         anchor = label.lower().replace(" ", "-")
-        image = match.group(1).replace(f'src="{source}"', f'src="{asset}"')
+        # Reserve the figure's space before the browser requests the large SVG.
+        width, height = sizes[label]
+        image = (
+            f'<img alt="{label}" src="{asset}" loading="lazy" '
+            f'width="{round(width)}" height="{round(height)}">'
+        )
         return (
-            f'<figure class="display" id="{anchor}">\n'
-            f"  {image}\n"
-            f"  <figcaption><span class=\"fig-label\">{label}</span>{match.group('caption')}</figcaption>\n"
+            f'<figure class="ds-figure" id="{anchor}">\n'
+            f'  <a href="{asset}" aria-label="Open {label} at full size">{image}</a>\n'
+            f"  <figcaption><strong>{label}.</strong>{match.group('caption')}</figcaption>\n"
             "</figure>"
         )
 
@@ -352,16 +365,16 @@ def wrap_figures(body_html: str, figure_assets: dict[str, str]) -> str:
     return wrapped
 
 
-def render_page(manuscript: Manuscript, template: str, body_html: str) -> str:
+def render_page(manuscript: Manuscript, template: str, body_html: str, contents: str) -> str:
     """Fill the house template with an escaped masthead and rendered manuscript."""
-    title_html = render_markdown(manuscript.title).removeprefix("<p>").removesuffix("</p>")
+    title_html = _inline_markdown(manuscript.title)
     replacements = {
         "{{TITLE_TEXT}}": escape(re.sub(r"<[^>]+>", "", title_html)),
         "{{DESCRIPTION}}": escape(DESCRIPTION),
         "{{TITLE_HTML}}": title_html,
         "{{AUTHORS}}": manuscript.authors_html,
         "{{AFFILIATIONS}}": manuscript.affiliations_html,
-        "{{STANDFIRST}}": STANDFIRST,
+        "{{CONTENTS}}": contents,
         "{{BODY}}": body_html,
         "{{REPOSITORY_URL}}": REPOSITORY_URL,
         "{{CANONICAL_URL}}": CANONICAL_URL,
@@ -446,14 +459,16 @@ def build(root: Path = ROOT, docs: Path = DOCS) -> Path:
     try:
         assets = stage_figure_assets(figures, staging, root)
         staged_figures = staging / "assets" / "figures"
+        sizes = {}
         for figure in figures:
-            ElementTree.parse(staged_figures / figure.asset_name)
+            svg = ElementTree.parse(staged_figures / figure.asset_name)
+            sizes[figure.label] = _canvas_size(svg.getroot())
 
-        body_html = render_markdown(manuscript.body_markdown)
-        body_html = wrap_figures(body_html, assets)
+        body_html, contents = render_markdown(manuscript.body_markdown)
         body_html = rewrite_repository_links(body_html, root, REPOSITORY_URL)
+        body_html = wrap_figures(body_html, assets, sizes)
         template = (docs / "template.html").read_text(encoding="utf-8")
-        page = render_page(manuscript, template, body_html)
+        page = render_page(manuscript, template, body_html, contents)
         staged_page = staging / "index.html"
         staged_page.write_text(page, encoding="utf-8")
         _validate_rendered_page(page, docs, staging)

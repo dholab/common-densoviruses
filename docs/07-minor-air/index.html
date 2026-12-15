@@ -1,32 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-palette="1">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Minor et al. air metagenomes · HuCSFDV1 coverage</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/igv@2.15.11/dist/css/igv.css">
-  <style>
-    body { margin: 0; color: #243542; background: #fff; font: 15px/1.5 system-ui, sans-serif; }
-    main { max-width: 1200px; margin: 0 auto; padding: 24px; }
-    a { color: #17567d; }
-    h1, h2 { line-height: 1.2; }
-    h1 { margin: .5em 0; }
-    figure { max-width: 900px; margin: 24px 0 36px; }
-    figure img { display: block; width: 100%; }
-    figcaption { color: #465761; max-width: 75ch; }
-    #igv { border: 1px solid #bac8ce; margin: 8px 0 16px; }
-    .table-scroll { overflow-x: auto; }
-    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
-    th, td { padding: 8px; border-bottom: 1px solid #dce3e7; text-align: left; white-space: nowrap; }
-    thead, tr.control { background: #eef3f6; }
-    .error { color: #98291f; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minor et al. air metagenomes · HuCSFDV1 coverage</title>
+<meta name="theme-color" content="#123360">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&amp;display=swap">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/site.css">
 </head>
-<body>
-<main>
-  <a href="../">Manuscript</a>
-  <h1>HuCSFDV1-like signals in Minor et al. air metagenomes</h1>
-  <p>Retrospective EsViritu analysis of <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950127">PRJNA950127</a>.
+<body class="viewer">
+<a class="ds-skip" href="#main">Skip to the content</a>
+<header class="ds-band">
+  <nav class="ds-wrap ds-nav" aria-label="Project">
+    <a href="../">← Back to the manuscript</a>
+    <a href="https://github.com/dholab/common-densoviruses">View repository on GitHub</a>
+  </nav>
+  <div class="ds-wrap ds-band-inner">
+    <h1 class="ds-title">HuCSFDV1-like signals in Minor et al. air metagenomes</h1>
+  </div>
+</header>
+<main id="main" class="ds-wrap ds-prose ds-page">
+  <p class="ds-lead">Retrospective EsViritu analysis of <a href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA950127">PRJNA950127</a>.
     <a href="https://doi.org/10.1038/s41598-023-48352-6">Original study</a> ·
     <a href="data/runs.tsv">Run table (TSV)</a> ·
     <a href="https://github.com/dholab/common-densoviruses/tree/main/analysis/01-air-samples/minor-2023">Reproducibility</a></p>
@@ -37,24 +36,34 @@
     <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10696062/#Tab1">Minor et al., Table 1</a> ·
     <a href="https://www.ncbi.nlm.nih.gov/biosample/SAMN33976229">BioSample SAMN33976229</a> ·
     <a href="https://www.ncbi.nlm.nih.gov/sra/SRR24010792">SRA run SRR24010792</a></p>
-  <figure>
+  <figure class="ds-figure">
     <a href="coverage.svg"><img src="coverage.svg" alt="Mean read depth across the HuCSFDV1 reference for SRR24010792"></a>
     <figcaption>SRR24010792 covered 4,641 of 4,678 reference bases with 15,006 reported reads. The plot shows mean depth within EsViritu windows. Uncovered bases can occur within windows with positive mean depth.</figcaption>
   </figure>
   <h2>Explore coverage</h2>
   <p>Pan or zoom across the reference coordinates. Each track shows mean read depth in EsViritu windows and uses its own vertical scale. The blue tracks are air runs and the amber track is a no-template control.</p>
   <p>Choose a run to inspect its mapped reads. The BAM tracks display the original target alignments. Original read bases, CIGAR strings and alignment annotations are retained.</p>
-  <label for="alignment-run">Alignment spans</label>
-  <select id="alignment-run" disabled></select>
-  <a id="alignment-bam" href="data/bam/SRR24010792.bam">BAM</a> ·
-  <a id="alignment-index" href="data/bam/SRR24010792.bam.bai">Index</a>
+  <div class="run-picker">
+    <label for="alignment-run">Alignment spans</label>
+    <select id="alignment-run" disabled></select>
+    <a id="alignment-bam" href="data/bam/SRR24010792.bam">BAM</a> ·
+    <a id="alignment-index" href="data/bam/SRR24010792.bam.bai">Index</a>
+  </div>
   <p id="alignment-status" role="status" hidden></p>
   <p id="viewer-status" role="status">Loading coverage tracks…</p>
-  <div id="igv"></div>
-  <h2>All 26 runs</h2>
+  <div class="browser-frame" role="region" aria-label="Genome browser" tabindex="0">
+    <div id="igv"></div>
+  </div>
+  <h2 id="all-runs">All 26 runs</h2>
   <p>Two air runs share BioSample SAMN33976212. A dash indicates that EsViritu returned no target row for the run.</p>
   <p id="table-status" role="status">Loading run table…</p>
-  <div class="table-scroll"><table id="runs" aria-label="EsViritu run results"></table></div>
+  <div class="ds-table-wrap" role="region" aria-labelledby="all-runs" tabindex="0">
+    <table class="ds-table" id="runs" aria-label="EsViritu run results"></table>
+  </div>
+  <footer class="ds-footer">
+    <p class="ds-source"><a href="https://github.com/dholab/common-densoviruses/tree/main/docs/07-minor-air/data">Viewer data on GitHub</a></p>
+    <a href="../">Common densoviruses</a>
+  </footer>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/igv@2.15.11/dist/igv.min.js"></script>
 <script>
