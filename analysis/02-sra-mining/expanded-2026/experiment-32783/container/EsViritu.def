@@ -1,0 +1,41 @@
+Bootstrap: docker
+From: quay.io/biocontainers/esviritu@sha256:e80eacd006de34fee38dbe52095ac7a5764377f5e4e412cdeeec31913ad1bccb
+
+%post
+    ca_bundle=/etc/ssl/certs/ca-certificates.crt
+    mkdir -p "$(dirname "$ca_bundle")"
+    curl --fail --location --retry 3 --output "$ca_bundle" https://curl.se/ca/cacert.pem
+    printf '796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe  %s\n' "$ca_bundle" | sha256sum -c -
+
+    sra_archive=/tmp/sratoolkit.3.4.1-ubuntu64.tar.gz
+    curl --fail --location --retry 3 \
+      --output "$sra_archive" \
+      https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.4.1/sratoolkit.3.4.1-ubuntu64.tar.gz
+    printf 'ec6e9056a2bfebcf23c6cd6e02951ef2  %s\n' "$sra_archive" | md5sum -c -
+    mkdir -p /opt
+    tar -xzf "$sra_archive" -C /opt
+    mv /opt/sratoolkit.3.4.1-ubuntu64 /opt/sratoolkit
+    rm -f "$sra_archive"
+
+%environment
+    export PATH=/opt/sratoolkit/bin:$PATH
+    export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+
+%test
+    test "$(EsViritu --version | grep -E '^1\.3\.4$' | tail -n 1)" = "1.3.4"
+    minimap2 --version
+    samtools --version
+    fastp --version
+    seqkit version
+    test -s /etc/ssl/certs/ca-certificates.crt
+    test "$(prefetch --version | awk 'NR == 1 {print $NF}')" = "3.4.1"
+    test "$(fasterq-dump --version | awk 'NR == 1 {print $NF}')" = "3.4.1"
+
+%labels
+    Experiment 32783
+    EsVirituVersion 1.3.4
+    SRAToolkitVersion 3.4.1
+    OCIManifestDigest sha256:e80eacd006de34fee38dbe52095ac7a5764377f5e4e412cdeeec31913ad1bccb
+    Purpose "Dual-pass virus screening of two priority ancient-DNA libraries"

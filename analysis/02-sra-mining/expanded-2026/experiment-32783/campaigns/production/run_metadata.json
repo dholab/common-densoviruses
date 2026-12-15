@@ -1,0 +1,26 @@
+{
+  "container_image": "/staging/groups/oconnor_group/32783/container/densovirus-sra-32783.sif",
+  "container_image_sha256": "7daba423721877c1b896f0e3bb391cd2eacea1709fb627637f1eb5d3377a91b3",
+  "counts": {
+    "completed": 7,
+    "queued": 1144,
+    "total": 1151
+  },
+  "manifest": "manifests/sra-runs.tsv",
+  "manifest_sha256": "63a0a18ebf547765f09753411acb8c740f401ee83cbe4d27563d59b2703ce21c",
+  "max_materialize": 200,
+  "queue_fields": [
+    "run_accession",
+    "preset",
+    "layout",
+    "cpus",
+    "memory_mb",
+    "disk_kib",
+    "expected_bytes",
+    "preset_flag",
+    "resource_flag"
+  ],
+  "reference": "references/densovirus.fasta",
+  "reference_sha256": "86d01e42cf48e777e2a1e1b14479c88cfcac6f8e4edf16a01ffe5069653039f9",
+  "staging_root": "/staging/groups/oconnor_group/32783"
+}

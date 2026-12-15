@@ -1,0 +1,49 @@
+{
+  "assignment": "descending-base-count/ascending-accession to lowest-total/ascending-shard-id",
+  "campaign": "kraken-core-nt-production",
+  "container_sha256": "577463de2bd1dc1567f99939ccf4687a337c05c838d37c8eec47fccf81648939",
+  "database_id": "core-nt-20251015",
+  "database_lock_sha256": "04d07434741c06bece5666f149a61995e8efb5ef98f5891bb0e4e0fe023f3654",
+  "max_materialize": 4,
+  "method_id": "b0b7e320689e43c2e58beb09523af0416a73a63336baacfe4ca5b392594f9b50",
+  "output_root": "/staging/groups/oconnor_group/32783/kraken-core-nt/production/kraken-2.1.5-577463de",
+  "pilot_sequence": [
+    [
+      "core-nt-001"
+    ],
+    [
+      "core-nt-002",
+      "core-nt-003"
+    ],
+    [
+      "core-nt-004",
+      "core-nt-005",
+      "core-nt-006",
+      "core-nt-007"
+    ]
+  ],
+  "rendered_at": "2026-11-02T08:28:18.674885+00:00",
+  "resources": {
+    "allowed_execute_duration_seconds": 86400,
+    "cpus": 8,
+    "disk_kib": 524288000,
+    "memory_mb": 491520
+  },
+  "retry_policy": {
+    "automatic_retries": 0,
+    "per_run_resume": "strict validated commit triple",
+    "periodic_release": false
+  },
+  "run_count": 768,
+  "schema": "kraken-core-nt-campaign-v1",
+  "shard_count": 32,
+  "source_manifest": "manifests/prjeb76548-runs.tsv",
+  "source_manifest_sha256": "96f8efa3835d206e52fb2b547b3eedc6132beb5eebab4af78b2e3b5eb38b1dbd",
+  "validated_smoke": {
+    "disk_kib": 336160223,
+    "independent_validation_cluster": 594759,
+    "maximum_resident_memory_mib": 157620,
+    "primary_cluster": 594654,
+    "wall_seconds": 4804
+  }
+}

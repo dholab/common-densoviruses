@@ -1,0 +1,28 @@
+{
+  "archive_sha256": "bcc8537b7d78fe851d85dfafa8244221afb99a131a2fc8db593741e6ded03ba6",
+  "database_digest": "72b90cb934bd43138e7bc4f9a1220ef7116d5ea9c0d40af8d5892e5f66de298b",
+  "error_category": "none",
+  "exit_code": 0,
+  "filter_sha256": "5ea66a77fa9d829b255ac3ed5e182837fe8c856519f02d243411b627630996e8",
+  "finished_at": "2026-10-25T02:41:18Z",
+  "min_align_length": 70,
+  "passes": {
+    "host_filtered": "complete",
+    "sensitivity": "complete"
+  },
+  "raw_exit_code": 0,
+  "resources": {
+    "cpus": 4,
+    "disk_kib": 31457280,
+    "expected_bytes": 278000000,
+    "memory_mb": 16384
+  },
+  "retryable": false,
+  "run_accession": "ERR13760299",
+  "stage": "complete",
+  "started_at": "2026-10-25T02:28:15Z",
+  "status": "success",
+  "tools": {
+    "EsViritu": "1.3.4"
+  }
+}

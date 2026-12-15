@@ -1,0 +1,10 @@
+{
+  "bytes": 8,
+  "endpoint": "count",
+  "path": "inputs/strong-densovirus-metadata/breadth-audit-addendum-count.tsv",
+  "requested_at_utc": "2026-11-03T04:17:10.467138+00:00",
+  "scope": "breadth-audit-addendum",
+  "sha256": "72384de72fc4f371f383b402d72c1969b0ebde741940aa51602dfc00d7ac263e",
+  "source": "ENA Portal API",
+  "url": "https://www.ebi.ac.uk/ena/portal/api/count?result=read_run&query=run_accession%3D%22SRR12179528%22+OR+run_accession%3D%22ERR16024393%22+OR+run_accession%3D%22ERR13998652%22+OR+run_accession%3D%22SRR9150765%22+OR+run_accession%3D%22SRR12244187%22+OR+run_accession%3D%22SRR23442248%22+OR+run_accession%3D%22SRR28250982%22+OR+run_accession%3D%22SRR896107%22+OR+run_accession%3D%22SRR10917245%22&format=tsv"
+}

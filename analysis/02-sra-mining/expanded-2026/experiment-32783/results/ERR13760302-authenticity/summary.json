@@ -1,0 +1,66 @@
+{
+  "coverage": {
+    "MN687954.1": {
+      "breadth_fraction": 0.0,
+      "covered_bases": 0,
+      "maximum_depth": 0,
+      "mean_depth": 0.0,
+      "reference_length": 5116
+    },
+    "MN968058.1": {
+      "breadth_fraction": 0.0,
+      "covered_bases": 0,
+      "maximum_depth": 0,
+      "mean_depth": 0.0,
+      "reference_length": 3044
+    },
+    "NC_076998.1": {
+      "breadth_fraction": 0.7935014963659683,
+      "covered_bases": 3712,
+      "maximum_depth": 37,
+      "mean_depth": 6.5119709277469005,
+      "reference_length": 4678
+    },
+    "OQ835745.1": {
+      "breadth_fraction": 0.0,
+      "covered_bases": 0,
+      "maximum_depth": 0,
+      "mean_depth": 0.0,
+      "reference_length": 6520
+    },
+    "PQ335166.1": {
+      "breadth_fraction": 0.0,
+      "covered_bases": 0,
+      "maximum_depth": 0,
+      "mean_depth": 0.0,
+      "reference_length": 5422
+    }
+  },
+  "filters": {
+    "minimum_mapq": 20,
+    "primary_alignments_only": true,
+    "terminal_positions": 10
+  },
+  "read_names": {
+    "distinct": 440,
+    "maximum_multiplicity": 1,
+    "repeated": 0
+  },
+  "record_counts": {
+    "included_primary": 440,
+    "low_mapq_primary": 155,
+    "secondary": 0,
+    "supplementary": 0,
+    "total": 595,
+    "unmapped": 0
+  },
+  "soft_clipped_bases": 2976,
+  "strand_counts": {
+    "forward": 241,
+    "reverse": 199
+  },
+  "terminal_eligible_alignments": {
+    "3p": 248,
+    "5p": 438
+  }
+}

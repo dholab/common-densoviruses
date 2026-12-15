@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BioSampleSet>
+  <BioSample accession="SAMN1" submission_date="2024-01-01">
+    <Description><Title>descriptive sample one</Title></Description>
+    <Owner><Name abbreviation="Example Center">Example Center Full Name</Name></Owner>
+    <Attributes>
+      <Attribute attribute_name="source name">blood plasma</Attribute>
+      <Attribute attribute_name="sample name">donor one</Attribute>
+    </Attributes>
+  </BioSample>
+  <BioSample accession="SAMN2" submission_date="2024-02-01">
+    <Description><Title>descriptive sample two</Title></Description>
+    <Attributes />
+  </BioSample>
+</BioSampleSet>

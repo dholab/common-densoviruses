@@ -1,0 +1,10 @@
+{
+  "bytes": 6135,
+  "endpoint": "search",
+  "path": "inputs/strong-densovirus-metadata/breadth-audit-addendum-runs.tsv",
+  "requested_at_utc": "2026-11-03T04:17:04.132837+00:00",
+  "scope": "breadth-audit-addendum",
+  "sha256": "7021360514ebf774fe268ea6255713eb04d9bd9253b0df8f1fb43708f228d2a6",
+  "source": "ENA Portal API",
+  "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&query=run_accession%3D%22SRR12179528%22+OR+run_accession%3D%22ERR16024393%22+OR+run_accession%3D%22ERR13998652%22+OR+run_accession%3D%22SRR9150765%22+OR+run_accession%3D%22SRR12244187%22+OR+run_accession%3D%22SRR23442248%22+OR+run_accession%3D%22SRR28250982%22+OR+run_accession%3D%22SRR896107%22+OR+run_accession%3D%22SRR10917245%22&format=tsv&fields=run_accession%2Cstudy_accession%2Csecondary_study_accession%2Csample_accession%2Csecondary_sample_accession%2Cexperiment_accession%2Csample_alias%2Csample_title%2Csample_description%2Cscientific_name%2Clibrary_name%2Clibrary_layout%2Clibrary_strategy%2Clibrary_source%2Clibrary_selection%2Cinstrument_platform%2Cinstrument_model%2Cread_count%2Cbase_count%2Cfastq_bytes%2Csra_bytes%2Ccell_type%2Ccell_line%2Ctissue_type%2Cisolation_source%2Chost_body_site%2Cenvironment_material%2Chost%2Chost_scientific_name%2Chost_tax_id%2Csex%2Cage%2Cdev_stage%2Cexperimental_protocol%2Clibrary_construction_protocol&limit=0"
+}

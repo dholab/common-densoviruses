@@ -1,0 +1,3 @@
+run_accession	layout	cpus	memory_mb	disk_kib	expected_bytes
+ERR13760299	SE	4	16384	31457280	278000000
+ERR13760302	SE	4	16384	31457280	379000000

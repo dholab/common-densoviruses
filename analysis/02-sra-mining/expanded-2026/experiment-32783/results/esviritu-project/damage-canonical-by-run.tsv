@@ -1,0 +1,1394 @@
+run_accession	accession	name	terminal_changes	terminal_opportunities	background_changes_positions_2_5	background_opportunities_positions_2_5	terminal_rate	background_rate_positions_2_5	terminal_to_background_enrichment	fisher_greater_p
+ERR13759537	NC_000898.1	Human betaherpesvirus 6B	0	1	0	6	0	0	NA	1
+ERR13759538	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13759538	NC_000898.1	Human betaherpesvirus 6B	0	6	1	29	0	0.0344827586207	0	1
+ERR13759541	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759542	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	0	0	1	NA	0	NA	1
+ERR13759542	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	1	0	0	NA	1
+ERR13759543	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759543	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759545	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	1	0	4	0	0	NA	1
+ERR13759546	NC_003977.2	Hepatitis B virus	0	1	0	2	0	0	NA	1
+ERR13759547	MF094130.1	High Island virus	1	1	0	2	1	0	inf	0.333333333333
+ERR13759547	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759550	LC150335.1	Hepatitis B virus	0	1	0	3	0	0	NA	1
+ERR13759550	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759551	MF094130.1	High Island virus	1	1	0	2	1	0	inf	0.333333333333
+ERR13759552	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13759553	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759554	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759554	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759554	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	4	8	0	11	0.5	0	inf	0.0180598555212
+ERR13759556	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759556	PP123786.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13759559	MF094130.1	High Island virus	2	11	1	31	0.181818181818	0.0322580645161	5.63636363636	0.162891986063
+ERR13759560	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759561	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759561	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	0	0	NA	NA	1
+ERR13759563	MN770770.1	TTV-like mini virus	0	0	0	1	NA	0	NA	1
+ERR13759566	MF094130.1	High Island virus	1	3	2	6	0.333333333333	0.333333333333	1	0.761904761905
+ERR13759566	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759567	NC_001664.4	Human betaherpesvirus 6A	2	7	0	20	0.285714285714	0	inf	0.0598290598291
+ERR13759568	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759570	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759571	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759573	MF094130.1	High Island virus	0	0	1	2	NA	0.5	NA	1
+ERR13759578	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759579	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759582	MF094130.1	High Island virus	0	0	1	2	NA	0.5	NA	1
+ERR13759584	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759588	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759588	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	3	NA	0	NA	1
+ERR13759589	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13759590	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13759590	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759591	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759594	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759595	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759595	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759596	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	5	0	18	0	0	NA	1
+ERR13759597	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759599	FJ904434.1	Hepatitis B virus	1	2	1	10	0.5	0.1	5	0.318181818182
+ERR13759599	KJ533386.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759599	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759599	NC_026144.1	Sewage-associated gemycircularvirus 4	0	3	0	19	0	0	NA	1
+ERR13759600	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759600	NC_026144.1	Sewage-associated gemycircularvirus 4	0	2	0	16	0	0	NA	1
+ERR13759601	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759601	NC_026144.1	Sewage-associated gemycircularvirus 4	0	6	0	20	0	0	NA	1
+ERR13759602	MN770077.1	TTV-like mini virus	0	1	0	1	0	0	NA	1
+ERR13759602	NC_026144.1	Sewage-associated gemycircularvirus 4	0	3	0	14	0	0	NA	1
+ERR13759603	NC_026144.1	Sewage-associated gemycircularvirus 4	0	2	0	10	0	0	NA	1
+ERR13759604	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759604	NC_026144.1	Sewage-associated gemycircularvirus 4	1	4	0	14	0.25	0	inf	0.222222222222
+ERR13759605	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759605	NC_026144.1	Sewage-associated gemycircularvirus 4	1	1	1	20	1	0.05	20	0.0952380952381
+ERR13759606	MT783405.1	Torque teno virus	0	0	0	3	NA	0	NA	1
+ERR13759606	NC_026144.1	Sewage-associated gemycircularvirus 4	0	7	1	44	0	0.0227272727273	0	1
+ERR13759607	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759607	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759607	NC_026144.1	Sewage-associated gemycircularvirus 4	1	4	0	25	0.25	0	inf	0.137931034483
+ERR13759608	NC_026144.1	Sewage-associated gemycircularvirus 4	2	4	0	20	0.5	0	inf	0.0217391304348
+ERR13759609	NC_026144.1	Sewage-associated gemycircularvirus 4	1	4	0	53	0.25	0	inf	0.0701754385965
+ERR13759610	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759612	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13759612	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759612	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	3	0	10	0	0	NA	1
+ERR13759613	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759613	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759614	MF094130.1	High Island virus	0	5	2	17	0	0.117647058824	0	1
+ERR13759614	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	4	0	9	0	0	NA	1
+ERR13759616	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13759618	MF094130.1	High Island virus	1	2	0	4	0.5	0	inf	0.333333333333
+ERR13759618	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759619	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759619	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	2	6	0	0.333333333333	0	1
+ERR13759620	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13759621	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759621	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	14	3	38	0	0.0789473684211	0	1
+ERR13759622	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759622	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759622	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	2	0	0	NA	1
+ERR13759622	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	11	0	0	NA	1
+ERR13759623	MF094130.1	High Island virus	0	9	1	23	0	0.0434782608696	0	1
+ERR13759623	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759623	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	15	2	61	0.133333333333	0.0327868852459	4.06666666667	0.172466338003
+ERR13759623	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	1	0	0	NA	1
+ERR13759624	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759624	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	9	1	24	0	0.0416666666667	0	1
+ERR13759624	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	2	0	3	0	0	NA	1
+ERR13759625	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13759626	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759626	MN769554.1	TTV-like mini virus	0	0	0	3	NA	0	NA	1
+ERR13759626	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759626	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	0	0	2	NA	0	NA	1
+ERR13759627	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	4	0	0	NA	1
+ERR13759628	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	2	0	0	NA	1
+ERR13759629	MF094130.1	High Island virus	2	5	0	4	0.4	0	inf	0.277777777778
+ERR13759630	MF094130.1	High Island virus	0	1	0	6	0	0	NA	1
+ERR13759630	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759630	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	11	0	0.0909090909091	0	1
+ERR13759631	MF094130.1	High Island virus	1	13	1	38	0.0769230769231	0.0263157894737	2.92307692308	0.44862745098
+ERR13759631	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	8	0	0	NA	1
+ERR13759632	MF094130.1	High Island virus	1	3	0	10	0.333333333333	0	inf	0.230769230769
+ERR13759632	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759633	MF094130.1	High Island virus	0	3	1	7	0	0.142857142857	0	1
+ERR13759633	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759634	MF094130.1	High Island virus	0	1	0	9	0	0	NA	1
+ERR13759634	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759634	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	14	0	40	0	0	NA	1
+ERR13759634	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	0	0	1	NA	0	NA	1
+ERR13759635	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13759635	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759635	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	1	5	0	16	0.2	0	inf	0.238095238095
+ERR13759635	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759636	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13759636	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759636	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	12	0	48	0	0	NA	1
+ERR13759636	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759636	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	2	0	0	NA	1
+ERR13759637	MF094130.1	High Island virus	0	1	0	8	0	0	NA	1
+ERR13759637	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	8	0	22	0	0	NA	1
+ERR13759638	MF094130.1	High Island virus	0	4	1	13	0	0.0769230769231	0	1
+ERR13759639	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759639	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	8	0	0	NA	1
+ERR13759639	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	2	NA	0	NA	1
+ERR13759639	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	6	0	38	0	0	NA	1
+ERR13759640	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	5	0	22	0	0	NA	1
+ERR13759641	MF094130.1	High Island virus	0	1	1	6	0	0.166666666667	0	1
+ERR13759641	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	2	NA	0	NA	1
+ERR13759641	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759641	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	7	0	0	NA	1
+ERR13759642	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13759642	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	1	31	0	0.0322580645161	0	1
+ERR13759643	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13759643	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	0	24	0.2	0	inf	0.172413793103
+ERR13759644	MF094130.1	High Island virus	2	7	0	21	0.285714285714	0	inf	0.0555555555556
+ERR13759644	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759644	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	3	0	0	NA	1
+ERR13759644	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759645	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759645	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759647	MF094130.1	High Island virus	2	4	0	6	0.5	0	inf	0.133333333333
+ERR13759647	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759647	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	6	0	0	NA	1
+ERR13759647	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	11	0	0	NA	1
+ERR13759648	MF094130.1	High Island virus	1	3	0	7	0.333333333333	0	inf	0.3
+ERR13759648	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759648	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	5	NA	0	NA	1
+ERR13759649	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13759649	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	6	0	0	NA	1
+ERR13759651	MF094130.1	High Island virus	0	3	0	15	0	0	NA	1
+ERR13759652	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759653	MF094130.1	High Island virus	0	1	0	7	0	0	NA	1
+ERR13759655	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759655	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	21	0	0	NA	1
+ERR13759655	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	2	0	0	NA	1
+ERR13759656	MF094130.1	High Island virus	1	1	0	5	1	0	inf	0.166666666667
+ERR13759656	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759656	MT797263.1	crane CRESS-DNA virus	0	0	0	1	NA	0	NA	1
+ERR13759656	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	9	0	47	0.111111111111	0	inf	0.160714285714
+ERR13759657	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759657	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759657	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	12	0	0	NA	1
+ERR13759658	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759658	NC_003977.2	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759658	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	6	0	33	0	0	NA	1
+ERR13759659	MF094130.1	High Island virus	0	2	1	16	0	0.0625	0	1
+ERR13759660	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13759660	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	3	NA	0	NA	1
+ERR13759661	MF094130.1	High Island virus	1	3	0	16	0.333333333333	0	inf	0.157894736842
+ERR13759661	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759661	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	4	0	0	NA	1
+ERR13759662	MF094130.1	High Island virus	0	2	0	12	0	0	NA	1
+ERR13759662	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759662	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	28	3	126	0	0.0238095238095	0	1
+ERR13759663	MF094130.1	High Island virus	1	3	0	5	0.333333333333	0	inf	0.375
+ERR13759663	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759663	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	4	0	0	NA	1
+ERR13759664	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759664	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	26	3	81	0.0769230769231	0.037037037037	2.07692307692	0.352085738792
+ERR13759664	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	0	0	2	NA	0	NA	1
+ERR13759665	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13759665	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	10	1	37	0	0.027027027027	0	1
+ERR13759668	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13759668	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759668	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	10	0	0	NA	1
+ERR13759669	MF094130.1	High Island virus	1	3	1	6	0.333333333333	0.166666666667	2	0.583333333333
+ERR13759670	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759670	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	4	NA	0	NA	1
+ERR13759670	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759671	MF094130.1	High Island virus	0	5	0	12	0	0	NA	1
+ERR13759671	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	12	0	0	NA	1
+ERR13759672	MF094130.1	High Island virus	0	2	1	4	0	0.25	0	1
+ERR13759672	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	9	0	0	NA	1
+ERR13759673	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13759673	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759674	AY161140.1	Hepatitis B virus	0	1	0	1	0	0	NA	1
+ERR13759674	MF094130.1	High Island virus	0	3	0	12	0	0	NA	1
+ERR13759674	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759675	MF094130.1	High Island virus	0	7	0	21	0	0	NA	1
+ERR13759675	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	2	0	0	NA	1
+ERR13759676	MF094130.1	High Island virus	0	0	0	8	NA	0	NA	1
+ERR13759677	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759677	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759677	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	3	0	0	NA	1
+ERR13759678	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759678	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	9	0	0	NA	1
+ERR13759679	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759680	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759680	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759680	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759681	MF094130.1	High Island virus	0	5	0	23	0	0	NA	1
+ERR13759682	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759683	MF094130.1	High Island virus	0	3	0	7	0	0	NA	1
+ERR13759683	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759683	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759683	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	12	2	36	0	0.0555555555556	0	1
+ERR13759684	MF094130.1	High Island virus	0	3	0	16	0	0	NA	1
+ERR13759684	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759684	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	1	13	0	0.0769230769231	0	1
+ERR13759685	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13759685	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759685	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	0	0	NA	NA	1
+ERR13759685	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	17	3	63	0.117647058824	0.047619047619	2.47058823529	0.286391822701
+ERR13759686	MF094130.1	High Island virus	0	4	1	12	0	0.0833333333333	0	1
+ERR13759686	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	1	0	0	NA	1
+ERR13759687	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13759687	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759687	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759687	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	1	0	2	0	0	NA	1
+ERR13759688	MF094130.1	High Island virus	0	0	1	5	NA	0.2	NA	1
+ERR13759688	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	11	NA	0	NA	1
+ERR13759689	MF094130.1	High Island virus	0	1	1	7	0	0.142857142857	0	1
+ERR13759690	MF094130.1	High Island virus	1	1	0	0	1	NA	NA	1
+ERR13759690	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	2	NA	0	NA	1
+ERR13759691	MF094130.1	High Island virus	1	2	0	4	0.5	0	inf	0.333333333333
+ERR13759692	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759692	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759692	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	1	6	0	0.166666666667	0	1
+ERR13759692	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	15	0	0	NA	1
+ERR13759692	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	0	0	1	NA	0	NA	1
+ERR13759693	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759693	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759693	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	1	10	0	0.1	0	1
+ERR13759695	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759695	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	2	24	0	0.0833333333333	0	1
+ERR13759696	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	16	1	91	0	0.010989010989	0	1
+ERR13759697	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759698	MF094130.1	High Island virus	0	1	1	4	0	0.25	0	1
+ERR13759698	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759698	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	2	0	0	NA	1
+ERR13759699	MF094130.1	High Island virus	1	2	0	1	0.5	0	inf	0.666666666667
+ERR13759700	MF094130.1	High Island virus	1	1	0	2	1	0	inf	0.333333333333
+ERR13759700	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	2	NA	0.5	NA	1
+ERR13759700	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759701	MF094130.1	High Island virus	0	3	1	8	0	0.125	0	1
+ERR13759701	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759701	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	10	0	0	NA	1
+ERR13759702	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	11	NA	0	NA	1
+ERR13759703	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13759703	NC_001457.1	Human papillomavirus 4	0	0	0	2	NA	0	NA	1
+ERR13759703	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	7	0	0	NA	1
+ERR13759703	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	0	0	NA	NA	1
+ERR13759703	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	4	1	14	0.25	0.0714285714286	3.5	0.40522875817
+ERR13759704	MF094130.1	High Island virus	0	5	0	14	0	0	NA	1
+ERR13759705	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759706	MF094130.1	High Island virus	0	3	0	2	0	0	NA	1
+ERR13759706	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	13	0	0	NA	1
+ERR13759706	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	2	NA	0.5	NA	1
+ERR13759706	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	4	0	9	0	0	NA	1
+ERR13759707	MF094130.1	High Island virus	0	5	1	8	0	0.125	0	1
+ERR13759707	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759707	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	4	0	16	0	0	NA	1
+ERR13759707	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	3	0	6	0	0	NA	1
+ERR13759708	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	5	0	0	NA	1
+ERR13759708	PP790594.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759708	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	3	0	0	NA	1
+ERR13759709	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13759709	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759709	PP445057.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759710	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759711	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759711	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	0	13	0.2	0	inf	0.277777777778
+ERR13759713	JN664921.1	Hepatitis B virus	1	3	0	10	0.333333333333	0	inf	0.230769230769
+ERR13759713	MF094130.1	High Island virus	2	3	0	12	0.666666666667	0	inf	0.0285714285714
+ERR13759713	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759714	MF094130.1	High Island virus	1	3	0	6	0.333333333333	0	inf	0.333333333333
+ERR13759715	MF094130.1	High Island virus	0	0	1	4	NA	0.25	NA	1
+ERR13759716	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759717	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	1	7	0.333333333333	0.142857142857	2.33333333333	0.533333333333
+ERR13759718	MF094130.1	High Island virus	1	8	1	21	0.125	0.047619047619	2.625	0.48275862069
+ERR13759718	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	6	NA	0	NA	1
+ERR13759719	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759719	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	3	0	13	0	0	NA	1
+ERR13759719	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759722	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759722	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	9	0	0	NA	1
+ERR13759723	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759724	MF094130.1	High Island virus	0	3	0	10	0	0	NA	1
+ERR13759724	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	25	0	0	NA	1
+ERR13759725	MF094130.1	High Island virus	2	13	1	49	0.153846153846	0.0204081632653	7.53846153846	0.108619777895
+ERR13759725	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759725	MT797261.1	crane CRESS-DNA virus	0	0	0	1	NA	0	NA	1
+ERR13759725	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	2	9	0	0.222222222222	0	1
+ERR13759725	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	6	55	2	226	0.109090909091	0.00884955752212	12.3272727273	0.000899351836159
+ERR13759726	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13759726	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759727	MF094130.1	High Island virus	0	3	0	7	0	0	NA	1
+ERR13759727	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	15	1	55	0.133333333333	0.0181818181818	7.33333333333	0.113810741688
+ERR13759728	MF094130.1	High Island virus	0	2	0	1	0	0	NA	1
+ERR13759728	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759728	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	12	3	39	0	0.0769230769231	0	1
+ERR13759730	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759730	MN770091.1	TTV-like mini virus	0	1	0	2	0	0	NA	1
+ERR13759730	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	6	0	6	0.5	0	inf	0.0909090909091
+ERR13759731	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759731	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	2	0	0	0	NA	NA	1
+ERR13759732	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759732	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759733	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759733	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759733	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	2	0	4	0.5	0	inf	0.333333333333
+ERR13759734	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13759734	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	7	NA	0	NA	1
+ERR13759735	MF094130.1	High Island virus	2	3	0	17	0.666666666667	0	inf	0.0157894736842
+ERR13759735	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759735	NC_001664.4	Human betaherpesvirus 6A	0	1	0	2	0	0	NA	1
+ERR13759735	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	5	0	0	NA	1
+ERR13759735	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759736	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759736	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759737	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759737	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	12	0	0	NA	1
+ERR13759738	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759738	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759738	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	22	2	88	0.0454545454545	0.0227272727273	2	0.491539245668
+ERR13759739	MF094130.1	High Island virus	0	3	0	10	0	0	NA	1
+ERR13759740	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759740	ON023025.1	Human parvovirus B19	1	2	0	2	0.5	0	inf	0.5
+ERR13759741	MN683707.1	Hepatitis B virus	0	2	0	2	0	0	NA	1
+ERR13759742	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759742	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759743	MF094130.1	High Island virus	1	5	1	10	0.2	0.1	2	0.571428571429
+ERR13759743	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759744	MF094130.1	High Island virus	0	14	0	44	0	0	NA	1
+ERR13759744	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759744	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	3	0	7	0	0	NA	1
+ERR13759747	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	1	23	3	103	0.0434782608696	0.0291262135922	1.49275362319	0.558275573539
+ERR13759747	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	0	0	1	NA	0	NA	1
+ERR13759748	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	23	4	76	0.130434782609	0.0526315789474	2.47826086957	0.201415036647
+ERR13759749	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13759749	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759750	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759750	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	14	1	50	0	0.02	0	1
+ERR13759751	MF094130.1	High Island virus	1	4	0	6	0.25	0	inf	0.4
+ERR13759751	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	1	4	NA	0.25	NA	1
+ERR13759752	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759752	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	7	0	17	0.142857142857	0	inf	0.291666666667
+ERR13759753	MF094130.1	High Island virus	1	2	0	2	0.5	0	inf	0.5
+ERR13759753	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	5	46	2	174	0.108695652174	0.0114942528736	9.45652173913	0.00496512337373
+ERR13759754	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13759754	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	5	40	1	176	0.125	0.00568181818182	22	0.000909773466107
+ERR13759755	MF094130.1	High Island virus	0	0	0	6	NA	0	NA	1
+ERR13759755	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759755	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	4	36	2	148	0.111111111111	0.0135135135135	8.22222222222	0.0140721824596
+ERR13759756	MF094130.1	High Island virus	1	2	0	9	0.5	0	inf	0.181818181818
+ERR13759756	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759756	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	5	37	2	140	0.135135135135	0.0142857142857	9.45945945946	0.00477938087489
+ERR13759757	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759760	MF094130.1	High Island virus	0	1	0	6	0	0	NA	1
+ERR13759761	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759761	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	3	0	18	0	0	NA	1
+ERR13759762	MF094130.1	High Island virus	1	6	0	18	0.166666666667	0	inf	0.25
+ERR13759762	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	3	0	10	0	0	NA	1
+ERR13759763	NC_003977.2	Hepatitis B virus	0	1	0	2	0	0	NA	1
+ERR13759763	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	1	2	0	4	0.5	0	inf	0.333333333333
+ERR13759764	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759764	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759765	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13759765	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759765	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	3	NA	0	NA	1
+ERR13759765	NC_038524.1	Human papillomavirus 175	0	0	0	2	NA	0	NA	1
+ERR13759766	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759766	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759766	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	15	1	70	0	0.0142857142857	0	1
+ERR13759766	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	2	0	0	NA	1
+ERR13759767	MF094130.1	High Island virus	2	9	3	23	0.222222222222	0.130434782609	1.7037037037	0.437152391546
+ERR13759767	MN379607.1	Chicken genomovirus mg4_1210 [tax adj: Genomoviridae]	0	1	0	4	0	0	NA	1
+ERR13759767	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	10	0	0	NA	1
+ERR13759767	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	1	4	0	15	0.25	0	inf	0.210526315789
+ERR13759768	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759768	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	5	0	22	0	0	NA	1
+ERR13759768	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	0	0	NA	NA	1
+ERR13759769	MF094130.1	High Island virus	1	1	0	4	1	0	inf	0.2
+ERR13759770	MF094130.1	High Island virus	0	1	1	2	0	0.5	0	1
+ERR13759770	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759770	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	2	0	5	0	0	NA	1
+ERR13759771	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759771	NC_024690.1	HCBI9.212 virus	1	6	0	15	0.166666666667	0	inf	0.285714285714
+ERR13759771	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	29	1	97	0.103448275862	0.0103092783505	10.0344827586	0.0377844217152
+ERR13759772	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759773	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759773	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	5	0	0	NA	1
+ERR13759774	MF094130.1	High Island virus	0	6	2	17	0	0.117647058824	0	1
+ERR13759774	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759774	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759775	GQ922004.1	Hepatitis B virus	0	1	0	0	0	NA	NA	1
+ERR13759775	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759775	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759776	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759776	MN765171.1	Human parvovirus B19	0	0	0	3	NA	0	NA	1
+ERR13759777	MF094130.1	High Island virus	0	4	0	9	0	0	NA	1
+ERR13759777	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759779	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13759780	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759781	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13759782	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759783	MF094130.1	High Island virus	0	3	0	7	0	0	NA	1
+ERR13759783	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	0	1	0	3	0	0	NA	1
+ERR13759784	MF094130.1	High Island virus	2	6	0	9	0.333333333333	0	inf	0.142857142857
+ERR13759784	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	1	2	0	9	0.5	0	inf	0.181818181818
+ERR13759784	NC_026165.1	Sewage-associated gemycircularvirus 9 | Sewage-associated gemycircularvirus 9 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 9 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759785	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759785	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759785	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	8	1	21	0	0.047619047619	0	1
+ERR13759786	MF094130.1	High Island virus	1	5	0	14	0.2	0	inf	0.263157894737
+ERR13759786	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759789	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759790	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759791	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759792	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759793	MF094130.1	High Island virus	0	9	1	34	0	0.0294117647059	0	1
+ERR13759793	MT797261.1	crane CRESS-DNA virus	0	1	0	2	0	0	NA	1
+ERR13759793	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	21	3	84	0.047619047619	0.0357142857143	1.33333333333	0.596358125027
+ERR13759794	MF094130.1	High Island virus	0	4	0	6	0	0	NA	1
+ERR13759795	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13759795	NC_007018.1	Human parvovirus 4 G1	0	0	0	1	NA	0	NA	1
+ERR13759795	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	3	0	7	0	0	NA	1
+ERR13759795	PQ576939.1	Sorex coronatus feces associated gemycircularvirus 10	1	7	0	27	0.142857142857	0	inf	0.205882352941
+ERR13759797	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13759798	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759799	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759801	MF094130.1	High Island virus	1	3	0	15	0.333333333333	0	inf	0.166666666667
+ERR13759801	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	15	0.333333333333	0	inf	0.166666666667
+ERR13759801	X70829.1	Human papillomavirus 65	0	1	0	1	0	0	NA	1
+ERR13759802	MF094130.1	High Island virus	0	4	0	13	0	0	NA	1
+ERR13759802	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	8	0	0	NA	1
+ERR13759803	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759803	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	12	0	56	0.0833333333333	0	inf	0.176470588235
+ERR13759804	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759804	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	13	3	62	0.153846153846	0.0483870967742	3.17948717949	0.204897334147
+ERR13759805	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759805	NC_003977.2	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759805	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	2	21	0.2	0.0952380952381	2.1	0.488461538462
+ERR13759806	MF094130.1	High Island virus	0	0	1	2	NA	0.5	NA	1
+ERR13759806	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	5	NA	0	NA	1
+ERR13759807	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759808	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759808	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	2	0	2	0.5	0	inf	0.5
+ERR13759809	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13759810	JN664921.1	Hepatitis B virus	0	1	0	3	0	0	NA	1
+ERR13759810	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759810	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	5	98	6	382	0.0510204081633	0.0157068062827	3.24829931973	0.0524567085922
+ERR13759811	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759811	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	4	0	26	0.25	0	inf	0.133333333333
+ERR13759814	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	6	0	0	NA	1
+ERR13759815	KF779353.1	Hepatitis B virus	0	0	0	9	NA	0	NA	1
+ERR13759815	MF094130.1	High Island virus	1	3	1	16	0.333333333333	0.0625	5.33333333333	0.298245614035
+ERR13759816	LT992444.1	Hepatitis B virus	0	1	0	7	0	0	NA	1
+ERR13759816	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	4	0	11	0.25	0	inf	0.266666666667
+ERR13759817	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13759817	OR947661.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759818	FJ904434.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759818	KF779353.1	Hepatitis B virus	0	0	0	3	NA	0	NA	1
+ERR13759818	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	1	0	0	NA	1
+ERR13759819	DQ399006.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759819	MF094130.1	High Island virus	1	1	0	1	1	0	inf	0.5
+ERR13759819	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	7	0	0	NA	1
+ERR13759820	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759820	MN771431.1	TTV-like mini virus	0	0	0	1	NA	0	NA	1
+ERR13759821	MF925366.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13759821	MN771228.1	TTV-like mini virus	0	1	0	1	0	0	NA	1
+ERR13759822	LT992444.1	Hepatitis B virus	0	2	0	6	0	0	NA	1
+ERR13759823	PP123820.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759824	KJ533385.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13759825	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759826	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759826	NC_003977.2	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759826	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	13	176	14	754	0.0738636363636	0.0185676392573	3.97808441558	0.000443903437941
+ERR13759827	DQ399006.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759827	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759828	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	7	0	0	NA	1
+ERR13759829	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759829	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	8	0	24	0	0	NA	1
+ERR13759829	PP123820.1	Hepatitis B virus	0	0	0	5	NA	0	NA	1
+ERR13759830	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759831	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	17	0	61	0.0588235294118	0	inf	0.217948717949
+ERR13759832	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13759833	NC_014096.1	Torque teno virus 15 [tax adj: Anelloviridae]	1	1	0	0	1	NA	NA	1
+ERR13759833	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759834	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759835	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759835	MH229781.1	Piscine orthoreovirus 3	0	1	0	1	0	0	NA	1
+ERR13759835	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759835	MN771499.1	TTV-like mini virus	0	1	0	0	0	NA	NA	1
+ERR13759837	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759837	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	14	0	0	NA	1
+ERR13759838	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759839	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759839	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	8	0	0	NA	1
+ERR13759840	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13759840	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759841	MF094130.1	High Island virus	1	1	0	3	1	0	inf	0.25
+ERR13759841	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759842	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759842	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	1	1	NA	1	NA	1
+ERR13759843	MF094130.1	High Island virus	0	1	0	9	0	0	NA	1
+ERR13759844	MF094130.1	High Island virus	0	2	1	4	0	0.25	0	1
+ERR13759844	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759844	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759845	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759846	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759846	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759847	MF094130.1	High Island virus	0	5	0	13	0	0	NA	1
+ERR13759847	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759847	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	1	18	0	0.0555555555556	0	1
+ERR13759848	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	6	0	0.166666666667	0	1
+ERR13759848	NC_030139.1	Sewage associated gemycircularvirus 3	0	1	0	3	0	0	NA	1
+ERR13759850	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759851	MF094130.1	High Island virus	0	0	0	6	NA	0	NA	1
+ERR13759851	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	4	NA	0	NA	1
+ERR13759852	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13759852	NC_003391.1	Camelpox virus [tax adj: Orthopoxvirus]	0	0	0	2	NA	0	NA	1
+ERR13759853	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759853	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759853	NC_026144.1	Sewage-associated gemycircularvirus 4	0	1	0	1	0	0	NA	1
+ERR13759854	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759854	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759855	MF094130.1	High Island virus	0	0	1	1	NA	1	NA	1
+ERR13759857	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	12	0	0	NA	1
+ERR13759858	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759858	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	6	119	12	454	0.0504201680672	0.0264317180617	1.90756302521	0.148989199752
+ERR13759859	BK066647.1	Papillomavirus homo7424	0	0	0	1	NA	0	NA	1
+ERR13759859	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759859	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	37	7	150	0.027027027027	0.0466666666667	0.579150579151	0.835009740603
+ERR13759860	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	11	0	0	NA	1
+ERR13759861	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759862	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759863	MF094130.1	High Island virus	2	9	1	21	0.222222222222	0.047619047619	4.66666666667	0.206896551724
+ERR13759863	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	12	0	0	NA	1
+ERR13759864	MF094130.1	High Island virus	0	5	0	18	0	0	NA	1
+ERR13759864	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	11	2	45	0.181818181818	0.0444444444444	4.09090909091	0.169362084456
+ERR13759865	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759865	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759866	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759866	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759866	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	2	0	0.5	0	1
+ERR13759867	MF094130.1	High Island virus	0	1	0	6	0	0	NA	1
+ERR13759868	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759869	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	1	13	0	0.0769230769231	0	1
+ERR13759870	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13759870	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759870	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759873	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13759873	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	3	0	0	NA	1
+ERR13759874	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759874	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	2	1	2	0.5	0.5	1	0.833333333333
+ERR13759875	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759876	MF094130.1	High Island virus	1	1	0	0	1	NA	NA	1
+ERR13759877	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759877	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	7	0	0	NA	1
+ERR13759878	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759878	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759879	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	0	15	0	0	NA	1
+ERR13759880	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759880	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759880	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	7	NA	0	NA	1
+ERR13759881	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759881	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	8	0	0	NA	1
+ERR13759882	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759882	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759883	NC_038496.1	Gemycircularvirus C1c	0	0	0	1	NA	0	NA	1
+ERR13759884	MF094130.1	High Island virus	0	11	0	43	0	0	NA	1
+ERR13759884	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759885	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759886	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759887	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759887	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759887	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	21	0	0.047619047619	0	1
+ERR13759888	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759888	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	16	2	68	0.0625	0.0294117647059	2.125	0.474035514882
+ERR13759889	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	1	11	0	0.0909090909091	0	1
+ERR13759890	MF094130.1	High Island virus	0	1	1	6	0	0.166666666667	0	1
+ERR13759890	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	6	0	0	NA	1
+ERR13759891	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	40	5	155	0.05	0.0322580645161	1.55	0.438991702163
+ERR13759892	FR848326.1	Torque teno virus	0	1	0	5	0	0	NA	1
+ERR13759893	MF094130.1	High Island virus	0	6	2	17	0	0.117647058824	0	1
+ERR13759893	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759893	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	4	99	2	353	0.040404040404	0.0056657223796	7.13131313131	0.0227169191851
+ERR13759894	KC774461.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13759894	LT992441.1	Hepatitis B virus	1	2	0	4	0.5	0	inf	0.333333333333
+ERR13759894	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13759894	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	2	13	0	0.153846153846	0	1
+ERR13759895	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759895	OR947661.1	Hepatitis B virus	0	0	0	3	NA	0	NA	1
+ERR13759897	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759897	MH464831.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13759897	MN768562.1	Torque teno virus	1	2	0	1	0.5	0	inf	0.666666666667
+ERR13759898	MF094130.1	High Island virus	1	5	0	16	0.2	0	inf	0.238095238095
+ERR13759899	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	12	0	49	0	0	NA	1
+ERR13759900	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13759901	AF297620.1	Hepatitis B virus	0	2	1	11	0	0.0909090909091	0	1
+ERR13759901	MF094130.1	High Island virus	0	2	0	12	0	0	NA	1
+ERR13759902	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	6	74	9	319	0.0810810810811	0.0282131661442	2.87387387387	0.0438504154289
+ERR13759903	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759903	MH464831.1	Hepatitis B virus	0	0	0	4	NA	0	NA	1
+ERR13759903	MZ043027.1	Hepatitis B virus	0	1	0	1	0	0	NA	1
+ERR13759903	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759904	LT992444.1	Hepatitis B virus	0	2	0	4	0	0	NA	1
+ERR13759904	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759904	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	4	0	0.25	0	1
+ERR13759905	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759905	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	13	0	0	NA	1
+ERR13759905	OR947661.1	Hepatitis B virus	1	4	0	9	0.25	0	inf	0.307692307692
+ERR13759906	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759906	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	9	197	20	822	0.0456852791878	0.0243309002433	1.87766497462	0.0884383995703
+ERR13759907	FM955841.1	Human papillomavirus 105	0	0	0	2	NA	0	NA	1
+ERR13759907	MZ043027.1	Hepatitis B virus	0	0	0	4	NA	0	NA	1
+ERR13759907	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759908	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759909	MF094130.1	High Island virus	1	3	0	18	0.333333333333	0	inf	0.142857142857
+ERR13759910	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13759910	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759911	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759911	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759911	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	6	0	8	0.166666666667	0	inf	0.428571428571
+ERR13759911	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	4	0	13	0	0	NA	1
+ERR13759912	MF094130.1	High Island virus	0	1	0	7	0	0	NA	1
+ERR13759912	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759913	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759913	NC_004442.1	Canine minute virus	0	1	0	0	0	NA	NA	1
+ERR13759913	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	11	0	0	NA	1
+ERR13759914	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759914	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	8	2	11	0	0.181818181818	0	1
+ERR13759915	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759915	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	75	7	297	0.0266666666667	0.023569023569	1.13142857143	0.571153526421
+ERR13759917	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759917	MN770811.1	TTV-like mini virus	0	0	0	4	NA	0	NA	1
+ERR13759917	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	17	6	110	0	0.0545454545455	0	1
+ERR13759918	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13759918	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	4	65	5	226	0.0615384615385	0.0221238938053	2.78153846154	0.116268940638
+ERR13759919	MF094130.1	High Island virus	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759919	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759920	MF094130.1	High Island virus	2	8	0	12	0.25	0	inf	0.147368421053
+ERR13759920	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	1	25	0.2	0.04	5	0.310344827586
+ERR13759921	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	34	2	105	0.0294117647059	0.0190476190476	1.54411764706	0.571998383521
+ERR13759922	MF094130.1	High Island virus	0	1	1	9	0	0.111111111111	0	1
+ERR13759922	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	21	361	30	1435	0.0581717451524	0.0209059233449	2.78254847645	0.000388961091197
+ERR13759923	MF094130.1	High Island virus	0	2	0	16	0	0	NA	1
+ERR13759923	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	9	1	45	0	0.0222222222222	0	1
+ERR13759924	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13759925	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759926	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759926	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	2	27	0	0.0740740740741	0	1
+ERR13759927	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759927	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	2	0	0	NA	1
+ERR13759928	MF094130.1	High Island virus	0	1	0	8	0	0	NA	1
+ERR13759928	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759928	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	5	0	0	NA	1
+ERR13759930	MF094130.1	High Island virus	0	3	0	8	0	0	NA	1
+ERR13759930	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	4	0	0	NA	1
+ERR13759933	MF094130.1	High Island virus	1	3	0	7	0.333333333333	0	inf	0.3
+ERR13759933	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	4	0	0	NA	1
+ERR13759934	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	23	0	0	NA	1
+ERR13759935	MN774952.1	Torque teno midi virus	0	0	0	3	NA	0	NA	1
+ERR13759936	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759936	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13759937	MF094130.1	High Island virus	1	1	0	2	1	0	inf	0.333333333333
+ERR13759937	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759937	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	6	0	0	NA	1
+ERR13759938	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	9	0	0	NA	1
+ERR13759939	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759939	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759939	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	3	0	0	NA	1
+ERR13759940	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759940	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	3	NA	0	NA	1
+ERR13759941	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759942	AY161140.1	Hepatitis B virus	1	1	0	0	1	NA	NA	1
+ERR13759942	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759942	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13759943	AF297620.1	Hepatitis B virus	0	1	0	4	0	0	NA	1
+ERR13759943	MF094130.1	High Island virus	1	5	0	16	0.2	0	inf	0.238095238095
+ERR13759944	MF094130.1	High Island virus	1	6	0	12	0.166666666667	0	inf	0.333333333333
+ERR13759945	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13759945	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	11	0	0.0909090909091	0	1
+ERR13759946	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13759947	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759947	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	9	0	22	0	0	NA	1
+ERR13759948	MF094130.1	High Island virus	0	0	1	3	NA	0.333333333333	NA	1
+ERR13759948	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759948	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	28	4	122	0.0357142857143	0.0327868852459	1.08928571429	0.649614615469
+ERR13759949	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	0	13	0	0	NA	1
+ERR13759949	NC_031450.1	Parus major densovirus	0	1	0	5	0	0	NA	1
+ERR13759950	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13759950	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759950	NC_001716.2	Human betaherpesvirus 7	0	1	0	2	0	0	NA	1
+ERR13759951	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759951	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	12	0	0	NA	1
+ERR13759952	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	2	0	0	NA	1
+ERR13759953	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13759953	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759953	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	7	228	17	862	0.030701754386	0.0197215777262	1.55675954592	0.220116161175
+ERR13759954	MF094130.1	High Island virus	0	6	0	13	0	0	NA	1
+ERR13759955	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	4	0	3	0.25	0	inf	0.571428571429
+ERR13759956	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759957	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759957	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759959	MF094130.1	High Island virus	0	2	1	5	0	0.2	0	1
+ERR13759959	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13759960	MF094130.1	High Island virus	0	1	0	11	0	0	NA	1
+ERR13759960	NC_026144.1	Sewage-associated gemycircularvirus 4	0	1	0	1	0	0	NA	1
+ERR13759960	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	32	1	127	0.0625	0.00787401574803	7.9375	0.10337121725
+ERR13759961	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13759961	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13759962	MF094130.1	High Island virus	0	4	1	13	0	0.0769230769231	0	1
+ERR13759962	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759962	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759963	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13759963	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759964	MF094130.1	High Island virus	1	1	0	3	1	0	inf	0.25
+ERR13759964	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	13	0	0.0769230769231	0	1
+ERR13759965	MF094130.1	High Island virus	0	3	1	12	0	0.0833333333333	0	1
+ERR13759965	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759965	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	0	0	NA	NA	1
+ERR13759965	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759966	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13759966	MH939401.1	Plant associated genomovirus 9	0	0	0	2	NA	0	NA	1
+ERR13759966	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759966	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	9	3	36	0.111111111111	0.0833333333333	1.33333333333	0.604651162791
+ERR13759966	X74466.1	human papillomavirus 12	0	1	0	2	0	0	NA	1
+ERR13759967	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759968	MF094130.1	High Island virus	0	8	0	23	0	0	NA	1
+ERR13759968	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	8	1	13	0.125	0.0769230769231	1.625	0.628571428571
+ERR13759969	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759970	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13759972	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759973	MF094130.1	High Island virus	0	1	0	6	0	0	NA	1
+ERR13759973	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759973	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	9	0	0	NA	1
+ERR13759974	MF094130.1	High Island virus	0	1	0	18	0	0	NA	1
+ERR13759974	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	45	6	174	0.0222222222222	0.0344827586207	0.644444444444	0.805141710337
+ERR13759975	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759975	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	4	0	0	NA	1
+ERR13759976	MF094130.1	High Island virus	0	1	1	8	0	0.125	0	1
+ERR13759977	MF094130.1	High Island virus	0	2	1	6	0	0.166666666667	0	1
+ERR13759977	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759977	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	8	0	0	NA	1
+ERR13759978	MF094130.1	High Island virus	0	2	0	13	0	0	NA	1
+ERR13759978	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759979	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	4	NA	0	NA	1
+ERR13759981	MF094130.1	High Island virus	0	0	0	7	NA	0	NA	1
+ERR13759981	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	10	0	0	NA	1
+ERR13759982	MF094130.1	High Island virus	1	5	0	15	0.2	0	inf	0.25
+ERR13759982	NC_004290.1	Acheta domestica densovirus	0	0	0	2	NA	0	NA	1
+ERR13759982	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	7	NA	0	NA	1
+ERR13759983	MF094130.1	High Island virus	1	3	0	12	0.333333333333	0	inf	0.2
+ERR13759983	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759983	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	9	1	0	inf	0.1
+ERR13759983	OR947661.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13759984	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759985	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759985	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13759986	MF094130.1	High Island virus	1	14	0	47	0.0714285714286	0	inf	0.229508196721
+ERR13759986	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	25	1	87	0.04	0.0114942528736	3.48	0.398166023166
+ERR13759987	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13759987	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	13	2	25	0.0769230769231	0.08	0.961538461538	0.727358937885
+ERR13759989	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13759989	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13759990	AY161140.1	Hepatitis B virus	0	1	0	2	0	0	NA	1
+ERR13759990	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759990	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	7	0.333333333333	0	inf	0.3
+ERR13759991	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759992	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13759992	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13759995	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13759995	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	6	0	0	NA	1
+ERR13759996	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759997	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13759997	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	14	0	0	NA	1
+ERR13759998	EF422221.1	Human papillomavirus 107	0	1	0	0	0	NA	NA	1
+ERR13759998	MF094130.1	High Island virus	0	1	1	7	0	0.142857142857	0	1
+ERR13759998	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	1	7	NA	0.142857142857	NA	1
+ERR13759999	MF094130.1	High Island virus	1	4	0	7	0.25	0	inf	0.363636363636
+ERR13759999	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13759999	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	2	NA	0	NA	1
+ERR13759999	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	9	0	0	NA	1
+ERR13760000	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760000	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760001	MF094130.1	High Island virus	0	1	1	5	0	0.2	0	1
+ERR13760001	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	5	0	0	NA	1
+ERR13760002	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760002	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13760002	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	4	1	0	inf	0.2
+ERR13760003	MF094130.1	High Island virus	0	3	1	9	0	0.111111111111	0	1
+ERR13760003	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	1	10	0.2	0.1	2	0.571428571429
+ERR13760004	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	8	0	26	0.25	0	inf	0.0499108734403
+ERR13760005	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760005	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760005	ON023025.1	Human parvovirus B19	0	2	0	3	0	0	NA	1
+ERR13760006	MF094130.1	High Island virus	0	3	0	7	0	0	NA	1
+ERR13760006	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	9	0	0	NA	1
+ERR13760007	MF094130.1	High Island virus	0	1	1	6	0	0.166666666667	0	1
+ERR13760007	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760007	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760008	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13760008	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760008	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760009	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760010	MF094130.1	High Island virus	0	6	1	8	0	0.125	0	1
+ERR13760010	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760010	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	8	0	26	0	0	NA	1
+ERR13760011	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760011	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	14	0	0	NA	1
+ERR13760012	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760012	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	1	14	0	0.0714285714286	0	1
+ERR13760013	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760013	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760013	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	1	12	0	0.0833333333333	0	1
+ERR13760014	MF094130.1	High Island virus	0	3	0	10	0	0	NA	1
+ERR13760014	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760015	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13760015	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760015	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	4	0.333333333333	0	inf	0.428571428571
+ERR13760016	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760016	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760016	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	16	0.333333333333	0	inf	0.157894736842
+ERR13760017	MF094130.1	High Island virus	1	1	0	1	1	0	inf	0.5
+ERR13760017	NC_015150.1	Human polyomavirus 9	0	0	0	1	NA	0	NA	1
+ERR13760017	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	30	1	117	0.1	0.00854700854701	11.7	0.0269080234834
+ERR13760018	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13760018	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760019	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13760019	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760020	MF094130.1	High Island virus	0	4	0	9	0	0	NA	1
+ERR13760020	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	5	1	21	0.2	0.047619047619	4.2	0.353846153846
+ERR13760021	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760021	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	7	0	0	NA	1
+ERR13760022	MF094130.1	High Island virus	0	6	0	16	0	0	NA	1
+ERR13760022	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760022	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	2	NA	0	NA	1
+ERR13760023	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760024	MF094130.1	High Island virus	0	2	1	8	0	0.125	0	1
+ERR13760025	MF094130.1	High Island virus	1	1	0	1	1	0	inf	0.5
+ERR13760025	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760025	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760026	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760026	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760026	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760027	MF094130.1	High Island virus	1	6	0	12	0.166666666667	0	inf	0.333333333333
+ERR13760027	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	12	2	60	0.0833333333333	0.0333333333333	2.5	0.426224010731
+ERR13760028	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760029	MF094130.1	High Island virus	0	4	0	9	0	0	NA	1
+ERR13760029	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760029	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	8	0	0	NA	1
+ERR13760030	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760030	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760031	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760032	MF094130.1	High Island virus	0	3	0	12	0	0	NA	1
+ERR13760032	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	43	1	120	0.046511627907	0.00833333333333	5.58139534884	0.170346660344
+ERR13760034	AB331651.1	Bos taurus papillomavirus 10	0	0	0	1	NA	0	NA	1
+ERR13760034	MF094130.1	High Island virus	0	10	1	27	0	0.037037037037	0	1
+ERR13760034	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	8	0	39	0	0	NA	1
+ERR13760035	MF094130.1	High Island virus	0	5	0	12	0	0	NA	1
+ERR13760035	MH939383.1	Plant associated genomovirus 9	0	3	0	7	0	0	NA	1
+ERR13760035	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760035	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	8	0	0	NA	1
+ERR13760036	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13760036	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	21	0	0	NA	1
+ERR13760037	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760037	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760038	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760039	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	1	4	NA	0.25	NA	1
+ERR13760040	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	2	11	0	0.181818181818	0	1
+ERR13760041	MF094130.1	High Island virus	0	3	2	5	0	0.4	0	1
+ERR13760041	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	18	1	50	0	0.02	0	1
+ERR13760042	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760042	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760042	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	19	0	0	NA	1
+ERR13760043	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13760043	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760045	LC778005.1	hepatitis B virus genotype A [tax adj: Hepatitis B virus]	0	1	0	2	0	0	NA	1
+ERR13760045	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760046	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760046	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760046	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	14	3	55	0	0.0545454545455	0	1
+ERR13760047	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760049	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760049	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760050	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760050	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760050	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760051	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13760051	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	0	1	NA	NA	1
+ERR13760051	NC_026808.1	Mongoose feces-associated gemycircularvirus b | Mongoose feces-associated gemycircularvirus b [tax adj: Genomoviridae]	0	3	0	12	0	0	NA	1
+ERR13760052	MF094130.1	High Island virus	0	3	0	8	0	0	NA	1
+ERR13760052	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760052	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760053	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13760053	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760053	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	12	0	0	NA	1
+ERR13760054	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760054	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760055	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13760055	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760056	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13760057	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13760057	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	12	4	35	0	0.114285714286	0	1
+ERR13760058	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760058	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	1	21	0	0.047619047619	0	1
+ERR13760059	MF094130.1	High Island virus	1	7	0	17	0.142857142857	0	inf	0.291666666667
+ERR13760059	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760059	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	1	11	0	0.0909090909091	0	1
+ERR13760060	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13760060	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	13	0	0.0769230769231	0	1
+ERR13760062	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760062	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	5	NA	0	NA	1
+ERR13760063	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760063	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	4	49	2	207	0.0816326530612	0.00966183574879	8.44897959184	0.0133668345692
+ERR13760064	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	29	0	0	NA	1
+ERR13760065	MF094130.1	High Island virus	0	4	0	6	0	0	NA	1
+ERR13760065	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760066	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13760067	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760068	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760068	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760068	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	9	0	0	NA	1
+ERR13760070	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760070	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	10	0	65	0	0	NA	1
+ERR13760071	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	56	2	201	0.0357142857143	0.00995024875622	3.58928571429	0.207782202544
+ERR13760072	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760073	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760073	MZ097627.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13760073	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	2	0	0	NA	1
+ERR13760074	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760074	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760075	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	6	NA	0	NA	1
+ERR13760076	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13760076	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	5	0	0	NA	1
+ERR13760077	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760078	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760078	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	9	1	21	0.333333333333	0.047619047619	7	0.0689655172414
+ERR13760078	NC_030447.1	Gemycircularvirus HV-GcV1	0	1	0	1	0	0	NA	1
+ERR13760079	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760081	MF094130.1	High Island virus	0	3	0	13	0	0	NA	1
+ERR13760081	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760081	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	39	5	134	0.0512820512821	0.0373134328358	1.37435897436	0.494702601702
+ERR13760082	MF094130.1	High Island virus	1	3	1	12	0.333333333333	0.0833333333333	4	0.371428571429
+ERR13760082	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13760082	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	13	0	0	NA	1
+ERR13760083	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760083	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760083	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760084	MF094130.1	High Island virus	0	5	0	22	0	0	NA	1
+ERR13760084	NC_026163.1	Sewage-associated gemycircularvirus-7a [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus-7a [tax adj: Sewage derived gemycircularvirus 1] | Sewage-associated gemycircularvirus-7a [tax adj: Sewage-associated gemycircularvirus 1]	0	1	0	1	0	0	NA	1
+ERR13760084	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	15	416	27	1671	0.0360576923077	0.016157989228	2.23157051282	0.0118262182833
+ERR13760085	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760085	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	22	1	50	0.0909090909091	0.02	4.54545454545	0.219483568075
+ERR13760086	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760087	MF094130.1	High Island virus	0	8	1	18	0	0.0555555555556	0	1
+ERR13760087	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760088	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760088	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760088	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	16	2	58	0.0625	0.0344827586207	1.8125	0.52400345551
+ERR13760089	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760089	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760089	MN770341.1	TTV-like mini virus	0	2	0	0	0	NA	NA	1
+ERR13760089	MN771181.1	TTV-like mini virus	0	0	0	2	NA	0	NA	1
+ERR13760090	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760090	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13760090	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	1	8	0	0.125	0	1
+ERR13760091	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13760091	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	74	7	242	0.0405405405405	0.0289256198347	1.40154440154	0.426990959857
+ERR13760092	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760092	NC_020498.1	TTV-like mini virus	0	1	0	0	0	NA	NA	1
+ERR13760093	MF094130.1	High Island virus	0	6	1	21	0	0.047619047619	0	1
+ERR13760093	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760093	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	14	0.333333333333	0	inf	0.176470588235
+ERR13760094	MF094130.1	High Island virus	0	3	0	12	0	0	NA	1
+ERR13760094	NC_006273.2	Human betaherpesvirus 5	0	0	0	3	NA	0	NA	1
+ERR13760094	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	15	1	62	0.133333333333	0.0161290322581	8.26666666667	0.0952153110048
+ERR13760095	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760095	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	3	0	17	0.333333333333	0	inf	0.15
+ERR13760096	MF094130.1	High Island virus	0	7	0	24	0	0	NA	1
+ERR13760096	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13760096	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	17	NA	0	NA	1
+ERR13760097	MF094130.1	High Island virus	0	4	0	6	0	0	NA	1
+ERR13760097	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760097	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760098	MF094130.1	High Island virus	1	1	0	3	1	0	inf	0.25
+ERR13760098	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	44	2	199	0.0227272727273	0.0100502512563	2.26136363636	0.452296128645
+ERR13760100	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760100	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760100	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760101	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760101	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	12	0	39	0	0	NA	1
+ERR13760102	MF094130.1	High Island virus	0	2	0	10	0	0	NA	1
+ERR13760102	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	11	0	27	0.0909090909091	0	inf	0.289473684211
+ERR13760103	MF094130.1	High Island virus	0	1	0	10	0	0	NA	1
+ERR13760103	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	14	1	54	0.0714285714286	0.0185185185185	3.85714285714	0.37181738367
+ERR13760104	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760104	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760104	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	12	0	0	NA	1
+ERR13760105	MF094130.1	High Island virus	0	5	2	11	0	0.181818181818	0	1
+ERR13760106	MF094130.1	High Island virus	0	2	1	15	0	0.0666666666667	0	1
+ERR13760107	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760107	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760107	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	3	0	6	0.666666666667	0	inf	0.0833333333333
+ERR13760110	MF094130.1	High Island virus	0	4	1	18	0	0.0555555555556	0	1
+ERR13760110	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760111	MN771177.1	TTV-like mini virus	0	0	0	2	NA	0	NA	1
+ERR13760112	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13760114	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760115	MF094130.1	High Island virus	1	10	0	24	0.1	0	inf	0.294117647059
+ERR13760115	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760115	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	15	0	47	0	0	NA	1
+ERR13760116	MF094130.1	High Island virus	0	2	0	13	0	0	NA	1
+ERR13760116	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	6	0	0	NA	1
+ERR13760117	MF094130.1	High Island virus	1	4	1	6	0.25	0.166666666667	1.5	0.666666666667
+ERR13760117	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	1	29	0	0.0344827586207	0	1
+ERR13760118	MF094130.1	High Island virus	0	12	1	48	0	0.0208333333333	0	1
+ERR13760118	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	9	0	0	NA	1
+ERR13760119	MF094130.1	High Island virus	0	2	1	9	0	0.111111111111	0	1
+ERR13760119	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	27	0	99	0	0	NA	1
+ERR13760120	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13760120	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	6	1	21	0.166666666667	0.047619047619	3.5	0.401709401709
+ERR13760121	NC_010277.2	Merkel cell polyomavirus	0	0	0	1	NA	0	NA	1
+ERR13760123	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	0	0	NA	NA	1
+ERR13760124	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13760124	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760124	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	12	0	0	NA	1
+ERR13760125	MF094130.1	High Island virus	0	13	0	37	0	0	NA	1
+ERR13760125	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760125	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	11	347	17	1407	0.0317002881844	0.0120824449183	2.62366502797	0.0130442444791
+ERR13760126	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760127	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	0	21	0	0	NA	1
+ERR13760129	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	10	0	0	NA	1
+ERR13760130	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760130	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	31	0	0	NA	1
+ERR13760131	MF094130.1	High Island virus	0	6	1	15	0	0.0666666666667	0	1
+ERR13760131	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	6	148	11	579	0.0405405405405	0.0189982728843	2.13390663391	0.110568847169
+ERR13760132	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13760133	MF094130.1	High Island virus	2	5	0	10	0.4	0	inf	0.0952380952381
+ERR13760133	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760133	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	24	2	95	0.0416666666667	0.0210526315789	1.97916666667	0.494501842458
+ERR13760134	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13760134	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	14	0	0	NA	1
+ERR13760135	MF094130.1	High Island virus	0	2	1	4	0	0.25	0	1
+ERR13760135	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	22	2	104	0.0454545454545	0.0192307692308	2.36363636364	0.440540706605
+ERR13760136	MF094130.1	High Island virus	1	3	0	11	0.333333333333	0	inf	0.214285714286
+ERR13760136	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760137	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760137	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760137	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	11	0	0	NA	1
+ERR13760138	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760138	NC_009333.1	Human gammaherpesvirus 8	0	0	0	1	NA	0	NA	1
+ERR13760138	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	1	1	NA	1	NA	1
+ERR13760139	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760139	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	10	1	0	inf	0.0909090909091
+ERR13760140	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760140	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	6	0	0.166666666667	0	1
+ERR13760141	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760142	MF094130.1	High Island virus	1	2	0	5	0.5	0	inf	0.285714285714
+ERR13760142	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	0	1	NA	NA	1
+ERR13760143	AB493828.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13760143	MF094130.1	High Island virus	0	4	0	8	0	0	NA	1
+ERR13760143	MZ097627.1	Hepatitis B virus	0	0	0	2	NA	0	NA	1
+ERR13760143	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	5	1	22	0.4	0.0454545454545	8.8	0.0786324786325
+ERR13760144	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760145	MF094130.1	High Island virus	0	0	0	8	NA	0	NA	1
+ERR13760145	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760146	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13760146	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760146	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	2	0	0	NA	1
+ERR13760147	MF094130.1	High Island virus	1	4	0	15	0.25	0	inf	0.210526315789
+ERR13760147	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760147	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760148	MF094130.1	High Island virus	0	4	0	8	0	0	NA	1
+ERR13760149	MF094130.1	High Island virus	0	2	0	16	0	0	NA	1
+ERR13760149	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760149	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	7	0	0	NA	1
+ERR13760150	MF094130.1	High Island virus	0	4	0	18	0	0	NA	1
+ERR13760151	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760151	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760152	MF094130.1	High Island virus	0	4	0	10	0	0	NA	1
+ERR13760152	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760153	MF094130.1	High Island virus	0	0	0	4	NA	0	NA	1
+ERR13760153	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	5	0	0	NA	1
+ERR13760154	MF094130.1	High Island virus	0	6	0	18	0	0	NA	1
+ERR13760154	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760155	MF094130.1	High Island virus	0	3	0	13	0	0	NA	1
+ERR13760155	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760155	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	2	0	0.5	0	1
+ERR13760156	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13760157	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760157	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760157	NC_001576.1	human papillomavirus 10	0	0	0	5	NA	0	NA	1
+ERR13760158	MF094130.1	High Island virus	1	1	0	3	1	0	inf	0.25
+ERR13760158	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760158	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760159	MF094130.1	High Island virus	2	4	0	10	0.5	0	inf	0.0659340659341
+ERR13760159	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760160	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760160	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760160	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	1	0	0	NA	1
+ERR13760161	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13760162	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760163	MF094130.1	High Island virus	1	6	0	9	0.166666666667	0	inf	0.4
+ERR13760163	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	4	NA	0	NA	1
+ERR13760164	MF094130.1	High Island virus	1	1	0	4	1	0	inf	0.2
+ERR13760165	MF094130.1	High Island virus	0	0	1	7	NA	0.142857142857	NA	1
+ERR13760166	MF094130.1	High Island virus	0	3	0	6	0	0	NA	1
+ERR13760167	MF094130.1	High Island virus	0	4	0	10	0	0	NA	1
+ERR13760167	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760168	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13760169	MF094130.1	High Island virus	0	9	1	20	0	0.05	0	1
+ERR13760170	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760171	MF094130.1	High Island virus	0	6	0	15	0	0	NA	1
+ERR13760171	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760172	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13760172	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760172	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	2	10	0	0.2	0	1
+ERR13760173	MF094130.1	High Island virus	0	0	0	7	NA	0	NA	1
+ERR13760173	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760173	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	8	NA	0	NA	1
+ERR13760174	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13760175	MF094130.1	High Island virus	1	1	0	3	1	0	inf	0.25
+ERR13760175	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760175	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	2	1	0	inf	0.333333333333
+ERR13760176	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760177	MF094130.1	High Island virus	1	4	2	9	0.25	0.222222222222	1.125	0.706293706294
+ERR13760177	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760178	MF094130.1	High Island virus	0	4	0	11	0	0	NA	1
+ERR13760178	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760179	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760179	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760180	MF094130.1	High Island virus	2	17	1	52	0.117647058824	0.0192307692308	6.11764705882	0.14795587281
+ERR13760181	MF094130.1	High Island virus	0	1	0	7	0	0	NA	1
+ERR13760182	MF094130.1	High Island virus	0	2	1	6	0	0.166666666667	0	1
+ERR13760182	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760183	MF094130.1	High Island virus	0	0	0	5	NA	0	NA	1
+ERR13760183	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760184	MF094130.1	High Island virus	0	0	0	12	NA	0	NA	1
+ERR13760184	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760185	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13760185	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760185	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	6	0	0.166666666667	0	1
+ERR13760186	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760186	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760187	MF094130.1	High Island virus	0	4	0	8	0	0	NA	1
+ERR13760188	MF094130.1	High Island virus	0	2	0	13	0	0	NA	1
+ERR13760188	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760189	MF094130.1	High Island virus	0	3	0	8	0	0	NA	1
+ERR13760189	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760190	MF094130.1	High Island virus	1	6	0	29	0.166666666667	0	inf	0.171428571429
+ERR13760191	MF094130.1	High Island virus	0	0	0	7	NA	0	NA	1
+ERR13760192	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13760193	MF094130.1	High Island virus	0	2	0	4	0	0	NA	1
+ERR13760194	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760195	MF094130.1	High Island virus	0	1	1	2	0	0.5	0	1
+ERR13760195	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760196	MF094130.1	High Island virus	0	1	0	5	0	0	NA	1
+ERR13760197	MF094130.1	High Island virus	0	3	0	8	0	0	NA	1
+ERR13760198	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13760198	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760199	MF094130.1	High Island virus	0	0	0	6	NA	0	NA	1
+ERR13760199	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	8	NA	0	NA	1
+ERR13760200	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760200	MN727300.2	avian paramyxovirus 1	0	0	0	2	NA	0	NA	1
+ERR13760201	MF094130.1	High Island virus	0	3	0	3	0	0	NA	1
+ERR13760201	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	4	NA	0	NA	1
+ERR13760202	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760203	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13760203	NC_026164.1	Sewage derived gemycircularvirus 1 | Sewage derived gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage derived gemycircularvirus 1 [tax adj: Sewage-associated gemycircularvirus 1]	0	0	0	1	NA	0	NA	1
+ERR13760204	MF094130.1	High Island virus	0	3	0	3	0	0	NA	1
+ERR13760204	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760205	MF094130.1	High Island virus	1	5	0	12	0.2	0	inf	0.294117647059
+ERR13760205	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760205	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	0	1	NA	NA	1
+ERR13760206	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760206	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760206	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	1	10	0	0.1	0	1
+ERR13760207	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760208	MF094130.1	High Island virus	1	2	0	3	0.5	0	inf	0.4
+ERR13760208	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760208	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	13	2	44	0	0.0454545454545	0	1
+ERR13760209	MF094130.1	High Island virus	0	2	0	2	0	0	NA	1
+ERR13760210	MF094130.1	High Island virus	0	2	0	3	0	0	NA	1
+ERR13760210	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760210	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	1	18	0	0.0555555555556	0	1
+ERR13760212	MF094130.1	High Island virus	0	3	0	4	0	0	NA	1
+ERR13760212	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	4	0	0	NA	1
+ERR13760213	MF094130.1	High Island virus	0	1	0	0	0	NA	NA	1
+ERR13760213	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	0	1	NA	NA	1
+ERR13760214	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760214	MW567979.1	Hepatitis B virus	0	0	0	3	NA	0	NA	1
+ERR13760216	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760217	MF094130.1	High Island virus	2	11	0	35	0.181818181818	0	inf	0.0531400966184
+ERR13760218	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760218	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	6	3	41	0.166666666667	0.0731707317073	2.27777777778	0.432231659799
+ERR13760220	MF094130.1	High Island virus	1	1	0	0	1	NA	NA	1
+ERR13760221	MF094130.1	High Island virus	1	3	1	14	0.333333333333	0.0714285714286	4.66666666667	0.330882352941
+ERR13760222	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760223	MF094130.1	High Island virus	1	4	0	11	0.25	0	inf	0.266666666667
+ERR13760223	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760225	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13760227	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760227	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	1	20	0	0.05	0	1
+ERR13760228	MF094130.1	High Island virus	1	6	1	28	0.166666666667	0.0357142857143	4.66666666667	0.326203208556
+ERR13760228	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760228	OR947661.1	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13760229	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760229	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	56	4	176	0.0535714285714	0.0227272727273	2.35714285714	0.223431956463
+ERR13760230	MF094130.1	High Island virus	0	3	0	15	0	0	NA	1
+ERR13760230	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760230	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760231	MF094130.1	High Island virus	0	4	2	18	0	0.111111111111	0	1
+ERR13760231	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	5	0	24	0	0	NA	1
+ERR13760232	MF094130.1	High Island virus	0	14	0	53	0	0	NA	1
+ERR13760232	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	5	157	8	546	0.031847133758	0.014652014652	2.17356687898	0.14203909059
+ERR13760233	MF094130.1	High Island virus	0	2	1	7	0	0.142857142857	0	1
+ERR13760233	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760233	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	37	1	187	0.0810810810811	0.00534759358289	15.1621621622	0.014875819248
+ERR13760234	MF094130.1	High Island virus	0	0	0	3	NA	0	NA	1
+ERR13760234	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	16	0	0.0625	0	1
+ERR13760235	MF094130.1	High Island virus	0	2	0	8	0	0	NA	1
+ERR13760235	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760235	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	10	0	0	NA	1
+ERR13760236	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760236	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760237	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760237	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760238	MF094130.1	High Island virus	0	1	1	9	0	0.111111111111	0	1
+ERR13760239	MF094130.1	High Island virus	0	9	0	25	0	0	NA	1
+ERR13760239	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	3	83	5	312	0.0361445783133	0.0160256410256	2.25542168675	0.224232283153
+ERR13760240	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760240	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760240	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	2	11	0	0.181818181818	0	1
+ERR13760241	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760241	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760241	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	62	6	285	0.0161290322581	0.0210526315789	0.766129032258	0.751223369052
+ERR13760242	MF094130.1	High Island virus	1	11	0	43	0.0909090909091	0	inf	0.203703703704
+ERR13760242	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760242	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	0	17	0	0	NA	1
+ERR13760243	MF094130.1	High Island virus	1	3	1	8	0.333333333333	0.125	2.66666666667	0.490909090909
+ERR13760244	MF094130.1	High Island virus	1	16	0	43	0.0625	0	inf	0.271186440678
+ERR13760244	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	8	0	26	0	0	NA	1
+ERR13760245	MF094130.1	High Island virus	0	7	0	23	0	0	NA	1
+ERR13760245	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760245	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	10	226	10	850	0.0442477876106	0.0117647058824	3.7610619469	0.00347767040209
+ERR13760246	MF094130.1	High Island virus	0	5	0	8	0	0	NA	1
+ERR13760246	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760247	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760247	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	52	5	173	0.0384615384615	0.028901734104	1.33076923077	0.509134345465
+ERR13760248	MF094130.1	High Island virus	0	1	1	4	0	0.25	0	1
+ERR13760249	MF094130.1	High Island virus	2	7	0	18	0.285714285714	0	inf	0.07
+ERR13760249	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	3	1	0	inf	0.25
+ERR13760250	MF094130.1	High Island virus	0	5	1	17	0	0.0588235294118	0	1
+ERR13760250	NC_003977.2	Hepatitis B virus	0	0	0	1	NA	0	NA	1
+ERR13760250	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	20	1	63	0	0.015873015873	0	1
+ERR13760251	MF094130.1	High Island virus	1	5	0	26	0.2	0	inf	0.161290322581
+ERR13760251	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760251	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	9	0	0	NA	1
+ERR13760251	NC_075336.1	Giant panda associated gemycircularvirus	0	8	0	34	0	0	NA	1
+ERR13760252	MF094130.1	High Island virus	2	11	2	33	0.181818181818	0.0606060606061	3	0.256462199173
+ERR13760252	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760252	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	4	16	3	61	0.25	0.0491803278689	5.08333333333	0.0307696737279
+ERR13760253	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	13	0	0	NA	1
+ERR13760254	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760255	MF094130.1	High Island virus	0	3	0	26	0	0	NA	1
+ERR13760255	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760255	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	12	0	0	NA	1
+ERR13760256	MF094130.1	High Island virus	0	1	1	3	0	0.333333333333	0	1
+ERR13760256	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	17	0	0	NA	1
+ERR13760257	MF094130.1	High Island virus	0	2	0	7	0	0	NA	1
+ERR13760257	MH939432.1	Plant associated genomovirus 18	0	1	0	1	0	0	NA	1
+ERR13760257	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760257	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	0	9	0	0	NA	1
+ERR13760258	MF094130.1	High Island virus	0	8	0	31	0	0	NA	1
+ERR13760258	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760258	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	8	0	0	NA	1
+ERR13760259	MF094130.1	High Island virus	1	4	0	17	0.25	0	inf	0.190476190476
+ERR13760259	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	68	5	293	0.0294117647059	0.0170648464164	1.72352941176	0.391553240967
+ERR13760260	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760260	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	1	6	0	0.166666666667	0	1
+ERR13760261	MF094130.1	High Island virus	0	6	1	22	0	0.0454545454545	0	1
+ERR13760261	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	5	0	0	NA	1
+ERR13760262	MF094130.1	High Island virus	1	5	0	17	0.2	0	inf	0.227272727273
+ERR13760262	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760262	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	2	NA	0	NA	1
+ERR13760263	MF094130.1	High Island virus	0	1	0	4	0	0	NA	1
+ERR13760264	MF094130.1	High Island virus	2	5	1	24	0.4	0.0416666666667	9.6	0.0684181718664
+ERR13760264	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	2	0	1	0.5	0	inf	0.666666666667
+ERR13760265	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760265	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760265	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760266	MF094130.1	High Island virus	0	9	1	24	0	0.0416666666667	0	1
+ERR13760266	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760266	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	33	4	109	0.030303030303	0.0366972477064	0.825757575758	0.739264709976
+ERR13760267	MF094130.1	High Island virus	0	0	0	2	NA	0	NA	1
+ERR13760267	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	3	NA	0	NA	1
+ERR13760268	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760268	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760268	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	3	2	23	0	0.0869565217391	0	1
+ERR13760269	MF094130.1	High Island virus	0	2	0	5	0	0	NA	1
+ERR13760269	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760270	MF094130.1	High Island virus	1	5	0	8	0.2	0	inf	0.384615384615
+ERR13760270	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760270	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	74	3	310	0	0.00967741935484	0	1
+ERR13760272	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760272	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	6	0	24	0	0	NA	1
+ERR13760273	MF094130.1	High Island virus	0	2	0	9	0	0	NA	1
+ERR13760273	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760273	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	5	0	0	NA	1
+ERR13760274	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760274	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760274	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	21	1	60	0.0952380952381	0.0166666666667	5.71428571429	0.163267698078
+ERR13760275	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760275	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760275	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	1	0	0	NA	1
+ERR13760276	MF094130.1	High Island virus	0	1	0	1	0	0	NA	1
+ERR13760276	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760276	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	1	12	0	0.0833333333333	0	1
+ERR13760277	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	10	0	48	0.1	0	inf	0.172413793103
+ERR13760278	MF094130.1	High Island virus	1	1	0	2	1	0	inf	0.333333333333
+ERR13760278	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	2	0	0	NA	1
+ERR13760279	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13760279	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760279	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	7	0	19	0	0	NA	1
+ERR13760280	MF094130.1	High Island virus	0	1	0	3	0	0	NA	1
+ERR13760280	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	2	0	11	0	0	NA	1
+ERR13760281	MF094130.1	High Island virus	0	6	1	18	0	0.0555555555556	0	1
+ERR13760281	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760281	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	6	0	19	0.166666666667	0	inf	0.24
+ERR13760282	MF094130.1	High Island virus	0	8	0	18	0	0	NA	1
+ERR13760283	MF094130.1	High Island virus	0	6	0	11	0	0	NA	1
+ERR13760283	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	4	0	5	0.25	0	inf	0.444444444444
+ERR13760284	MF094130.1	High Island virus	1	1	1	1	1	1	1	1
+ERR13760284	MH229781.1	Piscine orthoreovirus 3	0	0	0	2	NA	0	NA	1
+ERR13760284	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	48	2	205	0.0208333333333	0.00975609756098	2.13541666667	0.469500128603
+ERR13760286	MF094130.1	High Island virus	0	2	1	11	0	0.0909090909091	0	1
+ERR13760286	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760286	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	16	346	20	1443	0.0462427745665	0.01386001386	3.33641618497	0.000453442420884
+ERR13760287	MF094130.1	High Island virus	1	5	1	11	0.2	0.0909090909091	2.2	0.541666666667
+ERR13760287	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760287	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	10	1	39	0	0.025641025641	0	1
+ERR13760288	MF094130.1	High Island virus	0	0	0	1	NA	0	NA	1
+ERR13760288	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	21	0	0	NA	1
+ERR13760289	MF094130.1	High Island virus	1	7	0	10	0.142857142857	0	inf	0.411764705882
+ERR13760289	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	0	0	1	NA	0	NA	1
+ERR13760290	MF094130.1	High Island virus	1	3	0	10	0.333333333333	0	inf	0.230769230769
+ERR13760290	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760291	MF094130.1	High Island virus	0	3	0	5	0	0	NA	1
+ERR13760291	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760291	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	13	194	10	739	0.0670103092784	0.0135317997294	4.95206185567	0.000149402464319
+ERR13760292	MF094130.1	High Island virus	0	4	0	18	0	0	NA	1
+ERR13760292	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760294	MF094130.1	High Island virus	0	1	0	9	0	0	NA	1
+ERR13760294	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	9	0	27	0	0	NA	1
+ERR13760295	MF094130.1	High Island virus	0	8	1	31	0	0.0322580645161	0	1
+ERR13760295	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760295	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	1	0	3	0	0	NA	1
+ERR13760296	MF094130.1	High Island virus	2	11	1	36	0.181818181818	0.0277777777778	6.54545454545	0.132284921369
+ERR13760296	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	4	0	27	0	0	NA	1
+ERR13760297	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760298	MN727300.2	avian paramyxovirus 1	0	0	0	1	NA	0	NA	1
+ERR13760299	MF094130.1	High Island virus	0	1	0	2	0	0	NA	1
+ERR13760299	MN769098.1	Hetorquevirus hominid2	0	1	0	0	0	NA	NA	1
+ERR13760299	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	0	10	1	45	0	0.0222222222222	0	1
+ERR13760299	NC_076998.1	Human CSF-associated densovirus	68	1925	40	7600	0.0353246753247	0.00526315789474	6.71168831169	2.74408967689e-22
+ERR13760300	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	2	24	0	85	0.0833333333333	0	inf	0.0468909276249
+ERR13760301	MF094130.1	High Island virus	0	2	0	6	0	0	NA	1
+ERR13760301	NC_026254.1	Sewage-associated gemycircularvirus 1 | Sewage-associated gemycircularvirus 1 [tax adj: Gemycircularvirus] | Sewage-associated gemycircularvirus 1 [tax adj: robinz virus RP_380]	1	1	0	0	1	NA	NA	1
+ERR13760301	NC_076998.1	Human CSF-associated densovirus	0	0	0	3	NA	0	NA	1
+ERR13760302	NC_076998.1	Human CSF-associated densovirus	0	34	0	209	0	0	NA	1

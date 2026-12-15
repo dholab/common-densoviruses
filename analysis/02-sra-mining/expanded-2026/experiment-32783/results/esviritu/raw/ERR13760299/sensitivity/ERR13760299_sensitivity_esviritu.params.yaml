@@ -1,0 +1,21 @@
+CPU: 4
+DB: /staging/groups/oconnor_group/32783/esviritu/db/v3.2.4
+DEDUP: false
+FILTER_DIR: /usr/local/lib/python3.14/site-packages/EsViritu
+FILTER_SEQS: false
+KEEP: false
+MINAL: 70
+MMK: 50M
+MM_SET: sr
+OUTPUT_DIR: results
+QUAL: false
+READS:
+- /var/lib/condor/execute/slot2/dir_1534427/scratch/ERR13760299.esviritu.XXFZuwfb/fastq/ERR13760299.fastq
+READ_FMT: unpaired
+SAMPLE: ERR13760299_sensitivity
+TEMP_DIR: /var/lib/condor/execute/slot2/dir_1534427/scratch/ERR13760299.esviritu.XXFZuwfb/temp/sensitivity
+c_workdir: /var/lib/condor/execute/slot2/dir_1534427/scratch/ERR13760299.esviritu.XXFZuwfb/passes/sensitivity
+log_file: /var/lib/condor/execute/slot2/dir_1534427/scratch/ERR13760299.esviritu.XXFZuwfb/passes/sensitivity/results/ERR13760299_sensitivity_esviritu.log
+spthresh: 0.9
+subspthresh: 0.95
+version: 1.3.4

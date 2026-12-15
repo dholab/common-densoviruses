@@ -1,0 +1,4 @@
+sha256	bytes	source_root	source_path	remote_path
+a57830c9298afa7ad47d17dda028a5916e531854ffbed36d38ea49581f55bc87	1926	repository	labkey-metadata-deposit.manifest.tsv	labkey-metadata-deposit.manifest.tsv
+e0731b1c69990047f5b9d9c95ea60c0442d768a3347b39f201f51b01e9aeeadc	1407	repository	labkey-metadata-deposit.verified.tsv	labkey-metadata-deposit.verified.tsv
+fe532787e58495eee8e3c47e4f77005e80736d6eed5cce6e143679749e1157a7	206	repository	labkey-metadata-deposit.sha256	labkey-metadata-deposit.sha256

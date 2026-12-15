@@ -1,0 +1,10 @@
+{
+  "bytes": 955,
+  "endpoint": "search",
+  "path": "inputs/strong-densovirus-metadata/PRJNA322666-runs.tsv",
+  "requested_at_utc": "2026-11-03T03:51:28.204340+00:00",
+  "scope": "PRJNA322666",
+  "sha256": "ccad179a29b59abac6bc22444adf24586897a7059e11d0191ff9a0afdb37ae63",
+  "source": "ENA Portal API",
+  "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&query=study_accession%3D%22PRJNA322666%22&format=tsv&fields=run_accession%2Cstudy_accession%2Csecondary_study_accession%2Csample_accession%2Csecondary_sample_accession%2Cexperiment_accession%2Csample_alias%2Csample_title%2Csample_description%2Cscientific_name%2Clibrary_name%2Clibrary_layout%2Clibrary_strategy%2Clibrary_source%2Clibrary_selection%2Cinstrument_platform%2Cinstrument_model%2Cread_count%2Cbase_count%2Cfastq_bytes%2Csra_bytes%2Ccell_type%2Ccell_line%2Ctissue_type%2Cisolation_source%2Chost_body_site%2Cenvironment_material&limit=0"
+}

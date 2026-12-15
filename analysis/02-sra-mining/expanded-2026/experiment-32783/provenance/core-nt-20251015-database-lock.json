@@ -1,0 +1,30 @@
+{
+  "database": "core-nt-20251015",
+  "files": {
+    "database75mers.kmer_distrib": {
+      "bytes": 317099347,
+      "sha256": "82c9023aada03e0a12bb62a3c9820403be0a1cee1859bffebd835380f520a8fa"
+    },
+    "hash.k2d": {
+      "bytes": 339523187596,
+      "sha256": "6343f9c818fe8ae8a1c28797cfef226379d062bfae92c0ca3e72d817a2c96fea"
+    },
+    "opts.k2d": {
+      "bytes": 64,
+      "sha256": "009f668e5244e8ea8a76845c73e8c289f3b406a905bf7c3736ad42b7578dd3a0"
+    },
+    "taxo.k2d": {
+      "bytes": 197472191,
+      "sha256": "36f1ef1f3aca59fd28d771f2441e5535fb84f28ef8b18c4f9bfaf1c6e48c464e"
+    }
+  },
+  "schema": "kraken-core-nt-database-lock-v1",
+  "source": {
+    "archive_bytes": 263961481154,
+    "archive_md5": "0ae08edc9b7b351959a5af6f3ad817f4",
+    "archive_name": "k2_core_nt_20251015.tar.gz",
+    "archive_sha256": "543fbe21eab96481ebdc01070913657eb1f96d5a6321a8661de25ea9ecd005eb",
+    "database_path": "/staging/groups/oconnor_group/32740/ref/k2/core-nt-20251015/index",
+    "extraction_provenance_sha256": "c3bddb6f6a2584c43317f55f38a3617b5b1f001100a4cd7c45318ccdfa81fd84"
+  }
+}

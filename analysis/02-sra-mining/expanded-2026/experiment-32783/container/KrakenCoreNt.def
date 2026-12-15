@@ -1,0 +1,63 @@
+Bootstrap: docker
+Stage: kraken2_fixed
+From: quay.io/biocontainers/kraken2@sha256:3fc4bff398ade0eba6674cc60d1de4879a26ec0e8f0ef0c27dc8decbed167db4
+
+Bootstrap: docker
+Stage: final
+From: quay.io/biocontainers/bracken@sha256:a951fb8ecb7aa9301513a96b87981aecb878aa798d0c3f0af476b3cbedd2f856
+
+%files from kraken2_fixed
+    /usr/local/share/kraken2-2.1.5-0 /opt/kraken2-2.1.5
+    /usr/local/lib/libstdc++.so.6.0.33 /opt/kraken2-2.1.5/lib/libstdc++.so.6.0.33
+    /usr/local/lib/libgomp.so.1.0.0 /opt/kraken2-2.1.5/lib/libgomp.so.1.0.0
+    /usr/local/lib/libgcc_s.so.1 /opt/kraken2-2.1.5/lib/libgcc_s.so.1
+
+%post
+    ca_bundle=/etc/ssl/certs/ca-certificates.crt
+    mkdir -p "$(dirname "$ca_bundle")"
+    curl --fail --location --retry 3 --output "$ca_bundle" https://curl.se/ca/cacert.pem
+    printf '796f1389bfea13c0ed78f663b765baaff54a508e5483786bd6ece73c5e3e3cbe  %s\n' "$ca_bundle" | sha256sum -c -
+
+    sra_archive=/tmp/sratoolkit.3.4.1-ubuntu64.tar.gz
+    curl --fail --location --retry 3 \
+      --output "$sra_archive" \
+      https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.4.1/sratoolkit.3.4.1-ubuntu64.tar.gz
+    printf 'ec6e9056a2bfebcf23c6cd6e02951ef2  %s\n' "$sra_archive" | md5sum -c -
+    mkdir -p /opt
+    tar -xzf "$sra_archive" -C /opt
+    mv /opt/sratoolkit.3.4.1-ubuntu64 /opt/sratoolkit
+    rm -f "$sra_archive"
+
+    for command in kraken2 kraken2-build kraken2-inspect; do
+      rm -f "/usr/local/bin/$command"
+      ln -s "/opt/kraken2-2.1.5/libexec/$command" "/usr/local/bin/$command"
+    done
+    ln -s libstdc++.so.6.0.33 /opt/kraken2-2.1.5/lib/libstdc++.so.6
+    ln -s libgomp.so.1.0.0 /opt/kraken2-2.1.5/lib/libgomp.so.1
+
+%environment
+    export PATH=/opt/sratoolkit/bin:/opt/conda/bin:$PATH
+    export LD_LIBRARY_PATH=/opt/kraken2-2.1.5/lib:$LD_LIBRARY_PATH
+    export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
+    export LC_ALL=C.UTF-8
+    export LANG=C.UTF-8
+
+%test
+    test "$(kraken2 --version | head -n 1)" = "Kraken version 2.1.5"
+    test "$(bracken -v 2>&1 | head -n 1)" = "Bracken v3.0.1"
+    test "$(prefetch --version | awk 'NR == 1 {print $NF}')" = "3.4.1"
+    test "$(fasterq-dump --version | awk 'NR == 1 {print $NF}')" = "3.4.1"
+    test -s /etc/ssl/certs/ca-certificates.crt
+    python --version
+    tar --version
+    test "$(printf test | sha256sum | awk '{print $1}')" = "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+
+%labels
+    Experiment 32783
+    Purpose "Kraken2 core-nt and Bracken smoke/production runtime"
+    Kraken2Version 2.1.5
+    Kraken2OCIManifestDigest sha256:3fc4bff398ade0eba6674cc60d1de4879a26ec0e8f0ef0c27dc8decbed167db4
+    BrackenPackageVersion 3.1--h9948957_0
+    BrackenReportedVersion 3.0.1
+    SRAToolkitVersion 3.4.1
+    OCIManifestDigest sha256:a951fb8ecb7aa9301513a96b87981aecb878aa798d0c3f0af476b3cbedd2f856

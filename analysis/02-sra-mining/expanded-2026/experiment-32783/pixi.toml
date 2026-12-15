@@ -1,0 +1,27 @@
+[workspace]
+authors = ["DHO-CHTC <dhoconno@wisc.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "32783-densovirus-sra"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+test = { cmd = "pytest -q && bash tests/test_worker.sh && bash tests/test_esviritu_worker.sh && bash tests/test_esviritu_project_worker.sh && bash tests/test_kraken_core_nt_worker.sh && bash tests/test_kraken_core_nt_shard_restart.sh && bash tests/test_worker_integration.sh", env = { PYTHONPATH = "src" } }
+render = { cmd = "python scripts/render_campaign.py --campaign production", env = { PYTHONPATH = "src" } }
+render-esviritu = { cmd = "python scripts/render_esviritu_campaign.py", env = { PYTHONPATH = "src" } }
+render-esviritu-project = { cmd = "python scripts/render_esviritu_project_campaign.py", env = { PYTHONPATH = "src" } }
+damage-esviritu-help = { cmd = "python scripts/summarize_esviritu_bam.py --help", env = { PYTHONPATH = "src" } }
+reconcile = { cmd = "python scripts/reconcile_campaign.py --allow-pending", env = { PYTHONPATH = "src" } }
+summarize-esviritu-project = { cmd = "python scripts/summarize_esviritu_project.py", env = { PYTHONPATH = "src" } }
+report = { cmd = "python scripts/build_report.py", env = { PYTHONPATH = "src" } }
+
+[dependencies]
+python = ">=3.12,<3.13"
+pytest = ">=8,<9"
+minimap2 = ">=2.30,<3"
+samtools = ">=1.22,<2"
+sra-tools = ">=3.2,<4"
+entrez-direct = ">=24,<26"
+
+[pypi-dependencies]
+densovirus-sra-32783 = { path = ".", editable = true }

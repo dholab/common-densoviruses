@@ -1,0 +1,19 @@
+{
+  "bracken": {
+    "rank": "S",
+    "read_length": 75,
+    "threshold": 1
+  },
+  "bracken_package": "3.1--h9948957_0",
+  "bracken_version": "Bracken v3.0.1",
+  "container_sha256": "577463de2bd1dc1567f99939ccf4687a337c05c838d37c8eec47fccf81648939",
+  "database_id": "core-nt-20251015",
+  "database_lock_sha256": "04d07434741c06bece5666f149a61995e8efb5ef98f5891bb0e4e0fe023f3654",
+  "kraken": {
+    "confidence": 0.2,
+    "minimum_hit_groups": 2
+  },
+  "kraken_version": "Kraken version 2.1.5",
+  "method_id": "b0b7e320689e43c2e58beb09523af0416a73a63336baacfe4ca5b392594f9b50",
+  "schema": "kraken-method-v1"
+}

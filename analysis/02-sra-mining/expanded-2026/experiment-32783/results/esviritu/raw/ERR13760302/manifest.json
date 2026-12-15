@@ -1,0 +1,10 @@
+{
+  "database_digest": "72b90cb934bd43138e7bc4f9a1220ef7116d5ea9c0d40af8d5892e5f66de298b",
+  "filter_sha256": "5ea66a77fa9d829b255ac3ed5e182837fe8c856519f02d243411b627630996e8",
+  "min_align_length": 70,
+  "passes": {
+    "host_filtered": "complete",
+    "sensitivity": "complete"
+  },
+  "run_accession": "ERR13760302"
+}
